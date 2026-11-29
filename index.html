@@ -1900,8 +1900,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-11-29-ky-2023-county-district-reconcile-v1';
-    const APP_BUILD_ID = '2026-11-26-senate-cd-reconcile-v1';
+    const DATA_CACHE_BUSTER = '2026-11-29-ky-2023-statewide-summary-v1';
+    const APP_BUILD_ID = '2026-11-29-ky-2023-statewide-summary-v1';
 
     function withCacheBuster(path) {
       return window.AtlasData.withCacheBuster(path, DATA_CACHE_BUSTER);
@@ -28088,15 +28088,20 @@ document.addEventListener('DOMContentLoaded', function() {
 
       function computeStatewideTotalsFromRows(rows, ct) {
         const contestKey = String(ct || '').trim();
-        return (rows || []).reduce((acc, row) => {
+        const officialCountyTotals = getOfficialCountyTotalsFromRows(rows);
+        const sourceRows = officialCountyTotals ? Object.values(officialCountyTotals) : (rows || []);
+        return sourceRows.reduce((acc, row) => {
           const countyNorm = normalizeCountyToken(row?.county || '');
-          const fallbackTotal = (Number(row?.[`${contestKey}_dem`]) || 0) + (Number(row?.[`${contestKey}_rep`]) || 0);
+          const dem = Number(officialCountyTotals ? row?.dem_votes : row?.[`${contestKey}_dem`]) || 0;
+          const rep = Number(officialCountyTotals ? row?.rep_votes : row?.[`${contestKey}_rep`]) || 0;
+          const other = Number(officialCountyTotals ? row?.other_votes : row?.[`${contestKey}_other`]) || 0;
+          const fallbackTotal = dem + rep + other;
           const adjusted = applyScenarioShiftToVotes(
             countyNorm,
-            Number(row?.[`${contestKey}_dem`]) || 0,
-            Number(row?.[`${contestKey}_rep`]) || 0,
-            Number(row?.[`${contestKey}_other`]) || 0,
-            Number(row?.[`${contestKey}_total`]) || fallbackTotal
+            dem,
+            rep,
+            other,
+            Number(officialCountyTotals ? row?.total_votes : row?.[`${contestKey}_total`]) || fallbackTotal
           );
           const demVotes = Number(adjusted.dem || 0);
           const repVotes = Number(adjusted.rep || 0);
@@ -28106,8 +28111,8 @@ document.addEventListener('DOMContentLoaded', function() {
           acc.rep += repVotes;
           acc.other += otherVotes;
           acc.total += totalVotes > 0 ? totalVotes : (demVotes + repVotes + otherVotes);
-          if (!acc.demCandidate) acc.demCandidate = stripRunningMateName((row?.[`${contestKey}_dem_candidate`] || '').toString().trim());
-          if (!acc.repCandidate) acc.repCandidate = stripRunningMateName((row?.[`${contestKey}_rep_candidate`] || '').toString().trim());
+          if (!acc.demCandidate) acc.demCandidate = stripRunningMateName(((officialCountyTotals ? row?.dem_candidate : row?.[`${contestKey}_dem_candidate`]) || '').toString().trim());
+          if (!acc.repCandidate) acc.repCandidate = stripRunningMateName(((officialCountyTotals ? row?.rep_candidate : row?.[`${contestKey}_rep_candidate`]) || '').toString().trim());
           return acc;
         }, { dem: 0, rep: 0, other: 0, total: 0, demCandidate: '', repCandidate: '' });
       }
