@@ -7,9 +7,9 @@
     "source_status": "certified county totals; partial precinct coverage",
     "office": "Auditor of Public Accounts",
     "district_lines_year": 2022,
-    "match_coverage_pct": 87.5,
-    "matched_two_party_votes": 1107114,
-    "source_two_party_votes": 1265338,
+    "match_coverage_pct": 90.35,
+    "matched_two_party_votes": 1164735,
+    "source_two_party_votes": 1289141,
     "unmatched_precinct_keys": 466,
     "counties_with_precinct_results": 116,
     "county_totals_source": "data/2023-general/2023_general_certification.pdf",
@@ -19,33 +19,80 @@
       "ROCKCASTLE",
       "WOLFE"
     ],
-    "district_lines_label": "2022 lines"
+    "district_lines_label": "2022 lines",
+    "county_reconciliation": {
+      "method": "certified county residual assigned only to counties wholly inside one 2022 district",
+      "added_votes": {
+        "DEM": 22977,
+        "REP": 34644,
+        "OTHER": 0
+      },
+      "counties_with_exact_additions": [
+        "BOONE",
+        "BOYD",
+        "FRANKLIN",
+        "GRANT",
+        "HART",
+        "HOPKINS",
+        "KENTON",
+        "LAUREL",
+        "LESLIE",
+        "MAGOFFIN",
+        "MORGAN",
+        "OWSLEY",
+        "ROCKCASTLE",
+        "SPENCER",
+        "WARREN",
+        "WOLFE"
+      ],
+      "unresolved_votes": {
+        "DEM": 78186,
+        "REP": 46225,
+        "OTHER": 0
+      },
+      "unresolved_counties": [
+        "ANDERSON",
+        "BATH",
+        "CARTER",
+        "JEFFERSON",
+        "NELSON"
+      ],
+      "source_overages": {
+        "ESTILL": {
+          "REP": 1
+        },
+        "MASON": {
+          "DEM": 4
+        }
+      }
+    },
+    "note": "Certified county residuals are assigned to districts only where the whole county lies in one 2022 district; split-county residuals remain unassigned. Precinct rows remain partial."
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 58175,
-        "rep_votes": 138235,
+        "dem_votes": 65537,
+        "rep_votes": 145529,
         "other_votes": 0,
-        "total_votes": 196410,
+        "total_votes": 211066,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 80060,
-        "margin_pct": 40.7617,
+        "margin": 79992,
+        "margin_pct": 37.899,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "2": {
-        "dem_votes": 63519,
-        "rep_votes": 131449,
+        "dem_votes": 70554,
+        "rep_votes": 138941,
         "other_votes": 0,
-        "total_votes": 194968,
+        "total_votes": 209495,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 67930,
-        "margin_pct": 34.8416,
+        "margin": 68387,
+        "margin_pct": 32.6437,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -66,28 +113,28 @@
         }
       },
       "4": {
-        "dem_votes": 80453,
-        "rep_votes": 140447,
+        "dem_votes": 80914,
+        "rep_votes": 145613,
         "other_votes": 0,
-        "total_votes": 220900,
+        "total_votes": 226527,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 59994,
-        "margin_pct": 27.1589,
+        "margin": 64699,
+        "margin_pct": 28.5613,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "5": {
-        "dem_votes": 37207,
-        "rep_votes": 112498,
+        "dem_votes": 45326,
+        "rep_votes": 127190,
         "other_votes": 0,
-        "total_votes": 149705,
+        "total_votes": 172516,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 75291,
-        "margin_pct": 50.2929,
+        "margin": 81864,
+        "margin_pct": 47.453,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"

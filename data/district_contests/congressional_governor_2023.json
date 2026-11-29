@@ -7,9 +7,9 @@
     "source_status": "certified county totals; incomplete precinct results",
     "target_precincts": "2020 VTDs",
     "district_lines_year": 2022,
-    "match_coverage_pct": 87.68,
-    "matched_two_party_votes": 1144415,
-    "source_two_party_votes": 1305267,
+    "match_coverage_pct": 90.32,
+    "matched_two_party_votes": 1193920,
+    "source_two_party_votes": 1321939,
     "unmatched_precinct_keys": 465,
     "missing_precinct_counties": [
       "BOYD",
@@ -18,34 +18,103 @@
       "WOLFE"
     ],
     "county_totals_source": "data/2023-general/certified_governor_counties.csv",
-    "note": "County totals are certified. Precinct rows and districts omit unmatched 2023 precincts and four counties without complete precinct files.",
-    "district_lines_label": "2022 lines"
+    "note": "Certified county residuals are assigned to districts only where the whole county lies in one 2022 district; split-county residuals remain unassigned. Precinct rows remain partial.",
+    "district_lines_label": "2022 lines",
+    "county_reconciliation": {
+      "method": "certified county residual assigned only to counties wholly inside one 2022 district",
+      "added_votes": {
+        "DEM": 28423,
+        "REP": 21082,
+        "OTHER": 68
+      },
+      "counties_with_exact_additions": [
+        "BARREN",
+        "BELL",
+        "BOONE",
+        "BOYD",
+        "CAMPBELL",
+        "CHRISTIAN",
+        "CLARK",
+        "DAVIESS",
+        "EDMONSON",
+        "FAYETTE",
+        "FLOYD",
+        "FRANKLIN",
+        "GRANT",
+        "GRAYSON",
+        "GREEN",
+        "HART",
+        "HENDERSON",
+        "HENRY",
+        "HOPKINS",
+        "JACKSON",
+        "JESSAMINE",
+        "KENTON",
+        "LARUE",
+        "LAUREL",
+        "LESLIE",
+        "MADISON",
+        "MAGOFFIN",
+        "MARION",
+        "MARSHALL",
+        "MASON",
+        "MCCREARY",
+        "MEADE",
+        "MENIFEE",
+        "MERCER",
+        "MORGAN",
+        "OLDHAM",
+        "OWSLEY",
+        "PULASKI",
+        "SCOTT",
+        "SHELBY",
+        "SPENCER",
+        "TODD",
+        "WARREN",
+        "WASHINGTON",
+        "WOLFE"
+      ],
+      "unresolved_votes": {
+        "DEM": 93866,
+        "REP": 34153,
+        "OTHER": 15
+      },
+      "unresolved_counties": [
+        "ANDERSON",
+        "BATH",
+        "CARTER",
+        "JEFFERSON",
+        "LOGAN",
+        "NELSON"
+      ],
+      "source_overages": {}
+    }
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 84995,
-        "rep_votes": 115867,
-        "other_votes": 0,
-        "total_votes": 200862,
+        "dem_votes": 94926,
+        "rep_votes": 120872,
+        "other_votes": 8,
+        "total_votes": 215806,
         "dem_candidate": "Andy Beshear",
         "rep_candidate": "Daniel Cameron",
-        "margin": 30872,
-        "margin_pct": 15.3698,
+        "margin": 25946,
+        "margin_pct": 12.0228,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "2": {
-        "dem_votes": 90483,
-        "rep_votes": 109357,
-        "other_votes": 0,
-        "total_votes": 199840,
+        "dem_votes": 99439,
+        "rep_votes": 115255,
+        "other_votes": 17,
+        "total_votes": 214711,
         "dem_candidate": "Andy Beshear",
         "rep_candidate": "Daniel Cameron",
-        "margin": 18874,
-        "margin_pct": 9.4446,
+        "margin": 15816,
+        "margin_pct": 7.3662,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -66,28 +135,28 @@
         }
       },
       "4": {
-        "dem_votes": 109940,
-        "rep_votes": 120114,
-        "other_votes": 0,
-        "total_votes": 230054,
+        "dem_votes": 110605,
+        "rep_votes": 121166,
+        "other_votes": 20,
+        "total_votes": 231791,
         "dem_candidate": "Andy Beshear",
         "rep_candidate": "Daniel Cameron",
-        "margin": 10174,
-        "margin_pct": 4.4224,
+        "margin": 10561,
+        "margin_pct": 4.5563,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "5": {
-        "dem_votes": 65220,
-        "rep_votes": 94503,
-        "other_votes": 0,
-        "total_votes": 159723,
+        "dem_votes": 74091,
+        "rep_votes": 103630,
+        "other_votes": 8,
+        "total_votes": 177729,
         "dem_candidate": "Andy Beshear",
         "rep_candidate": "Daniel Cameron",
-        "margin": 29283,
-        "margin_pct": 18.3336,
+        "margin": 29539,
+        "margin_pct": 16.6202,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -96,12 +165,12 @@
       "6": {
         "dem_votes": 141944,
         "rep_votes": 96307,
-        "other_votes": 0,
-        "total_votes": 238251,
+        "other_votes": 15,
+        "total_votes": 238266,
         "dem_candidate": "Andy Beshear",
         "rep_candidate": "Daniel Cameron",
         "margin": -45637,
-        "margin_pct": -19.155,
+        "margin_pct": -19.1538,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"

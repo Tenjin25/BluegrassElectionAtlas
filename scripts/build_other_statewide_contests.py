@@ -10,6 +10,7 @@ from pathlib import Path
 import pdfplumber
 
 from build_contest_jsons import decorate, read, rounded_parts, write
+from reconcile_2023_districts import county_districts, reconcile
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -81,6 +82,7 @@ def main(years=(2011, 2015, 2019, 2023)):
         for row in csv.DictReader(handle):
             crosswalk[row["layer"]][row["vtd_geoid"]].append((str(int(row["district_num"])), float(row["weight"])))
     official = certified_2023(counties) if 2023 in years else {}
+    district_membership = county_districts() if 2023 in years else {}
     contest_manifest = read(CONTESTS / "manifest.json")["files"]
     district_manifest = read(DISTRICTS / "manifest.json")["files"]
     for year in years:
@@ -95,7 +97,7 @@ def main(years=(2011, 2015, 2019, 2023)):
                 office_name = "Governor"
             contest = offices.get(office_name)
             party = row.get("party", "").strip().upper()
-            if contest is None or party not in ("DEM", "REP", "LIB"):
+            if contest is None or party not in ("DEM", "REP", "LIB") or (party == "LIB" and year != 2019):
                 continue
             if party == "LIB":
                 party = "OTHER"
@@ -136,6 +138,7 @@ def main(years=(2011, 2015, 2019, 2023)):
             county_totals = {county: decorate(votes, names) for county, votes in sorted(county_totals_raw.items())}
             rows = []
             district_float = {scope: defaultdict(lambda: defaultdict(float)) for scope in SCOPES}
+            matched_counties = defaultdict(lambda: defaultdict(int))
             source_votes = 0
             matched_votes = 0
             unmatched_keys = 0
@@ -154,6 +157,8 @@ def main(years=(2011, 2015, 2019, 2023)):
                         unmatched_keys += 1
                         continue
                     matched_votes += n
+                    for party in ("DEM", "REP", "OTHER"):
+                        matched_counties[county][party] += votes.get(party, 0)
                     for scope, layer in SCOPES.items():
                         for district, weight in crosswalk[layer][geoid]:
                             for party in ("DEM", "REP", "OTHER"):
@@ -180,6 +185,9 @@ def main(years=(2011, 2015, 2019, 2023)):
             contest_manifest = [e for e in contest_manifest if not (e["year"] == year and e["contest_type"] == contest)]
             contest_manifest.append({"year": year, "contest_type": contest, "file": contest_filename, "rows": len(rows)})
             for scope in SCOPES:
+                reconciliation = None
+                if year == 2023:
+                    reconciliation = reconcile(scope, district_float[scope], county_totals_raw, matched_counties, district_membership)
                 allocated = {district: {} for district in district_float[scope]}
                 for party in ("DEM", "REP", "OTHER"):
                     rounded = rounded_parts({district: votes.get(party, 0) for district, votes in district_float[scope].items()})
@@ -191,9 +199,18 @@ def main(years=(2011, 2015, 2019, 2023)):
                     item["competitiveness"] = {"color": item.pop("color")}
                     results[district] = item
                 filename = f"{scope}_{contest}_{year}.json"
+                district_meta = {**meta, "district_lines_label": "2022 lines"}
+                if reconciliation is not None:
+                    district_meta["county_reconciliation"] = reconciliation
+                    total_two_party = sum(v["DEM"] + v["REP"] for v in allocated.values())
+                    certified_two_party = sum(v.get("DEM", 0) + v.get("REP", 0) for v in county_totals_raw.values())
+                    district_meta["match_coverage_pct"] = round(100 * total_two_party / certified_two_party, 2)
+                    district_meta["matched_two_party_votes"] = total_two_party
+                    district_meta["source_two_party_votes"] = certified_two_party
+                    district_meta["note"] = "Certified county residuals are assigned to districts only where the whole county lies in one 2022 district; split-county residuals remain unassigned. Precinct rows remain partial."
                 write(DISTRICTS / filename, {
                     "year": year, "scope": scope, "contest_type": contest,
-                    "meta": {**meta, "district_lines_label": "2022 lines"},
+                    "meta": district_meta,
                     "general": {"results": results},
                 })
                 district_manifest = [e for e in district_manifest if not (e["year"] == year and e["scope"] == scope and e["contest_type"] == contest)]

@@ -284,8 +284,19 @@ def main():
         })
         contest_manifest.append({"year": year, "contest_type": contest_type, "file": filename, "rows": len(rows)})
 
+        if year == 2023:
+            from reconcile_2023_districts import county_districts, reconcile
+            district_membership = county_districts()
+            matched_counties = defaultdict(lambda: defaultdict(int))
+            for geoid, votes in precinct_votes.items():
+                county = by_geoid[geoid]["county"].upper()
+                for party in PARTIES:
+                    matched_counties[county][party] += int(votes.get(party, 0))
         for scope, source_scope in SCOPES.items():
             raw_results = source["districts"][source_scope]
+            reconciliation = None
+            if year == 2023:
+                reconciliation = reconcile(scope, raw_results, source["counties"], matched_counties, district_membership)
             allocated = {key: {} for key in raw_results}
             for party in PARTIES:
                 rounded_party = rounded_parts({key: votes.get(party, 0) for key, votes in raw_results.items()})
@@ -297,9 +308,18 @@ def main():
                 result["competitiveness"] = {"color": result.pop("color")}
                 results[str(int(district))] = result
             district_filename = f"{scope}_{contest_type}_{year}.json"
+            district_meta = {**meta, "district_lines_label": "2022 lines"}
+            if reconciliation is not None:
+                district_meta["county_reconciliation"] = reconciliation
+                total_two_party = sum(v["DEM"] + v["REP"] for v in allocated.values())
+                certified_two_party = sum(v.get("DEM", 0) + v.get("REP", 0) for v in source["counties"].values())
+                district_meta["match_coverage_pct"] = round(100 * total_two_party / certified_two_party, 2)
+                district_meta["matched_two_party_votes"] = total_two_party
+                district_meta["source_two_party_votes"] = certified_two_party
+                district_meta["note"] = "Certified county residuals are assigned to districts only where the whole county lies in one 2022 district; split-county residuals remain unassigned. Precinct rows remain partial."
             write(district_dir / district_filename, {
                 "year": year, "scope": scope, "contest_type": contest_type,
-                "meta": {**meta, "district_lines_label": "2022 lines"},
+                "meta": district_meta,
                 "general": {"results": results},
             })
             district_manifest.append({

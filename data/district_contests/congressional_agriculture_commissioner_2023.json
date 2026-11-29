@@ -7,9 +7,9 @@
     "source_status": "certified county totals; partial precinct coverage",
     "office": "Commissioner of Agriculture",
     "district_lines_year": 2022,
-    "match_coverage_pct": 87.52,
-    "matched_two_party_votes": 1105571,
-    "source_two_party_votes": 1263241,
+    "match_coverage_pct": 90.36,
+    "matched_two_party_votes": 1161982,
+    "source_two_party_votes": 1285989,
     "unmatched_precinct_keys": 466,
     "counties_with_precinct_results": 116,
     "county_totals_source": "data/2023-general/2023_general_certification.pdf",
@@ -19,33 +19,72 @@
       "ROCKCASTLE",
       "WOLFE"
     ],
-    "district_lines_label": "2022 lines"
+    "district_lines_label": "2022 lines",
+    "county_reconciliation": {
+      "method": "certified county residual assigned only to counties wholly inside one 2022 district",
+      "added_votes": {
+        "DEM": 22364,
+        "REP": 34047,
+        "OTHER": 0
+      },
+      "counties_with_exact_additions": [
+        "BOONE",
+        "BOYD",
+        "FRANKLIN",
+        "GRANT",
+        "HART",
+        "HOPKINS",
+        "KENTON",
+        "LAUREL",
+        "LESLIE",
+        "MAGOFFIN",
+        "OWSLEY",
+        "ROCKCASTLE",
+        "SPENCER",
+        "WARREN",
+        "WOLFE"
+      ],
+      "unresolved_votes": {
+        "DEM": 80182,
+        "REP": 43825,
+        "OTHER": 0
+      },
+      "unresolved_counties": [
+        "ANDERSON",
+        "BATH",
+        "CARTER",
+        "JEFFERSON",
+        "NELSON"
+      ],
+      "source_overages": {}
+    },
+    "note": "Certified county residuals are assigned to districts only where the whole county lies in one 2022 district; split-county residuals remain unassigned. Precinct rows remain partial."
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 59018,
-        "rep_votes": 137080,
+        "dem_votes": 66676,
+        "rep_votes": 143962,
         "other_votes": 0,
-        "total_votes": 196098,
+        "total_votes": 210638,
         "dem_candidate": "Sierra J. Enlow",
         "rep_candidate": "Jonathan Shell",
-        "margin": 78062,
-        "margin_pct": 39.8076,
+        "margin": 77286,
+        "margin_pct": 36.6914,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "2": {
-        "dem_votes": 65496,
-        "rep_votes": 129499,
+        "dem_votes": 72665,
+        "rep_votes": 136837,
         "other_votes": 0,
-        "total_votes": 194995,
+        "total_votes": 209502,
         "dem_candidate": "Sierra J. Enlow",
         "rep_candidate": "Jonathan Shell",
-        "margin": 64003,
-        "margin_pct": 32.8229,
+        "margin": 64172,
+        "margin_pct": 30.6307,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -66,28 +105,28 @@
         }
       },
       "4": {
-        "dem_votes": 82684,
-        "rep_votes": 137577,
+        "dem_votes": 83144,
+        "rep_votes": 142705,
         "other_votes": 0,
-        "total_votes": 220261,
+        "total_votes": 225849,
         "dem_candidate": "Sierra J. Enlow",
         "rep_candidate": "Jonathan Shell",
-        "margin": 54893,
-        "margin_pct": 24.9218,
+        "margin": 59561,
+        "margin_pct": 26.372,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "5": {
-        "dem_votes": 38930,
-        "rep_votes": 111385,
+        "dem_votes": 46007,
+        "rep_votes": 126084,
         "other_votes": 0,
-        "total_votes": 150315,
+        "total_votes": 172091,
         "dem_candidate": "Sierra J. Enlow",
         "rep_candidate": "Jonathan Shell",
-        "margin": 72455,
-        "margin_pct": 48.2021,
+        "margin": 80077,
+        "margin_pct": 46.5318,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"

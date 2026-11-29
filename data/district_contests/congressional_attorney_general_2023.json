@@ -7,9 +7,9 @@
     "source_status": "certified county totals; partial precinct coverage",
     "office": "Attorney General",
     "district_lines_year": 2022,
-    "match_coverage_pct": 86.81,
-    "matched_two_party_votes": 1118345,
-    "source_two_party_votes": 1288320,
+    "match_coverage_pct": 90.29,
+    "matched_two_party_votes": 1171405,
+    "source_two_party_votes": 1297440,
     "unmatched_precinct_keys": 466,
     "counties_with_precinct_results": 116,
     "county_totals_source": "data/2023-general/2023_general_certification.pdf",
@@ -19,33 +19,72 @@
       "ROCKCASTLE",
       "WOLFE"
     ],
-    "district_lines_label": "2022 lines"
+    "district_lines_label": "2022 lines",
+    "county_reconciliation": {
+      "method": "certified county residual assigned only to counties wholly inside one 2022 district",
+      "added_votes": {
+        "DEM": 23438,
+        "REP": 29622,
+        "OTHER": 0
+      },
+      "counties_with_exact_additions": [
+        "BOONE",
+        "BOYD",
+        "FRANKLIN",
+        "HART",
+        "HOPKINS",
+        "KENTON",
+        "LAUREL",
+        "LESLIE",
+        "MAGOFFIN",
+        "MASON",
+        "OWSLEY",
+        "ROCKCASTLE",
+        "SPENCER",
+        "WARREN",
+        "WOLFE"
+      ],
+      "unresolved_votes": {
+        "DEM": 82109,
+        "REP": 43926,
+        "OTHER": 0
+      },
+      "unresolved_counties": [
+        "ANDERSON",
+        "BATH",
+        "CARTER",
+        "JEFFERSON",
+        "NELSON"
+      ],
+      "source_overages": {}
+    },
+    "note": "Certified county residuals are assigned to districts only where the whole county lies in one 2022 district; split-county residuals remain unassigned. Precinct rows remain partial."
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 62437,
-        "rep_votes": 134650,
+        "dem_votes": 70384,
+        "rep_votes": 141404,
         "other_votes": 0,
-        "total_votes": 197087,
+        "total_votes": 211788,
         "dem_candidate": "Pamela Stevenson",
         "rep_candidate": "Russell Coleman",
-        "margin": 72213,
-        "margin_pct": 36.6402,
+        "margin": 71020,
+        "margin_pct": 33.5335,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "2": {
-        "dem_votes": 67556,
-        "rep_votes": 128887,
+        "dem_votes": 75110,
+        "rep_votes": 135963,
         "other_votes": 0,
-        "total_votes": 196443,
+        "total_votes": 211073,
         "dem_candidate": "Pamela Stevenson",
         "rep_candidate": "Russell Coleman",
-        "margin": 61331,
-        "margin_pct": 31.2208,
+        "margin": 60853,
+        "margin_pct": 28.8303,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -66,28 +105,28 @@
         }
       },
       "4": {
-        "dem_votes": 86244,
-        "rep_votes": 139710,
+        "dem_votes": 86755,
+        "rep_votes": 141091,
         "other_votes": 0,
-        "total_votes": 225954,
+        "total_votes": 227846,
         "dem_candidate": "Pamela Stevenson",
         "rep_candidate": "Russell Coleman",
-        "margin": 53466,
-        "margin_pct": 23.6623,
+        "margin": 54336,
+        "margin_pct": 23.8477,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "5": {
-        "dem_votes": 41752,
-        "rep_votes": 109387,
+        "dem_votes": 49178,
+        "rep_votes": 123798,
         "other_votes": 0,
-        "total_votes": 151139,
+        "total_votes": 172976,
         "dem_candidate": "Pamela Stevenson",
         "rep_candidate": "Russell Coleman",
-        "margin": 67635,
-        "margin_pct": 44.7502,
+        "margin": 74620,
+        "margin_pct": 43.1389,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"

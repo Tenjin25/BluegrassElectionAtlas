@@ -7,9 +7,9 @@
     "source_status": "certified county totals; partial precinct coverage",
     "office": "Auditor of Public Accounts",
     "district_lines_year": 2022,
-    "match_coverage_pct": 87.5,
-    "matched_two_party_votes": 1107114,
-    "source_two_party_votes": 1265338,
+    "match_coverage_pct": 89.36,
+    "matched_two_party_votes": 1151992,
+    "source_two_party_votes": 1289141,
     "unmatched_precinct_keys": 466,
     "counties_with_precinct_results": 116,
     "county_totals_source": "data/2023-general/2023_general_certification.pdf",
@@ -19,7 +19,54 @@
       "ROCKCASTLE",
       "WOLFE"
     ],
-    "district_lines_label": "2022 lines"
+    "district_lines_label": "2022 lines",
+    "county_reconciliation": {
+      "method": "certified county residual assigned only to counties wholly inside one 2022 district",
+      "added_votes": {
+        "DEM": 16609,
+        "REP": 28269,
+        "OTHER": 0
+      },
+      "counties_with_exact_additions": [
+        "ANDERSON",
+        "BATH",
+        "BOYD",
+        "CARTER",
+        "FRANKLIN",
+        "GRANT",
+        "HART",
+        "HOPKINS",
+        "LAUREL",
+        "LESLIE",
+        "MAGOFFIN",
+        "MORGAN",
+        "NELSON",
+        "OWSLEY",
+        "ROCKCASTLE",
+        "SPENCER",
+        "WOLFE"
+      ],
+      "unresolved_votes": {
+        "DEM": 84554,
+        "REP": 52600,
+        "OTHER": 0
+      },
+      "unresolved_counties": [
+        "BOONE",
+        "JEFFERSON",
+        "KENTON",
+        "WARREN"
+      ],
+      "source_overages": {
+        "ESTILL": {
+          "REP": 1
+        },
+        "MASON": {
+          "DEM": 4
+        }
+      }
+    },
+    "note": "Certified county residuals are assigned to districts only where the whole county lies in one 2022 district; split-county residuals remain unassigned. Precinct rows remain partial."
   },
   "general": {
     "results": {
@@ -66,14 +113,14 @@
         }
       },
       "4": {
-        "dem_votes": 9478,
-        "rep_votes": 16684,
+        "dem_votes": 11651,
+        "rep_votes": 19999,
         "other_votes": 0,
-        "total_votes": 26162,
+        "total_votes": 31650,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 7206,
-        "margin_pct": 27.5438,
+        "margin": 8348,
+        "margin_pct": 26.376,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -108,14 +155,14 @@
         }
       },
       "7": {
-        "dem_votes": 12206,
-        "rep_votes": 24689,
+        "dem_votes": 12226,
+        "rep_votes": 24744,
         "other_votes": 0,
-        "total_votes": 36895,
+        "total_votes": 36970,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 12483,
-        "margin_pct": 33.8339,
+        "margin": 12518,
+        "margin_pct": 33.8599,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -136,14 +183,14 @@
         }
       },
       "9": {
-        "dem_votes": 6392,
-        "rep_votes": 18567,
+        "dem_votes": 6872,
+        "rep_votes": 19605,
         "other_votes": 0,
-        "total_votes": 24959,
+        "total_votes": 26477,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 12175,
-        "margin_pct": 48.78,
+        "margin": 12733,
+        "margin_pct": 48.0908,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -206,14 +253,14 @@
         }
       },
       "14": {
-        "dem_votes": 10966,
-        "rep_votes": 23414,
+        "dem_votes": 11311,
+        "rep_votes": 24316,
         "other_votes": 0,
-        "total_votes": 34380,
+        "total_votes": 35627,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 12448,
-        "margin_pct": 36.2071,
+        "margin": 13005,
+        "margin_pct": 36.5032,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -249,27 +296,27 @@
       },
       "17": {
         "dem_votes": 13590,
-        "rep_votes": 20118,
+        "rep_votes": 24055,
         "other_votes": 0,
-        "total_votes": 33708,
+        "total_votes": 37645,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 6528,
-        "margin_pct": 19.3663,
+        "margin": 10465,
+        "margin_pct": 27.7992,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "18": {
-        "dem_votes": 6028,
-        "rep_votes": 12131,
+        "dem_votes": 10965,
+        "rep_votes": 19153,
         "other_votes": 0,
-        "total_votes": 18159,
+        "total_votes": 30118,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 6103,
-        "margin_pct": 33.6087,
+        "margin": 8188,
+        "margin_pct": 27.1864,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -290,28 +337,28 @@
         }
       },
       "20": {
-        "dem_votes": 9167,
-        "rep_votes": 17531,
+        "dem_votes": 14356,
+        "rep_votes": 21510,
         "other_votes": 0,
-        "total_votes": 26698,
+        "total_votes": 35866,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 8364,
-        "margin_pct": 31.3282,
+        "margin": 7154,
+        "margin_pct": 19.9465,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "21": {
-        "dem_votes": 4583,
-        "rep_votes": 21214,
+        "dem_votes": 5436,
+        "rep_votes": 25263,
         "other_votes": 0,
-        "total_votes": 25797,
+        "total_votes": 30699,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 16631,
-        "margin_pct": 64.4687,
+        "margin": 19827,
+        "margin_pct": 64.5852,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -360,14 +407,14 @@
         }
       },
       "25": {
-        "dem_votes": 4086,
-        "rep_votes": 20329,
+        "dem_votes": 4265,
+        "rep_votes": 21038,
         "other_votes": 0,
-        "total_votes": 24415,
+        "total_votes": 25303,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 16243,
-        "margin_pct": 66.5288,
+        "margin": 16773,
+        "margin_pct": 66.2886,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -402,14 +449,14 @@
         }
       },
       "28": {
-        "dem_votes": 14996,
-        "rep_votes": 21108,
+        "dem_votes": 15099,
+        "rep_votes": 21205,
         "other_votes": 0,
-        "total_votes": 36104,
+        "total_votes": 36304,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 6112,
-        "margin_pct": 16.9289,
+        "margin": 6106,
+        "margin_pct": 16.8191,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -430,14 +477,14 @@
         }
       },
       "30": {
-        "dem_votes": 6004,
-        "rep_votes": 14689,
+        "dem_votes": 8334,
+        "rep_votes": 17855,
         "other_votes": 0,
-        "total_votes": 20693,
+        "total_votes": 26189,
         "dem_candidate": "Kimberley \"Kim\" Reeder",
         "rep_candidate": "Allison Ball",
-        "margin": 8685,
-        "margin_pct": 41.9707,
+        "margin": 9521,
+        "margin_pct": 36.355,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
