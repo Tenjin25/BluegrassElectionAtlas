@@ -3542,6 +3542,15 @@ body.focus-active #hover-tooltip[data-context="preview"] {
     text-transform: uppercase;
   }
 
+  .region-jump-note {
+    margin: 0 0 8px;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .region-jump-note a { color: #1d4ed8; }
+
   .region-jump-options {
     display: flex;
     flex-wrap: wrap;

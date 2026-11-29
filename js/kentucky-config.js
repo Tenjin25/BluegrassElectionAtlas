@@ -49,7 +49,7 @@ window.KENTUCKY_ATLAS = Object.freeze({
   regions: {
     western_lakes: { label: 'Western Lakes & Rivers', counties: ['Ballard', 'Caldwell', 'Calloway', 'Carlisle', 'Christian', 'Crittenden', 'Fulton', 'Graves', 'Hickman', 'Livingston', 'Lyon', 'Marshall', 'McCracken', 'Todd', 'Trigg'] },
     green_river: { label: 'Green River', counties: ['Daviess', 'Hancock', 'Henderson', 'Hopkins', 'McLean', 'Muhlenberg', 'Ohio', 'Union', 'Webster'] },
-    cave: { label: 'Cave Country', counties: ['Allen', 'Barren', 'Butler', 'Edmonson', 'Hart', 'Logan', 'Metcalfe', 'Monroe', 'Simpson', 'Warren'] },
+    cave: { label: 'Cave', counties: ['Allen', 'Barren', 'Butler', 'Edmonson', 'Hart', 'Logan', 'Metcalfe', 'Monroe', 'Simpson', 'Warren'] },
     louisville_lincoln: { label: 'Louisville–Lincoln', counties: ['Breckinridge', 'Bullitt', 'Grayson', 'Hardin', 'Henry', 'Jefferson', 'Larue', 'Marion', 'Meade', 'Nelson', 'Oldham', 'Shelby', 'Spencer', 'Trimble', 'Washington'] },
     southern_lakes: { label: 'Southern Lakes & Rivers', counties: ['Adair', 'Casey', 'Clinton', 'Cumberland', 'Green', 'McCreary', 'Pulaski', 'Russell', 'Taylor', 'Wayne'] },
     northern: { label: 'Northern Kentucky', counties: ['Boone', 'Bracken', 'Campbell', 'Carroll', 'Fleming', 'Gallatin', 'Grant', 'Kenton', 'Lewis', 'Mason', 'Owen', 'Pendleton', 'Robertson'] },
