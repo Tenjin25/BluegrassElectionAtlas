@@ -85,6 +85,14 @@ U.S. House and state legislative contest JSONs were moved to
 results are available only as 2022–2026 district slices on their respective
 lines.
 
+For the 2024 presidential contest, `build_2024_president_counties.py` replaces
+the incomplete OpenElections-derived county sums with all 120 county totals
+from Kentucky's amended official certification. Scott and Hancock have no
+precinct rows in the source compilation; McCracken and Magoffin have sharply
+incomplete precinct rows. Fayette and Whitley have small precinct/certification
+differences. The county map uses certified totals, while precinct and district
+views still reflect incomplete source coverage.
+
 For actual seat races, `build_contest_jsons.py` also runs
 `scripts/build_recent_district_contests.py`. The latter publishes the three
 requested district series for 2022, 2024, and 2026:

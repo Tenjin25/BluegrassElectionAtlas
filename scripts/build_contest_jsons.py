@@ -319,6 +319,8 @@ def main():
     build_other_statewide_contests()
     from build_2000s_statewide_contests import main as build_2000s_statewide_contests
     build_2000s_statewide_contests()
+    from build_2024_president_counties import main as build_2024_president_counties
+    build_2024_president_counties()
     contest_count = len(read(contest_dir / "manifest.json")["files"])
     district_count = len(read(district_dir / "manifest.json")["files"])
     print(f"Published {contest_count} contests and {district_count} district slices")
