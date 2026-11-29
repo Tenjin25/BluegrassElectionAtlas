@@ -1,0 +1,1351 @@
+{
+  "year": 2011,
+  "scope": "state_house",
+  "contest_type": "auditor",
+  "meta": {
+    "source": "data/openelections-data-ky",
+    "source_status": "OpenElections precinct compilation",
+    "office": "Auditor of Public Accounts",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 76.19,
+    "matched_two_party_votes": 598619,
+    "source_two_party_votes": 785657,
+    "unmatched_precinct_keys": 704,
+    "counties_with_precinct_results": 120,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 4347,
+        "rep_votes": 4642,
+        "other_votes": 0,
+        "total_votes": 8989,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 295,
+        "margin_pct": 3.2818,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 4034,
+        "rep_votes": 4260,
+        "other_votes": 0,
+        "total_votes": 8294,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 226,
+        "margin_pct": 2.7249,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 3626,
+        "rep_votes": 3976,
+        "other_votes": 0,
+        "total_votes": 7602,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 350,
+        "margin_pct": 4.6041,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 2749,
+        "rep_votes": 3113,
+        "other_votes": 0,
+        "total_votes": 5862,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 364,
+        "margin_pct": 6.2095,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 5529,
+        "rep_votes": 4928,
+        "other_votes": 0,
+        "total_votes": 10457,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -601,
+        "margin_pct": -5.7473,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "7": {
+        "dem_votes": 2954,
+        "rep_votes": 2672,
+        "other_votes": 0,
+        "total_votes": 5626,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -282,
+        "margin_pct": -5.0124,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "8": {
+        "dem_votes": 3546,
+        "rep_votes": 3734,
+        "other_votes": 0,
+        "total_votes": 7280,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 188,
+        "margin_pct": 2.5824,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 1311,
+        "rep_votes": 1636,
+        "other_votes": 0,
+        "total_votes": 2947,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 325,
+        "margin_pct": 11.0282,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 2236,
+        "rep_votes": 1539,
+        "other_votes": 0,
+        "total_votes": 3775,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -697,
+        "margin_pct": -18.4636,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "11": {
+        "dem_votes": 4085,
+        "rep_votes": 2740,
+        "other_votes": 0,
+        "total_votes": 6825,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1345,
+        "margin_pct": -19.707,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "12": {
+        "dem_votes": 4989,
+        "rep_votes": 3696,
+        "other_votes": 0,
+        "total_votes": 8685,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1293,
+        "margin_pct": -14.8877,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "13": {
+        "dem_votes": 2264,
+        "rep_votes": 2243,
+        "other_votes": 0,
+        "total_votes": 4507,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -21,
+        "margin_pct": -0.4659,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "14": {
+        "dem_votes": 3337,
+        "rep_votes": 3249,
+        "other_votes": 0,
+        "total_votes": 6586,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -88,
+        "margin_pct": -1.3362,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "15": {
+        "dem_votes": 3668,
+        "rep_votes": 2897,
+        "other_votes": 0,
+        "total_votes": 6565,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -771,
+        "margin_pct": -11.7441,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "16": {
+        "dem_votes": 2546,
+        "rep_votes": 2923,
+        "other_votes": 0,
+        "total_votes": 5469,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 377,
+        "margin_pct": 6.8934,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 1335,
+        "rep_votes": 1625,
+        "other_votes": 0,
+        "total_votes": 2960,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 290,
+        "margin_pct": 9.7973,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 1833,
+        "rep_votes": 1959,
+        "other_votes": 0,
+        "total_votes": 3792,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 126,
+        "margin_pct": 3.3228,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 2898,
+        "rep_votes": 3332,
+        "other_votes": 0,
+        "total_votes": 6230,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 434,
+        "margin_pct": 6.9663,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 1070,
+        "rep_votes": 1382,
+        "other_votes": 0,
+        "total_votes": 2452,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 312,
+        "margin_pct": 12.7243,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 2843,
+        "rep_votes": 4513,
+        "other_votes": 0,
+        "total_votes": 7356,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 1670,
+        "margin_pct": 22.7026,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 2590,
+        "rep_votes": 3327,
+        "other_votes": 0,
+        "total_votes": 5917,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 737,
+        "margin_pct": 12.4556,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 3544,
+        "rep_votes": 3287,
+        "other_votes": 0,
+        "total_votes": 6831,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -257,
+        "margin_pct": -3.7623,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "24": {
+        "dem_votes": 4203,
+        "rep_votes": 3566,
+        "other_votes": 0,
+        "total_votes": 7769,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -637,
+        "margin_pct": -8.1993,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "26": {
+        "dem_votes": 2668,
+        "rep_votes": 2417,
+        "other_votes": 0,
+        "total_votes": 5085,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -251,
+        "margin_pct": -4.9361,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "27": {
+        "dem_votes": 3488,
+        "rep_votes": 1610,
+        "other_votes": 0,
+        "total_votes": 5098,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1878,
+        "margin_pct": -36.838,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "28": {
+        "dem_votes": 5221,
+        "rep_votes": 3300,
+        "other_votes": 0,
+        "total_votes": 8521,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1921,
+        "margin_pct": -22.5443,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "29": {
+        "dem_votes": 4033,
+        "rep_votes": 3372,
+        "other_votes": 0,
+        "total_votes": 7405,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -661,
+        "margin_pct": -8.9264,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "30": {
+        "dem_votes": 5712,
+        "rep_votes": 1459,
+        "other_votes": 0,
+        "total_votes": 7171,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -4253,
+        "margin_pct": -59.3083,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "31": {
+        "dem_votes": 4792,
+        "rep_votes": 3306,
+        "other_votes": 0,
+        "total_votes": 8098,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1486,
+        "margin_pct": -18.3502,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "32": {
+        "dem_votes": 4344,
+        "rep_votes": 2540,
+        "other_votes": 0,
+        "total_votes": 6884,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1804,
+        "margin_pct": -26.2057,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "33": {
+        "dem_votes": 4537,
+        "rep_votes": 4336,
+        "other_votes": 0,
+        "total_votes": 8873,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -201,
+        "margin_pct": -2.2653,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "34": {
+        "dem_votes": 8315,
+        "rep_votes": 3858,
+        "other_votes": 0,
+        "total_votes": 12173,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -4457,
+        "margin_pct": -36.6138,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "35": {
+        "dem_votes": 3431,
+        "rep_votes": 1880,
+        "other_votes": 0,
+        "total_votes": 5311,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1551,
+        "margin_pct": -29.2035,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 378,
+        "rep_votes": 306,
+        "other_votes": 0,
+        "total_votes": 684,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -72,
+        "margin_pct": -10.5263,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "37": {
+        "dem_votes": 2761,
+        "rep_votes": 1866,
+        "other_votes": 0,
+        "total_votes": 4627,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -895,
+        "margin_pct": -19.343,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "38": {
+        "dem_votes": 3362,
+        "rep_votes": 2056,
+        "other_votes": 0,
+        "total_votes": 5418,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1306,
+        "margin_pct": -24.1048,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "39": {
+        "dem_votes": 3803,
+        "rep_votes": 3343,
+        "other_votes": 0,
+        "total_votes": 7146,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -460,
+        "margin_pct": -6.4372,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "40": {
+        "dem_votes": 3924,
+        "rep_votes": 965,
+        "other_votes": 0,
+        "total_votes": 4889,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -2959,
+        "margin_pct": -60.5236,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 8830,
+        "rep_votes": 2997,
+        "other_votes": 0,
+        "total_votes": 11827,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -5833,
+        "margin_pct": -49.3194,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "42": {
+        "dem_votes": 4902,
+        "rep_votes": 694,
+        "other_votes": 0,
+        "total_votes": 5596,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -4208,
+        "margin_pct": -75.1966,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "43": {
+        "dem_votes": 5271,
+        "rep_votes": 730,
+        "other_votes": 0,
+        "total_votes": 6001,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -4541,
+        "margin_pct": -75.6707,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "44": {
+        "dem_votes": 5700,
+        "rep_votes": 1375,
+        "other_votes": 0,
+        "total_votes": 7075,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -4325,
+        "margin_pct": -61.1307,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 6337,
+        "rep_votes": 5343,
+        "other_votes": 0,
+        "total_votes": 11680,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -994,
+        "margin_pct": -8.5103,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "46": {
+        "dem_votes": 5628,
+        "rep_votes": 3243,
+        "other_votes": 0,
+        "total_votes": 8871,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -2385,
+        "margin_pct": -26.8854,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "47": {
+        "dem_votes": 5529,
+        "rep_votes": 3369,
+        "other_votes": 0,
+        "total_votes": 8898,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -2160,
+        "margin_pct": -24.2751,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "48": {
+        "dem_votes": 4698,
+        "rep_votes": 4122,
+        "other_votes": 0,
+        "total_votes": 8820,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -576,
+        "margin_pct": -6.5306,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "49": {
+        "dem_votes": 3347,
+        "rep_votes": 2842,
+        "other_votes": 0,
+        "total_votes": 6189,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -505,
+        "margin_pct": -8.1596,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "50": {
+        "dem_votes": 4673,
+        "rep_votes": 2641,
+        "other_votes": 0,
+        "total_votes": 7314,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -2032,
+        "margin_pct": -27.7823,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "51": {
+        "dem_votes": 5727,
+        "rep_votes": 3138,
+        "other_votes": 0,
+        "total_votes": 8865,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -2589,
+        "margin_pct": -29.2047,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "52": {
+        "dem_votes": 2071,
+        "rep_votes": 2857,
+        "other_votes": 0,
+        "total_votes": 4928,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 786,
+        "margin_pct": 15.9497,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 5507,
+        "rep_votes": 3846,
+        "other_votes": 0,
+        "total_votes": 9353,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1661,
+        "margin_pct": -17.759,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "55": {
+        "dem_votes": 5446,
+        "rep_votes": 3476,
+        "other_votes": 0,
+        "total_votes": 8922,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1970,
+        "margin_pct": -22.0803,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "56": {
+        "dem_votes": 6468,
+        "rep_votes": 4223,
+        "other_votes": 0,
+        "total_votes": 10691,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -2245,
+        "margin_pct": -20.999,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "57": {
+        "dem_votes": 8220,
+        "rep_votes": 3070,
+        "other_votes": 0,
+        "total_votes": 11290,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -5150,
+        "margin_pct": -45.6156,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "58": {
+        "dem_votes": 4780,
+        "rep_votes": 3721,
+        "other_votes": 0,
+        "total_votes": 8501,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1059,
+        "margin_pct": -12.4574,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "59": {
+        "dem_votes": 3476,
+        "rep_votes": 4148,
+        "other_votes": 0,
+        "total_votes": 7624,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 672,
+        "margin_pct": 8.8143,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "60": {
+        "dem_votes": 1882,
+        "rep_votes": 4033,
+        "other_votes": 0,
+        "total_votes": 5915,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 2151,
+        "margin_pct": 36.3652,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "61": {
+        "dem_votes": 2302,
+        "rep_votes": 3171,
+        "other_votes": 0,
+        "total_votes": 5473,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 869,
+        "margin_pct": 15.8779,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "62": {
+        "dem_votes": 4269,
+        "rep_votes": 3055,
+        "other_votes": 0,
+        "total_votes": 7324,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1214,
+        "margin_pct": -16.5756,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "63": {
+        "dem_votes": 2437,
+        "rep_votes": 4006,
+        "other_votes": 0,
+        "total_votes": 6443,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 1569,
+        "margin_pct": 24.352,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "64": {
+        "dem_votes": 1732,
+        "rep_votes": 2736,
+        "other_votes": 0,
+        "total_votes": 4468,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 1004,
+        "margin_pct": 22.4709,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "65": {
+        "dem_votes": 2504,
+        "rep_votes": 3070,
+        "other_votes": 0,
+        "total_votes": 5574,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 566,
+        "margin_pct": 10.1543,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "66": {
+        "dem_votes": 1646,
+        "rep_votes": 3981,
+        "other_votes": 0,
+        "total_votes": 5627,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 2335,
+        "margin_pct": 41.4964,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "67": {
+        "dem_votes": 969,
+        "rep_votes": 713,
+        "other_votes": 0,
+        "total_votes": 1682,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -256,
+        "margin_pct": -15.22,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "68": {
+        "dem_votes": 960,
+        "rep_votes": 1511,
+        "other_votes": 0,
+        "total_votes": 2471,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 551,
+        "margin_pct": 22.2987,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "69": {
+        "dem_votes": 2204,
+        "rep_votes": 2946,
+        "other_votes": 0,
+        "total_votes": 5150,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 742,
+        "margin_pct": 14.4078,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "70": {
+        "dem_votes": 4204,
+        "rep_votes": 3071,
+        "other_votes": 0,
+        "total_votes": 7275,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1133,
+        "margin_pct": -15.5739,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "71": {
+        "dem_votes": 2492,
+        "rep_votes": 2615,
+        "other_votes": 0,
+        "total_votes": 5107,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 123,
+        "margin_pct": 2.4085,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "72": {
+        "dem_votes": 4002,
+        "rep_votes": 2291,
+        "other_votes": 0,
+        "total_votes": 6293,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1711,
+        "margin_pct": -27.1889,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "73": {
+        "dem_votes": 3308,
+        "rep_votes": 2273,
+        "other_votes": 0,
+        "total_votes": 5581,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1035,
+        "margin_pct": -18.5451,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "74": {
+        "dem_votes": 4565,
+        "rep_votes": 2172,
+        "other_votes": 0,
+        "total_votes": 6737,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -2393,
+        "margin_pct": -35.5203,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "75": {
+        "dem_votes": 4708,
+        "rep_votes": 2351,
+        "other_votes": 0,
+        "total_votes": 7059,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -2357,
+        "margin_pct": -33.39,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "76": {
+        "dem_votes": 5947,
+        "rep_votes": 2662,
+        "other_votes": 0,
+        "total_votes": 8609,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -3285,
+        "margin_pct": -38.1577,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "77": {
+        "dem_votes": 4179,
+        "rep_votes": 1272,
+        "other_votes": 0,
+        "total_votes": 5451,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -2907,
+        "margin_pct": -53.3297,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "78": {
+        "dem_votes": 1749,
+        "rep_votes": 2641,
+        "other_votes": 0,
+        "total_votes": 4390,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 892,
+        "margin_pct": 20.3189,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 4915,
+        "rep_votes": 2484,
+        "other_votes": 0,
+        "total_votes": 7399,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -2431,
+        "margin_pct": -32.8558,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "80": {
+        "dem_votes": 1257,
+        "rep_votes": 1378,
+        "other_votes": 0,
+        "total_votes": 2635,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 121,
+        "margin_pct": 4.592,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "81": {
+        "dem_votes": 2669,
+        "rep_votes": 2212,
+        "other_votes": 0,
+        "total_votes": 4881,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -457,
+        "margin_pct": -9.3628,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "82": {
+        "dem_votes": 2326,
+        "rep_votes": 3625,
+        "other_votes": 0,
+        "total_votes": 5951,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 1299,
+        "margin_pct": 21.8283,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "83": {
+        "dem_votes": 1924,
+        "rep_votes": 3693,
+        "other_votes": 0,
+        "total_votes": 5617,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 1769,
+        "margin_pct": 31.4937,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "84": {
+        "dem_votes": 3815,
+        "rep_votes": 2213,
+        "other_votes": 0,
+        "total_votes": 6028,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1602,
+        "margin_pct": -26.576,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "87": {
+        "dem_votes": 1217,
+        "rep_votes": 948,
+        "other_votes": 0,
+        "total_votes": 2165,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -269,
+        "margin_pct": -12.4249,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "88": {
+        "dem_votes": 3529,
+        "rep_votes": 2886,
+        "other_votes": 0,
+        "total_votes": 6415,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -643,
+        "margin_pct": -10.0234,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "89": {
+        "dem_votes": 1242,
+        "rep_votes": 1956,
+        "other_votes": 0,
+        "total_votes": 3198,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 714,
+        "margin_pct": 22.3265,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "90": {
+        "dem_votes": 1204,
+        "rep_votes": 2753,
+        "other_votes": 0,
+        "total_votes": 3957,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 1549,
+        "margin_pct": 39.1458,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 3800,
+        "rep_votes": 2558,
+        "other_votes": 0,
+        "total_votes": 6358,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1242,
+        "margin_pct": -19.5344,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "92": {
+        "dem_votes": 4697,
+        "rep_votes": 2717,
+        "other_votes": 0,
+        "total_votes": 7414,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1980,
+        "margin_pct": -26.7062,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "93": {
+        "dem_votes": 4609,
+        "rep_votes": 3106,
+        "other_votes": 0,
+        "total_votes": 7715,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1503,
+        "margin_pct": -19.4815,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "94": {
+        "dem_votes": 3924,
+        "rep_votes": 2651,
+        "other_votes": 0,
+        "total_votes": 6575,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -1273,
+        "margin_pct": -19.3612,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "95": {
+        "dem_votes": 879,
+        "rep_votes": 646,
+        "other_votes": 0,
+        "total_votes": 1525,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -233,
+        "margin_pct": -15.2787,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "96": {
+        "dem_votes": 2516,
+        "rep_votes": 1766,
+        "other_votes": 0,
+        "total_votes": 4282,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -750,
+        "margin_pct": -17.5152,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "97": {
+        "dem_votes": 1202,
+        "rep_votes": 1260,
+        "other_votes": 0,
+        "total_votes": 2462,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 58,
+        "margin_pct": 2.3558,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "98": {
+        "dem_votes": 3756,
+        "rep_votes": 2978,
+        "other_votes": 0,
+        "total_votes": 6734,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -778,
+        "margin_pct": -11.5533,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "99": {
+        "dem_votes": 1233,
+        "rep_votes": 373,
+        "other_votes": 0,
+        "total_votes": 1606,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -860,
+        "margin_pct": -53.5492,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "100": {
+        "dem_votes": 3492,
+        "rep_votes": 2977,
+        "other_votes": 0,
+        "total_votes": 6469,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -515,
+        "margin_pct": -7.961,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      }
+    }
+  }
+}

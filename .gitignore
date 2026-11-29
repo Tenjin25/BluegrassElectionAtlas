@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Source checkouts and large raw geometry archives. Published map data lives in
+# data/atlas, data/contests, and data/district_contests.
+data/openelections-data-ky/
+data/tl_*.zip
+data/sbe_precincts_2026.geojson
+data/nhgis_*.zip
+data/2020-general/*.zip
+
+# Legacy HTML backup with an embedded access token; the live app is index.html.
+scripts/atlas_original.html

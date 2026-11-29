@@ -1,0 +1,285 @@
+{
+  "year": 2026,
+  "scope": "state_senate",
+  "contest_type": "state_senate",
+  "meta": {
+    "source": "data/2026-general/20261103__ky__general__precinct_unofficial.csv",
+    "source_status": "unofficial",
+    "office": "STATE SENATE",
+    "aggregation": "source district field",
+    "district_lines_year": 2022,
+    "district_lines_label": "2022 lines",
+    "districts_with_results": 19,
+    "source_precinct_district_keys": 1584
+  },
+  "general": {
+    "results": {
+      "2": {
+        "dem_votes": 0,
+        "rep_votes": 30565,
+        "other_votes": 0,
+        "total_votes": 30565,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Danny Carroll",
+        "margin": 30565,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 24709,
+        "other_votes": 1389,
+        "total_votes": 26098,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Robert M. \"Robby\" Mills",
+        "margin": 24709,
+        "margin_pct": 94.6778,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 24735,
+        "rep_votes": 23582,
+        "other_votes": 0,
+        "total_votes": 48317,
+        "dem_candidate": "Christian Furman",
+        "rep_candidate": "Lindsey Tichenor",
+        "margin": -1153,
+        "margin_pct": -2.3863,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "8": {
+        "dem_votes": 16437,
+        "rep_votes": 21825,
+        "other_votes": 0,
+        "total_votes": 38262,
+        "dem_candidate": "Vicki Quisenberry",
+        "rep_candidate": "Gary M. Boswell",
+        "margin": 5388,
+        "margin_pct": 14.0819,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 12953,
+        "rep_votes": 20522,
+        "other_votes": 0,
+        "total_votes": 33475,
+        "dem_candidate": "Christopher Gatrost",
+        "rep_candidate": "Matt Deneen",
+        "margin": 7569,
+        "margin_pct": 22.6109,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "12": {
+        "dem_votes": 0,
+        "rep_votes": 31531,
+        "other_votes": 0,
+        "total_votes": 31531,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Amanda Mays Bledsoe",
+        "margin": 31531,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "14": {
+        "dem_votes": 13473,
+        "rep_votes": 25927,
+        "other_votes": 0,
+        "total_votes": 39400,
+        "dem_candidate": "Carrie Gribbins Truitt",
+        "rep_candidate": "Ben Mudd",
+        "margin": 12454,
+        "margin_pct": 31.6091,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "16": {
+        "dem_votes": 0,
+        "rep_votes": 28142,
+        "other_votes": 0,
+        "total_votes": 28142,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "George Maxwell \"Max\" Wise",
+        "margin": 28142,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 0,
+        "rep_votes": 24565,
+        "other_votes": 0,
+        "total_votes": 24565,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Robin L. Webb",
+        "margin": 24565,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 18163,
+        "rep_votes": 20793,
+        "other_votes": 0,
+        "total_votes": 38956,
+        "dem_candidate": "Stella R. Pollard",
+        "rep_candidate": "Gex \"Jay\" Williams",
+        "margin": 2630,
+        "margin_pct": 6.7512,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 0,
+        "rep_votes": 24795,
+        "other_votes": 1958,
+        "total_votes": 26753,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Donald R. Douglas",
+        "margin": 24795,
+        "margin_pct": 92.6812,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 18866,
+        "rep_votes": 24113,
+        "other_votes": 0,
+        "total_votes": 42979,
+        "dem_candidate": "Joshua Baker",
+        "rep_candidate": "Shelley \"Funke\" Frommeyer",
+        "margin": 5247,
+        "margin_pct": 12.2083,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 30081,
+        "rep_votes": 14009,
+        "other_votes": 0,
+        "total_votes": 44090,
+        "dem_candidate": "Karen A. Berg",
+        "rep_candidate": "Everett C. Corley",
+        "margin": -16072,
+        "margin_pct": -36.4527,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "28": {
+        "dem_votes": 0,
+        "rep_votes": 25524,
+        "other_votes": 0,
+        "total_votes": 25524,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Greg Elkins",
+        "margin": 25524,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "30": {
+        "dem_votes": 0,
+        "rep_votes": 25074,
+        "other_votes": 0,
+        "total_votes": 25074,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Brandon D. Smith",
+        "margin": 25074,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "32": {
+        "dem_votes": 0,
+        "rep_votes": 25813,
+        "other_votes": 0,
+        "total_votes": 25813,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Mike Wilson",
+        "margin": 25813,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 21595,
+        "rep_votes": 22660,
+        "other_votes": 0,
+        "total_votes": 44255,
+        "dem_candidate": "Jessica D. McIntosh",
+        "rep_candidate": "Jared K. Carpenter",
+        "margin": 1065,
+        "margin_pct": 2.4065,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "36": {
+        "dem_votes": 26755,
+        "rep_votes": 24663,
+        "other_votes": 0,
+        "total_votes": 51418,
+        "dem_candidate": "Sarah Cole McIntosh",
+        "rep_candidate": "Julie Raque Adams",
+        "margin": -2092,
+        "margin_pct": -4.0686,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "38": {
+        "dem_votes": 0,
+        "rep_votes": 25941,
+        "other_votes": 0,
+        "total_votes": 25941,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Mike Nemes",
+        "margin": 25941,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  }
+}

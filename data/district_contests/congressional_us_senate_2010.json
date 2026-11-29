@@ -1,0 +1,100 @@
+{
+  "year": 2010,
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "data/atlas/mapped_results.json",
+    "office": "U.S. Senate",
+    "match_coverage_pct": 63.77,
+    "district_lines_year": 2022,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 71288,
+        "rep_votes": 95890,
+        "other_votes": 0,
+        "total_votes": 167178,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Rand Paul",
+        "margin": 24602,
+        "margin_pct": 14.7161,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 58258,
+        "rep_votes": 80611,
+        "other_votes": 0,
+        "total_votes": 138869,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Rand Paul",
+        "margin": 22353,
+        "margin_pct": 16.0965,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 114722,
+        "rep_votes": 82022,
+        "other_votes": 0,
+        "total_votes": 196744,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Rand Paul",
+        "margin": -32700,
+        "margin_pct": -16.6206,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 58673,
+        "rep_votes": 103126,
+        "other_votes": 0,
+        "total_votes": 161799,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Rand Paul",
+        "margin": 44453,
+        "margin_pct": 27.4742,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 22537,
+        "rep_votes": 25353,
+        "other_votes": 0,
+        "total_votes": 47890,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Rand Paul",
+        "margin": 2816,
+        "margin_pct": 5.8801,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 71049,
+        "rep_votes": 80726,
+        "other_votes": 0,
+        "total_votes": 151775,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Rand Paul",
+        "margin": 9677,
+        "margin_pct": 6.3759,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1416 @@
+{
+  "year": 2015,
+  "scope": "state_house",
+  "contest_type": "governor",
+  "meta": {
+    "source": "data/atlas/mapped_results.json",
+    "office": "Governor",
+    "match_coverage_pct": 91.39,
+    "district_lines_year": 2022,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3849,
+        "rep_votes": 6292,
+        "other_votes": 0,
+        "total_votes": 10141,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2443,
+        "margin_pct": 24.0903,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 3778,
+        "rep_votes": 6618,
+        "other_votes": 0,
+        "total_votes": 10396,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2840,
+        "margin_pct": 27.3182,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 2399,
+        "rep_votes": 3860,
+        "other_votes": 0,
+        "total_votes": 6259,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1461,
+        "margin_pct": 23.3424,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 3368,
+        "rep_votes": 5663,
+        "other_votes": 0,
+        "total_votes": 9031,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2295,
+        "margin_pct": 25.4125,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 3415,
+        "rep_votes": 4640,
+        "other_votes": 0,
+        "total_votes": 8055,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1225,
+        "margin_pct": 15.2079,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 5980,
+        "rep_votes": 7452,
+        "other_votes": 0,
+        "total_votes": 13432,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1472,
+        "margin_pct": 10.9589,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 3346,
+        "rep_votes": 4441,
+        "other_votes": 0,
+        "total_votes": 7787,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1095,
+        "margin_pct": 14.0619,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 3398,
+        "rep_votes": 4633,
+        "other_votes": 0,
+        "total_votes": 8031,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1235,
+        "margin_pct": 15.3779,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 1546,
+        "rep_votes": 2155,
+        "other_votes": 0,
+        "total_votes": 3701,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 609,
+        "margin_pct": 16.455,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 3500,
+        "rep_votes": 5460,
+        "other_votes": 0,
+        "total_votes": 8960,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1960,
+        "margin_pct": 21.875,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 4764,
+        "rep_votes": 4612,
+        "other_votes": 0,
+        "total_votes": 9376,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -152,
+        "margin_pct": -1.6212,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "12": {
+        "dem_votes": 4600,
+        "rep_votes": 6059,
+        "other_votes": 0,
+        "total_votes": 10659,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1459,
+        "margin_pct": 13.688,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 2627,
+        "rep_votes": 3367,
+        "other_votes": 0,
+        "total_votes": 5994,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 740,
+        "margin_pct": 12.3457,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "14": {
+        "dem_votes": 3838,
+        "rep_votes": 5514,
+        "other_votes": 0,
+        "total_votes": 9352,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1676,
+        "margin_pct": 17.9213,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 4092,
+        "rep_votes": 5281,
+        "other_votes": 0,
+        "total_votes": 9373,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1189,
+        "margin_pct": 12.6854,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 2171,
+        "rep_votes": 3645,
+        "other_votes": 0,
+        "total_votes": 5816,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1474,
+        "margin_pct": 25.3439,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 2852,
+        "rep_votes": 3943,
+        "other_votes": 0,
+        "total_votes": 6795,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1091,
+        "margin_pct": 16.0559,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 2938,
+        "rep_votes": 5514,
+        "other_votes": 0,
+        "total_votes": 8452,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2576,
+        "margin_pct": 30.478,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 3177,
+        "rep_votes": 4817,
+        "other_votes": 0,
+        "total_votes": 7994,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1640,
+        "margin_pct": 20.5154,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 3326,
+        "rep_votes": 3897,
+        "other_votes": 0,
+        "total_votes": 7223,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 571,
+        "margin_pct": 7.9053,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 3063,
+        "rep_votes": 6421,
+        "other_votes": 0,
+        "total_votes": 9484,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 3358,
+        "margin_pct": 35.407,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 2406,
+        "rep_votes": 4771,
+        "other_votes": 0,
+        "total_votes": 7177,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2365,
+        "margin_pct": 32.9525,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 3439,
+        "rep_votes": 5110,
+        "other_votes": 0,
+        "total_votes": 8549,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1671,
+        "margin_pct": 19.5461,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 3222,
+        "rep_votes": 5811,
+        "other_votes": 0,
+        "total_votes": 9033,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2589,
+        "margin_pct": 28.6616,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 3434,
+        "rep_votes": 4626,
+        "other_votes": 0,
+        "total_votes": 8060,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1192,
+        "margin_pct": 14.7891,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 2879,
+        "rep_votes": 4212,
+        "other_votes": 0,
+        "total_votes": 7091,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1333,
+        "margin_pct": 18.7985,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "27": {
+        "dem_votes": 3753,
+        "rep_votes": 4214,
+        "other_votes": 0,
+        "total_votes": 7967,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 461,
+        "margin_pct": 5.7864,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "28": {
+        "dem_votes": 5077,
+        "rep_votes": 4374,
+        "other_votes": 0,
+        "total_votes": 9451,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -703,
+        "margin_pct": -7.4384,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "29": {
+        "dem_votes": 4540,
+        "rep_votes": 5775,
+        "other_votes": 0,
+        "total_votes": 10315,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1235,
+        "margin_pct": 11.9729,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "30": {
+        "dem_votes": 5944,
+        "rep_votes": 1879,
+        "other_votes": 0,
+        "total_votes": 7823,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -4065,
+        "margin_pct": -51.9622,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "31": {
+        "dem_votes": 6154,
+        "rep_votes": 6632,
+        "other_votes": 0,
+        "total_votes": 12786,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 478,
+        "margin_pct": 3.7385,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "32": {
+        "dem_votes": 7140,
+        "rep_votes": 5401,
+        "other_votes": 0,
+        "total_votes": 12541,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -1739,
+        "margin_pct": -13.8665,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "33": {
+        "dem_votes": 5401,
+        "rep_votes": 7573,
+        "other_votes": 0,
+        "total_votes": 12974,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2172,
+        "margin_pct": 16.7412,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "34": {
+        "dem_votes": 10267,
+        "rep_votes": 5803,
+        "other_votes": 0,
+        "total_votes": 16070,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -4464,
+        "margin_pct": -27.7785,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "35": {
+        "dem_votes": 4029,
+        "rep_votes": 2816,
+        "other_votes": 0,
+        "total_votes": 6845,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -1213,
+        "margin_pct": -17.721,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 4366,
+        "rep_votes": 6825,
+        "other_votes": 0,
+        "total_votes": 11191,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2459,
+        "margin_pct": 21.973,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "37": {
+        "dem_votes": 4066,
+        "rep_votes": 3949,
+        "other_votes": 0,
+        "total_votes": 8015,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -117,
+        "margin_pct": -1.4598,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "38": {
+        "dem_votes": 4952,
+        "rep_votes": 3937,
+        "other_votes": 0,
+        "total_votes": 8889,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -1015,
+        "margin_pct": -11.4186,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "39": {
+        "dem_votes": 3841,
+        "rep_votes": 5151,
+        "other_votes": 0,
+        "total_votes": 8992,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1310,
+        "margin_pct": 14.5685,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "40": {
+        "dem_votes": 5546,
+        "rep_votes": 1352,
+        "other_votes": 0,
+        "total_votes": 6898,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -4194,
+        "margin_pct": -60.8002,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 11179,
+        "rep_votes": 4024,
+        "other_votes": 0,
+        "total_votes": 15203,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -7155,
+        "margin_pct": -47.0631,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "42": {
+        "dem_votes": 7291,
+        "rep_votes": 1039,
+        "other_votes": 0,
+        "total_votes": 8330,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -6252,
+        "margin_pct": -75.054,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "43": {
+        "dem_votes": 6525,
+        "rep_votes": 1020,
+        "other_votes": 0,
+        "total_votes": 7545,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -5505,
+        "margin_pct": -72.9622,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "44": {
+        "dem_votes": 6615,
+        "rep_votes": 1925,
+        "other_votes": 0,
+        "total_votes": 8540,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -4690,
+        "margin_pct": -54.918,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 5902,
+        "rep_votes": 7173,
+        "other_votes": 0,
+        "total_votes": 13075,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1271,
+        "margin_pct": 9.7208,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 5974,
+        "rep_votes": 4726,
+        "other_votes": 0,
+        "total_votes": 10700,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -1248,
+        "margin_pct": -11.6636,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "47": {
+        "dem_votes": 4285,
+        "rep_votes": 5333,
+        "other_votes": 0,
+        "total_votes": 9618,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1048,
+        "margin_pct": 10.8962,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "48": {
+        "dem_votes": 6596,
+        "rep_votes": 7675,
+        "other_votes": 0,
+        "total_votes": 14271,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1079,
+        "margin_pct": 7.5608,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 3400,
+        "rep_votes": 5307,
+        "other_votes": 0,
+        "total_votes": 8707,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1907,
+        "margin_pct": 21.9019,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 4702,
+        "rep_votes": 4761,
+        "other_votes": 0,
+        "total_votes": 9463,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 59,
+        "margin_pct": 0.6235,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 4235,
+        "rep_votes": 5242,
+        "other_votes": 0,
+        "total_votes": 9477,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1007,
+        "margin_pct": 10.6257,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "52": {
+        "dem_votes": 2522,
+        "rep_votes": 5260,
+        "other_votes": 0,
+        "total_votes": 7782,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2738,
+        "margin_pct": 35.1838,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 4183,
+        "rep_votes": 6683,
+        "other_votes": 0,
+        "total_votes": 10866,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2500,
+        "margin_pct": 23.0075,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "54": {
+        "dem_votes": 2821,
+        "rep_votes": 3827,
+        "other_votes": 0,
+        "total_votes": 6648,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1006,
+        "margin_pct": 15.1324,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "55": {
+        "dem_votes": 3880,
+        "rep_votes": 6301,
+        "other_votes": 0,
+        "total_votes": 10181,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2421,
+        "margin_pct": 23.7796,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "56": {
+        "dem_votes": 5606,
+        "rep_votes": 6520,
+        "other_votes": 0,
+        "total_votes": 12126,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 914,
+        "margin_pct": 7.5375,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 3034,
+        "rep_votes": 2193,
+        "other_votes": 0,
+        "total_votes": 5227,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -841,
+        "margin_pct": -16.0895,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "58": {
+        "dem_votes": 4274,
+        "rep_votes": 5943,
+        "other_votes": 0,
+        "total_votes": 10217,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1669,
+        "margin_pct": 16.3355,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 4122,
+        "rep_votes": 7000,
+        "other_votes": 0,
+        "total_votes": 11122,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2878,
+        "margin_pct": 25.8766,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "60": {
+        "dem_votes": 2609,
+        "rep_votes": 5516,
+        "other_votes": 0,
+        "total_votes": 8125,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2907,
+        "margin_pct": 35.7785,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "61": {
+        "dem_votes": 2338,
+        "rep_votes": 4634,
+        "other_votes": 0,
+        "total_votes": 6972,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2296,
+        "margin_pct": 32.9317,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "62": {
+        "dem_votes": 4057,
+        "rep_votes": 4846,
+        "other_votes": 0,
+        "total_votes": 8903,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 789,
+        "margin_pct": 8.8622,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "63": {
+        "dem_votes": 3193,
+        "rep_votes": 5041,
+        "other_votes": 0,
+        "total_votes": 8234,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1848,
+        "margin_pct": 22.4435,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "64": {
+        "dem_votes": 2882,
+        "rep_votes": 4439,
+        "other_votes": 0,
+        "total_votes": 7321,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1557,
+        "margin_pct": 21.2676,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "65": {
+        "dem_votes": 3719,
+        "rep_votes": 4444,
+        "other_votes": 0,
+        "total_votes": 8163,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 725,
+        "margin_pct": 8.8815,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "66": {
+        "dem_votes": 2353,
+        "rep_votes": 5429,
+        "other_votes": 0,
+        "total_votes": 7782,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 3076,
+        "margin_pct": 39.5271,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "67": {
+        "dem_votes": 3638,
+        "rep_votes": 3454,
+        "other_votes": 0,
+        "total_votes": 7092,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -184,
+        "margin_pct": -2.5945,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "68": {
+        "dem_votes": 3904,
+        "rep_votes": 5946,
+        "other_votes": 0,
+        "total_votes": 9850,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2042,
+        "margin_pct": 20.731,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "69": {
+        "dem_votes": 2559,
+        "rep_votes": 3893,
+        "other_votes": 0,
+        "total_votes": 6452,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1334,
+        "margin_pct": 20.6758,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "70": {
+        "dem_votes": 3671,
+        "rep_votes": 4450,
+        "other_votes": 0,
+        "total_votes": 8121,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 779,
+        "margin_pct": 9.5924,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "71": {
+        "dem_votes": 2565,
+        "rep_votes": 5717,
+        "other_votes": 0,
+        "total_votes": 8282,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 3152,
+        "margin_pct": 38.0584,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "72": {
+        "dem_votes": 4422,
+        "rep_votes": 4476,
+        "other_votes": 0,
+        "total_votes": 8898,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 54,
+        "margin_pct": 0.6069,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "73": {
+        "dem_votes": 4067,
+        "rep_votes": 5251,
+        "other_votes": 0,
+        "total_votes": 9318,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1184,
+        "margin_pct": 12.7066,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "74": {
+        "dem_votes": 4201,
+        "rep_votes": 5188,
+        "other_votes": 0,
+        "total_votes": 9389,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 987,
+        "margin_pct": 10.5123,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "75": {
+        "dem_votes": 4734,
+        "rep_votes": 2804,
+        "other_votes": 0,
+        "total_votes": 7538,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -1930,
+        "margin_pct": -25.6036,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "76": {
+        "dem_votes": 6124,
+        "rep_votes": 3278,
+        "other_votes": 0,
+        "total_votes": 9402,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -2846,
+        "margin_pct": -30.2702,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "77": {
+        "dem_votes": 4968,
+        "rep_votes": 1625,
+        "other_votes": 0,
+        "total_votes": 6593,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -3343,
+        "margin_pct": -50.7053,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "78": {
+        "dem_votes": 2524,
+        "rep_votes": 5016,
+        "other_votes": 0,
+        "total_votes": 7540,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2492,
+        "margin_pct": 33.0504,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 5234,
+        "rep_votes": 3189,
+        "other_votes": 0,
+        "total_votes": 8423,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -2045,
+        "margin_pct": -24.2788,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "80": {
+        "dem_votes": 2701,
+        "rep_votes": 5924,
+        "other_votes": 0,
+        "total_votes": 8625,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 3223,
+        "margin_pct": 37.3681,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "81": {
+        "dem_votes": 3453,
+        "rep_votes": 5298,
+        "other_votes": 0,
+        "total_votes": 8751,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1845,
+        "margin_pct": 21.0833,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "82": {
+        "dem_votes": 2012,
+        "rep_votes": 5373,
+        "other_votes": 0,
+        "total_votes": 7385,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 3361,
+        "margin_pct": 45.5112,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "83": {
+        "dem_votes": 2294,
+        "rep_votes": 7278,
+        "other_votes": 0,
+        "total_votes": 9572,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 4984,
+        "margin_pct": 52.0685,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "84": {
+        "dem_votes": 1799,
+        "rep_votes": 3170,
+        "other_votes": 0,
+        "total_votes": 4969,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1371,
+        "margin_pct": 27.5911,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "85": {
+        "dem_votes": 2417,
+        "rep_votes": 7145,
+        "other_votes": 0,
+        "total_votes": 9562,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 4728,
+        "margin_pct": 49.4457,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "86": {
+        "dem_votes": 2026,
+        "rep_votes": 5013,
+        "other_votes": 0,
+        "total_votes": 7039,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 2987,
+        "margin_pct": 42.435,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "87": {
+        "dem_votes": 1198,
+        "rep_votes": 1998,
+        "other_votes": 0,
+        "total_votes": 3196,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 800,
+        "margin_pct": 25.0313,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "88": {
+        "dem_votes": 4056,
+        "rep_votes": 4360,
+        "other_votes": 0,
+        "total_votes": 8416,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 304,
+        "margin_pct": 3.6122,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "89": {
+        "dem_votes": 1413,
+        "rep_votes": 4742,
+        "other_votes": 0,
+        "total_votes": 6155,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 3329,
+        "margin_pct": 54.0861,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "90": {
+        "dem_votes": 1930,
+        "rep_votes": 6005,
+        "other_votes": 0,
+        "total_votes": 7935,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 4075,
+        "margin_pct": 51.3548,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 2226,
+        "rep_votes": 3193,
+        "other_votes": 0,
+        "total_votes": 5419,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 967,
+        "margin_pct": 17.8446,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "92": {
+        "dem_votes": 3546,
+        "rep_votes": 4879,
+        "other_votes": 0,
+        "total_votes": 8425,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1333,
+        "margin_pct": 15.822,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "93": {
+        "dem_votes": 4808,
+        "rep_votes": 4174,
+        "other_votes": 0,
+        "total_votes": 8982,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -634,
+        "margin_pct": -7.0586,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "94": {
+        "dem_votes": 3546,
+        "rep_votes": 4892,
+        "other_votes": 0,
+        "total_votes": 8438,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1346,
+        "margin_pct": 15.9516,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "95": {
+        "dem_votes": 5085,
+        "rep_votes": 4454,
+        "other_votes": 0,
+        "total_votes": 9539,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -631,
+        "margin_pct": -6.6149,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "96": {
+        "dem_votes": 564,
+        "rep_votes": 735,
+        "other_votes": 0,
+        "total_votes": 1299,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 171,
+        "margin_pct": 13.164,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "97": {
+        "dem_votes": 1173,
+        "rep_votes": 2373,
+        "other_votes": 0,
+        "total_votes": 3546,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1200,
+        "margin_pct": 33.8409,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "98": {
+        "dem_votes": 3577,
+        "rep_votes": 4997,
+        "other_votes": 0,
+        "total_votes": 8574,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 1420,
+        "margin_pct": 16.5617,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "99": {
+        "dem_votes": 2910,
+        "rep_votes": 2580,
+        "other_votes": 0,
+        "total_votes": 5490,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": -330,
+        "margin_pct": -6.0109,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "100": {
+        "dem_votes": 3251,
+        "rep_votes": 4233,
+        "other_votes": 0,
+        "total_votes": 7484,
+        "dem_candidate": "Jack Conway / Sannie Overly",
+        "rep_candidate": "Matt Bevin / Jenean Hampton",
+        "margin": 982,
+        "margin_pct": 13.1213,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

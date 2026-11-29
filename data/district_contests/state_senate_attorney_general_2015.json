@@ -1,0 +1,553 @@
+{
+  "year": 2015,
+  "scope": "state_senate",
+  "contest_type": "attorney_general",
+  "meta": {
+    "source": "data/openelections-data-ky",
+    "source_status": "OpenElections precinct compilation",
+    "office": "Attorney General",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 91.42,
+    "matched_two_party_votes": 874800,
+    "source_two_party_votes": 956933,
+    "unmatched_precinct_keys": 278,
+    "counties_with_precinct_results": 120,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 11109,
+        "rep_votes": 13627,
+        "other_votes": 0,
+        "total_votes": 24736,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 2518,
+        "margin_pct": 10.1795,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 12811,
+        "rep_votes": 15215,
+        "other_votes": 0,
+        "total_votes": 28026,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 2404,
+        "margin_pct": 8.5777,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 7868,
+        "rep_votes": 10238,
+        "other_votes": 0,
+        "total_votes": 18106,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 2370,
+        "margin_pct": 13.0896,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 13553,
+        "rep_votes": 11428,
+        "other_votes": 0,
+        "total_votes": 24981,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -2125,
+        "margin_pct": -8.5065,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "5": {
+        "dem_votes": 10427,
+        "rep_votes": 12481,
+        "other_votes": 0,
+        "total_votes": 22908,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 2054,
+        "margin_pct": 8.9663,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 14685,
+        "rep_votes": 15965,
+        "other_votes": 0,
+        "total_votes": 30650,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 1280,
+        "margin_pct": 4.1762,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 13276,
+        "rep_votes": 15002,
+        "other_votes": 0,
+        "total_votes": 28278,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 1726,
+        "margin_pct": 6.1037,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 10810,
+        "rep_votes": 9779,
+        "other_votes": 0,
+        "total_votes": 20589,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -1031,
+        "margin_pct": -5.0075,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "9": {
+        "dem_votes": 9565,
+        "rep_votes": 11433,
+        "other_votes": 0,
+        "total_votes": 20998,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 1868,
+        "margin_pct": 8.8961,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 9460,
+        "rep_votes": 10406,
+        "other_votes": 0,
+        "total_votes": 19866,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 946,
+        "margin_pct": 4.7619,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 7566,
+        "rep_votes": 11797,
+        "other_votes": 0,
+        "total_votes": 19363,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 4231,
+        "margin_pct": 21.851,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 16093,
+        "rep_votes": 17077,
+        "other_votes": 0,
+        "total_votes": 33170,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 984,
+        "margin_pct": 2.9665,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 15638,
+        "rep_votes": 7410,
+        "other_votes": 0,
+        "total_votes": 23048,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -8228,
+        "margin_pct": -35.6994,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "14": {
+        "dem_votes": 12058,
+        "rep_votes": 12147,
+        "other_votes": 0,
+        "total_votes": 24205,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 89,
+        "margin_pct": 0.3677,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 7226,
+        "rep_votes": 17488,
+        "other_votes": 0,
+        "total_votes": 24714,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 10262,
+        "margin_pct": 41.523,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 9491,
+        "rep_votes": 14451,
+        "other_votes": 0,
+        "total_votes": 23942,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 4960,
+        "margin_pct": 20.7167,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 10413,
+        "rep_votes": 11903,
+        "other_votes": 0,
+        "total_votes": 22316,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 1490,
+        "margin_pct": 6.6768,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 7919,
+        "rep_votes": 7074,
+        "other_votes": 0,
+        "total_votes": 14993,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -845,
+        "margin_pct": -5.636,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "19": {
+        "dem_votes": 23018,
+        "rep_votes": 10884,
+        "other_votes": 0,
+        "total_votes": 33902,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -12134,
+        "margin_pct": -35.7914,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "20": {
+        "dem_votes": 9314,
+        "rep_votes": 9358,
+        "other_votes": 0,
+        "total_votes": 18672,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 44,
+        "margin_pct": 0.2356,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 5698,
+        "rep_votes": 13379,
+        "other_votes": 0,
+        "total_votes": 19077,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 7681,
+        "margin_pct": 40.2631,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 11922,
+        "rep_votes": 14016,
+        "other_votes": 0,
+        "total_votes": 25938,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 2094,
+        "margin_pct": 8.0731,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 11102,
+        "rep_votes": 12129,
+        "other_votes": 0,
+        "total_votes": 23231,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 1027,
+        "margin_pct": 4.4208,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 11534,
+        "rep_votes": 11625,
+        "other_votes": 0,
+        "total_votes": 23159,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 91,
+        "margin_pct": 0.3929,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 5648,
+        "rep_votes": 13565,
+        "other_votes": 0,
+        "total_votes": 19213,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 7917,
+        "margin_pct": 41.2065,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 20153,
+        "rep_votes": 12218,
+        "other_votes": 0,
+        "total_votes": 32371,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -7935,
+        "margin_pct": -24.5127,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "27": {
+        "dem_votes": 12614,
+        "rep_votes": 10741,
+        "other_votes": 0,
+        "total_votes": 23355,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -1873,
+        "margin_pct": -8.0197,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "28": {
+        "dem_votes": 13087,
+        "rep_votes": 11787,
+        "other_votes": 0,
+        "total_votes": 24874,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -1300,
+        "margin_pct": -5.2263,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "29": {
+        "dem_votes": 10177,
+        "rep_votes": 8580,
+        "other_votes": 0,
+        "total_votes": 18757,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -1597,
+        "margin_pct": -8.5142,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "30": {
+        "dem_votes": 4695,
+        "rep_votes": 6948,
+        "other_votes": 0,
+        "total_votes": 11643,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 2253,
+        "margin_pct": 19.3507,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "31": {
+        "dem_votes": 7963,
+        "rep_votes": 7945,
+        "other_votes": 0,
+        "total_votes": 15908,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -18,
+        "margin_pct": -0.1132,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "32": {
+        "dem_votes": 7960,
+        "rep_votes": 10931,
+        "other_votes": 0,
+        "total_votes": 18891,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 2971,
+        "margin_pct": 15.7271,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "33": {
+        "dem_votes": 18297,
+        "rep_votes": 3333,
+        "other_votes": 0,
+        "total_votes": 21630,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -14964,
+        "margin_pct": -69.1817,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "34": {
+        "dem_votes": 12111,
+        "rep_votes": 12996,
+        "other_votes": 0,
+        "total_votes": 25107,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 885,
+        "margin_pct": 3.5249,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 13835,
+        "rep_votes": 4828,
+        "other_votes": 0,
+        "total_votes": 18663,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -9007,
+        "margin_pct": -48.2613,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 15069,
+        "rep_votes": 16568,
+        "other_votes": 0,
+        "total_votes": 31637,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 1499,
+        "margin_pct": 4.7381,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "37": {
+        "dem_votes": 13871,
+        "rep_votes": 8001,
+        "other_votes": 0,
+        "total_votes": 21872,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": -5870,
+        "margin_pct": -26.838,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "38": {
+        "dem_votes": 10436,
+        "rep_votes": 11575,
+        "other_votes": 0,
+        "total_votes": 22011,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Whitney H. Westerfield",
+        "margin": 1139,
+        "margin_pct": 5.1747,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

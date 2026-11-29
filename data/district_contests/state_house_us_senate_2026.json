@@ -1,0 +1,1423 @@
+{
+  "year": 2026,
+  "scope": "state_house",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "data/2026-general/20261103__ky__general__precinct_unofficial.csv",
+    "source_status": "unofficial",
+    "target_precincts": "2020 VTDs",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 100.0,
+    "matched_two_party_votes": 1397226,
+    "source_two_party_votes": 1397226,
+    "unmatched_precinct_keys": 0,
+    "bridge": "data/crosswalks/precinct_2026_to_vtd20.csv",
+    "aliases": "data/crosswalks/precinct_2026_aliases.csv",
+    "note": "2026 precinct votes are estimated on 2020 VTDs using area overlap; results are unofficial.",
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 4173,
+        "rep_votes": 9815,
+        "other_votes": 280,
+        "total_votes": 14268,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5642,
+        "margin_pct": 39.543,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 3523,
+        "rep_votes": 9629,
+        "other_votes": 229,
+        "total_votes": 13381,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 6106,
+        "margin_pct": 45.6319,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 5498,
+        "rep_votes": 8122,
+        "other_votes": 267,
+        "total_votes": 13887,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 2624,
+        "margin_pct": 18.8954,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 4311,
+        "rep_votes": 8714,
+        "other_votes": 420,
+        "total_votes": 13445,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4403,
+        "margin_pct": 32.7482,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 5005,
+        "rep_votes": 8882,
+        "other_votes": 299,
+        "total_votes": 14186,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 3877,
+        "margin_pct": 27.3298,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 4221,
+        "rep_votes": 11183,
+        "other_votes": 356,
+        "total_votes": 15760,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 6962,
+        "margin_pct": 44.1751,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 6446,
+        "rep_votes": 7967,
+        "other_votes": 355,
+        "total_votes": 14768,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 1521,
+        "margin_pct": 10.2993,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 4447,
+        "rep_votes": 7779,
+        "other_votes": 281,
+        "total_votes": 12507,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 3332,
+        "margin_pct": 26.6411,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 2638,
+        "rep_votes": 3777,
+        "other_votes": 115,
+        "total_votes": 6530,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 1139,
+        "margin_pct": 17.4426,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 5460,
+        "rep_votes": 10043,
+        "other_votes": 362,
+        "total_votes": 15865,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4583,
+        "margin_pct": 28.8875,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 5403,
+        "rep_votes": 7745,
+        "other_votes": 360,
+        "total_votes": 13508,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 2342,
+        "margin_pct": 17.3379,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 3336,
+        "rep_votes": 9781,
+        "other_votes": 425,
+        "total_votes": 13542,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 6445,
+        "margin_pct": 47.5927,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 5745,
+        "rep_votes": 6806,
+        "other_votes": 290,
+        "total_votes": 12841,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 1061,
+        "margin_pct": 8.2626,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "14": {
+        "dem_votes": 3996,
+        "rep_votes": 9635,
+        "other_votes": 405,
+        "total_votes": 14036,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5639,
+        "margin_pct": 40.1753,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 3610,
+        "rep_votes": 9088,
+        "other_votes": 297,
+        "total_votes": 12995,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5478,
+        "margin_pct": 42.1547,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 3568,
+        "rep_votes": 8877,
+        "other_votes": 364,
+        "total_votes": 12809,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5309,
+        "margin_pct": 41.4474,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 6176,
+        "rep_votes": 6463,
+        "other_votes": 184,
+        "total_votes": 12823,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 287,
+        "margin_pct": 2.2382,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 3596,
+        "rep_votes": 9131,
+        "other_votes": 254,
+        "total_votes": 12981,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5535,
+        "margin_pct": 42.6392,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 5489,
+        "rep_votes": 8574,
+        "other_votes": 236,
+        "total_votes": 14299,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 3085,
+        "margin_pct": 21.5749,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 6318,
+        "rep_votes": 5403,
+        "other_votes": 162,
+        "total_votes": 11883,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -915,
+        "margin_pct": -7.7001,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "21": {
+        "dem_votes": 2856,
+        "rep_votes": 11715,
+        "other_votes": 338,
+        "total_votes": 14909,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 8859,
+        "margin_pct": 59.4205,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 3992,
+        "rep_votes": 8764,
+        "other_votes": 289,
+        "total_votes": 13045,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4772,
+        "margin_pct": 36.5811,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 3845,
+        "rep_votes": 7908,
+        "other_votes": 226,
+        "total_votes": 11979,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4063,
+        "margin_pct": 33.9177,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 3423,
+        "rep_votes": 10000,
+        "other_votes": 358,
+        "total_votes": 13781,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 6577,
+        "margin_pct": 47.7251,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 6139,
+        "rep_votes": 6853,
+        "other_votes": 280,
+        "total_votes": 13272,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 714,
+        "margin_pct": 5.3797,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 4052,
+        "rep_votes": 7579,
+        "other_votes": 262,
+        "total_votes": 11893,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 3527,
+        "margin_pct": 29.6561,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "27": {
+        "dem_votes": 4636,
+        "rep_votes": 7370,
+        "other_votes": 350,
+        "total_votes": 12356,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 2734,
+        "margin_pct": 22.1269,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "28": {
+        "dem_votes": 7200,
+        "rep_votes": 5885,
+        "other_votes": 195,
+        "total_votes": 13280,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -1315,
+        "margin_pct": -9.9021,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "29": {
+        "dem_votes": 9688,
+        "rep_votes": 8376,
+        "other_votes": 226,
+        "total_votes": 18290,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -1312,
+        "margin_pct": -7.1733,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "30": {
+        "dem_votes": 7801,
+        "rep_votes": 2003,
+        "other_votes": 99,
+        "total_votes": 9903,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -5798,
+        "margin_pct": -58.5479,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "31": {
+        "dem_votes": 10395,
+        "rep_votes": 7612,
+        "other_votes": 216,
+        "total_votes": 18223,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -2783,
+        "margin_pct": -15.2719,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "32": {
+        "dem_votes": 12546,
+        "rep_votes": 5899,
+        "other_votes": 219,
+        "total_votes": 18664,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -6647,
+        "margin_pct": -35.614,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "33": {
+        "dem_votes": 9801,
+        "rep_votes": 9177,
+        "other_votes": 273,
+        "total_votes": 19251,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -624,
+        "margin_pct": -3.2414,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "34": {
+        "dem_votes": 15585,
+        "rep_votes": 6011,
+        "other_votes": 238,
+        "total_votes": 21834,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -9574,
+        "margin_pct": -43.849,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "35": {
+        "dem_votes": 6010,
+        "rep_votes": 3440,
+        "other_votes": 129,
+        "total_votes": 9579,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -2570,
+        "margin_pct": -26.8295,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 10437,
+        "rep_votes": 10203,
+        "other_votes": 235,
+        "total_votes": 20875,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -234,
+        "margin_pct": -1.121,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "37": {
+        "dem_votes": 6278,
+        "rep_votes": 5736,
+        "other_votes": 177,
+        "total_votes": 12191,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -542,
+        "margin_pct": -4.4459,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "38": {
+        "dem_votes": 7261,
+        "rep_votes": 4734,
+        "other_votes": 169,
+        "total_votes": 12164,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -2527,
+        "margin_pct": -20.7744,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "39": {
+        "dem_votes": 7770,
+        "rep_votes": 7703,
+        "other_votes": 291,
+        "total_votes": 15764,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -67,
+        "margin_pct": -0.425,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "40": {
+        "dem_votes": 7735,
+        "rep_votes": 1507,
+        "other_votes": 107,
+        "total_votes": 9349,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -6228,
+        "margin_pct": -66.6168,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 16531,
+        "rep_votes": 4117,
+        "other_votes": 207,
+        "total_votes": 20855,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -12414,
+        "margin_pct": -59.5253,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "42": {
+        "dem_votes": 10067,
+        "rep_votes": 928,
+        "other_votes": 98,
+        "total_votes": 11093,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -9139,
+        "margin_pct": -82.3853,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "43": {
+        "dem_votes": 9287,
+        "rep_votes": 1095,
+        "other_votes": 88,
+        "total_votes": 10470,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -8192,
+        "margin_pct": -78.2426,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "44": {
+        "dem_votes": 9550,
+        "rep_votes": 2395,
+        "other_votes": 109,
+        "total_votes": 12054,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -7155,
+        "margin_pct": -59.3579,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 10870,
+        "rep_votes": 9724,
+        "other_votes": 277,
+        "total_votes": 20871,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -1146,
+        "margin_pct": -5.4909,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "46": {
+        "dem_votes": 9864,
+        "rep_votes": 5598,
+        "other_votes": 206,
+        "total_votes": 15668,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -4266,
+        "margin_pct": -27.2275,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "47": {
+        "dem_votes": 4293,
+        "rep_votes": 10054,
+        "other_votes": 539,
+        "total_votes": 14886,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5761,
+        "margin_pct": 38.7008,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "48": {
+        "dem_votes": 11777,
+        "rep_votes": 10011,
+        "other_votes": 241,
+        "total_votes": 22029,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -1766,
+        "margin_pct": -8.0167,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "49": {
+        "dem_votes": 4641,
+        "rep_votes": 10144,
+        "other_votes": 307,
+        "total_votes": 15092,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5503,
+        "margin_pct": 36.463,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 5894,
+        "rep_votes": 9875,
+        "other_votes": 410,
+        "total_votes": 16179,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 3981,
+        "margin_pct": 24.606,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 4508,
+        "rep_votes": 9805,
+        "other_votes": 341,
+        "total_votes": 14654,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5297,
+        "margin_pct": 36.1471,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "52": {
+        "dem_votes": 2702,
+        "rep_votes": 9865,
+        "other_votes": 362,
+        "total_votes": 12929,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 7163,
+        "margin_pct": 55.4026,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 4967,
+        "rep_votes": 11325,
+        "other_votes": 388,
+        "total_votes": 16680,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 6358,
+        "margin_pct": 38.1175,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "54": {
+        "dem_votes": 5113,
+        "rep_votes": 9151,
+        "other_votes": 331,
+        "total_votes": 14595,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4038,
+        "margin_pct": 27.667,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "55": {
+        "dem_votes": 5289,
+        "rep_votes": 10509,
+        "other_votes": 532,
+        "total_votes": 16330,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5220,
+        "margin_pct": 31.9657,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "56": {
+        "dem_votes": 8671,
+        "rep_votes": 10297,
+        "other_votes": 467,
+        "total_votes": 19435,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 1626,
+        "margin_pct": 8.3663,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 8972,
+        "rep_votes": 6648,
+        "other_votes": 395,
+        "total_votes": 16015,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -2324,
+        "margin_pct": -14.5114,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "58": {
+        "dem_votes": 6564,
+        "rep_votes": 10105,
+        "other_votes": 416,
+        "total_votes": 17085,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 3541,
+        "margin_pct": 20.7258,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 8084,
+        "rep_votes": 10369,
+        "other_votes": 406,
+        "total_votes": 18859,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 2285,
+        "margin_pct": 12.1162,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "60": {
+        "dem_votes": 6663,
+        "rep_votes": 9514,
+        "other_votes": 368,
+        "total_votes": 16545,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 2851,
+        "margin_pct": 17.2318,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "61": {
+        "dem_votes": 3634,
+        "rep_votes": 9487,
+        "other_votes": 323,
+        "total_votes": 13444,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5853,
+        "margin_pct": 43.5361,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "62": {
+        "dem_votes": 7173,
+        "rep_votes": 8833,
+        "other_votes": 353,
+        "total_votes": 16359,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 1660,
+        "margin_pct": 10.1473,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "63": {
+        "dem_votes": 7057,
+        "rep_votes": 7148,
+        "other_votes": 356,
+        "total_votes": 14561,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 91,
+        "margin_pct": 0.625,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "64": {
+        "dem_votes": 6820,
+        "rep_votes": 7729,
+        "other_votes": 367,
+        "total_votes": 14916,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 909,
+        "margin_pct": 6.0941,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "65": {
+        "dem_votes": 7556,
+        "rep_votes": 6137,
+        "other_votes": 295,
+        "total_votes": 13988,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -1419,
+        "margin_pct": -10.1444,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "66": {
+        "dem_votes": 5852,
+        "rep_votes": 9436,
+        "other_votes": 362,
+        "total_votes": 15650,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 3584,
+        "margin_pct": 22.901,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "67": {
+        "dem_votes": 8150,
+        "rep_votes": 5660,
+        "other_votes": 344,
+        "total_votes": 14154,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -2490,
+        "margin_pct": -17.5922,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "68": {
+        "dem_votes": 7858,
+        "rep_votes": 10035,
+        "other_votes": 434,
+        "total_votes": 18327,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 2177,
+        "margin_pct": 11.8786,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "69": {
+        "dem_votes": 5542,
+        "rep_votes": 5831,
+        "other_votes": 317,
+        "total_votes": 11690,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 289,
+        "margin_pct": 2.4722,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "70": {
+        "dem_votes": 4918,
+        "rep_votes": 10361,
+        "other_votes": 555,
+        "total_votes": 15834,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5443,
+        "margin_pct": 34.3754,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "71": {
+        "dem_votes": 3876,
+        "rep_votes": 8381,
+        "other_votes": 266,
+        "total_votes": 12523,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4505,
+        "margin_pct": 35.9738,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "72": {
+        "dem_votes": 4621,
+        "rep_votes": 9294,
+        "other_votes": 435,
+        "total_votes": 14350,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4673,
+        "margin_pct": 32.5645,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "73": {
+        "dem_votes": 6744,
+        "rep_votes": 9000,
+        "other_votes": 346,
+        "total_votes": 16090,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 2256,
+        "margin_pct": 14.0211,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "74": {
+        "dem_votes": 4917,
+        "rep_votes": 9755,
+        "other_votes": 410,
+        "total_votes": 15082,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4838,
+        "margin_pct": 32.078,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "75": {
+        "dem_votes": 8844,
+        "rep_votes": 3454,
+        "other_votes": 205,
+        "total_votes": 12503,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -5390,
+        "margin_pct": -43.1097,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "76": {
+        "dem_votes": 11567,
+        "rep_votes": 4906,
+        "other_votes": 225,
+        "total_votes": 16698,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -6661,
+        "margin_pct": -39.891,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "77": {
+        "dem_votes": 11603,
+        "rep_votes": 2749,
+        "other_votes": 178,
+        "total_votes": 14530,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -8854,
+        "margin_pct": -60.936,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "78": {
+        "dem_votes": 4403,
+        "rep_votes": 9766,
+        "other_votes": 436,
+        "total_votes": 14605,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5363,
+        "margin_pct": 36.7203,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 9464,
+        "rep_votes": 4304,
+        "other_votes": 178,
+        "total_votes": 13946,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -5160,
+        "margin_pct": -36.9999,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "80": {
+        "dem_votes": 3428,
+        "rep_votes": 9229,
+        "other_votes": 269,
+        "total_votes": 12926,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5801,
+        "margin_pct": 44.8785,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "81": {
+        "dem_votes": 6586,
+        "rep_votes": 9021,
+        "other_votes": 282,
+        "total_votes": 15889,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 2435,
+        "margin_pct": 15.3251,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "82": {
+        "dem_votes": 2207,
+        "rep_votes": 7389,
+        "other_votes": 198,
+        "total_votes": 9794,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5182,
+        "margin_pct": 52.9099,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "83": {
+        "dem_votes": 2477,
+        "rep_votes": 11088,
+        "other_votes": 259,
+        "total_votes": 13824,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 8611,
+        "margin_pct": 62.2902,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "84": {
+        "dem_votes": 3536,
+        "rep_votes": 8439,
+        "other_votes": 397,
+        "total_votes": 12372,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4903,
+        "margin_pct": 39.6298,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "85": {
+        "dem_votes": 3364,
+        "rep_votes": 9772,
+        "other_votes": 299,
+        "total_votes": 13435,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 6408,
+        "margin_pct": 47.6963,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "86": {
+        "dem_votes": 2142,
+        "rep_votes": 7377,
+        "other_votes": 225,
+        "total_votes": 9744,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5235,
+        "margin_pct": 53.7254,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "87": {
+        "dem_votes": 2062,
+        "rep_votes": 7423,
+        "other_votes": 226,
+        "total_votes": 9711,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5361,
+        "margin_pct": 55.2054,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "88": {
+        "dem_votes": 10019,
+        "rep_votes": 7630,
+        "other_votes": 263,
+        "total_votes": 17912,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -2389,
+        "margin_pct": -13.3374,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "89": {
+        "dem_votes": 3741,
+        "rep_votes": 10039,
+        "other_votes": 416,
+        "total_votes": 14196,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 6298,
+        "margin_pct": 44.3646,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "90": {
+        "dem_votes": 1984,
+        "rep_votes": 8908,
+        "other_votes": 231,
+        "total_votes": 11123,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 6924,
+        "margin_pct": 62.2494,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 5273,
+        "rep_votes": 8480,
+        "other_votes": 349,
+        "total_votes": 14102,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 3207,
+        "margin_pct": 22.7415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "92": {
+        "dem_votes": 3867,
+        "rep_votes": 9511,
+        "other_votes": 396,
+        "total_votes": 13774,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5644,
+        "margin_pct": 40.9758,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "93": {
+        "dem_votes": 9487,
+        "rep_votes": 5428,
+        "other_votes": 223,
+        "total_votes": 15138,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": -4059,
+        "margin_pct": -26.8133,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "94": {
+        "dem_votes": 3042,
+        "rep_votes": 8018,
+        "other_votes": 384,
+        "total_votes": 11444,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4976,
+        "margin_pct": 43.4813,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "95": {
+        "dem_votes": 4477,
+        "rep_votes": 8691,
+        "other_votes": 490,
+        "total_votes": 13658,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4214,
+        "margin_pct": 30.8537,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "96": {
+        "dem_votes": 3368,
+        "rep_votes": 8143,
+        "other_votes": 424,
+        "total_votes": 11935,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 4775,
+        "margin_pct": 40.0084,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "97": {
+        "dem_votes": 2254,
+        "rep_votes": 8104,
+        "other_votes": 237,
+        "total_votes": 10595,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 5850,
+        "margin_pct": 55.2147,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "98": {
+        "dem_votes": 4577,
+        "rep_votes": 8243,
+        "other_votes": 340,
+        "total_votes": 13160,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 3666,
+        "margin_pct": 27.8571,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "99": {
+        "dem_votes": 4803,
+        "rep_votes": 7194,
+        "other_votes": 349,
+        "total_votes": 12346,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 2391,
+        "margin_pct": 19.3666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "100": {
+        "dem_votes": 4348,
+        "rep_votes": 7058,
+        "other_votes": 296,
+        "total_votes": 11702,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Andy Barr",
+        "margin": 2710,
+        "margin_pct": 23.1584,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

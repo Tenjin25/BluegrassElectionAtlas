@@ -1,0 +1,18 @@
+{
+  "dataset": "doi:10.7910/DVN/K7760H",
+  "provider": "Voting and Election Science Team",
+  "files": [
+    {
+      "file": "ky_2020.zip",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/6550200",
+      "bytes": 6640052,
+      "sha256": "e1edf733dfd3e57127cb88613bf3ce4a83abb686d007a0178b97d77679044afb"
+    },
+    {
+      "file": "ky_2020_vtd_estimates.zip",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/6550199",
+      "bytes": 19985437,
+      "sha256": "b2232bb5ad63e7b6d1d6a71cd428df4947ded4bf4b4966e9b1fa89fd0986f258"
+    }
+  ]
+}

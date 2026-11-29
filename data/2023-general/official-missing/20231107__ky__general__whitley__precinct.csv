@@ -1,0 +1,73 @@
+county,precinct,office,district,party,candidate,votes
+Whitley,A101,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,29
+Whitley,A101,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",13
+Whitley,A103,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,84
+Whitley,A103,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",234
+Whitley,A104,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,57
+Whitley,A104,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",193
+Whitley,A105,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,41
+Whitley,A105,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",109
+Whitley,A106,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,95
+Whitley,A106,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",177
+Whitley,A107,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,92
+Whitley,A107,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",81
+Whitley,A109,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,147
+Whitley,A109,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",231
+Whitley,A111,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,51
+Whitley,A111,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",123
+Whitley,B101,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,173
+Whitley,B101,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",313
+Whitley,B102,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,23
+Whitley,B102,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",55
+Whitley,B104,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,41
+Whitley,B104,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",73
+Whitley,B105,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,118
+Whitley,B105,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",204
+Whitley,B106,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,151
+Whitley,B106,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",225
+Whitley,B107,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,148
+Whitley,B107,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",329
+Whitley,B108,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,58
+Whitley,B108,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",48
+Whitley,B109,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,73
+Whitley,B109,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",61
+Whitley,B110,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,163
+Whitley,B110,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",253
+Whitley,C101,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,21
+Whitley,C101,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",48
+Whitley,C102,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,22
+Whitley,C102,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",36
+Whitley,C103,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,2
+Whitley,C103,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",19
+Whitley,C104,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,68
+Whitley,C104,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",103
+Whitley,C105,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,23
+Whitley,C105,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",45
+Whitley,C106,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,35
+Whitley,C106,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",122
+Whitley,C107,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,64
+Whitley,C107,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",163
+Whitley,C108,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,33
+Whitley,C108,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",117
+Whitley,C109,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,53
+Whitley,C109,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",54
+Whitley,C110,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,32
+Whitley,C110,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",68
+Whitley,C111,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,55
+Whitley,C111,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",82
+Whitley,C112,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,28
+Whitley,C112,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",113
+Whitley,C113,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,29
+Whitley,C113,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",63
+Whitley,C114,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,37
+Whitley,C114,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",123
+Whitley,D101,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,115
+Whitley,D101,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",339
+Whitley,D102,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,146
+Whitley,D102,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",294
+Whitley,D104,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,143
+Whitley,D104,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",408
+Whitley,D105,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,85
+Whitley,D105,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",156
+Whitley,D106,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,162
+Whitley,D106,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",465

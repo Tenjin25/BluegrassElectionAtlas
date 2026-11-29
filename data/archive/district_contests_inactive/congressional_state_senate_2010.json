@@ -1,0 +1,100 @@
+{
+  "year": 2010,
+  "scope": "congressional",
+  "contest_type": "state_senate",
+  "meta": {
+    "source": "data/atlas/mapped_results.json",
+    "office": "State Senate",
+    "match_coverage_pct": 59.45,
+    "district_lines_year": 2022,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 39470,
+        "rep_votes": 26904,
+        "other_votes": 0,
+        "total_votes": 66374,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -12566,
+        "margin_pct": -18.9321,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 37859,
+        "rep_votes": 49741,
+        "other_votes": 0,
+        "total_votes": 87600,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 11882,
+        "margin_pct": 13.5639,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 28553,
+        "rep_votes": 45503,
+        "other_votes": 0,
+        "total_votes": 74056,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 16950,
+        "margin_pct": 22.8881,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 33827,
+        "rep_votes": 48638,
+        "other_votes": 0,
+        "total_votes": 82465,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 14811,
+        "margin_pct": 17.9603,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 1245,
+        "rep_votes": 7139,
+        "other_votes": 0,
+        "total_votes": 8384,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 5894,
+        "margin_pct": 70.3006,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 25453,
+        "rep_votes": 53901,
+        "other_votes": 0,
+        "total_votes": 79354,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 28448,
+        "margin_pct": 35.8495,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

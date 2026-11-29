@@ -1,0 +1,7 @@
+{
+  "provider": "MIT Election Data + Science Lab",
+  "file": "2022-ky-local-precinct-general.zip",
+  "url": "https://raw.githubusercontent.com/MEDSL/2022-elections-official/main/individual_states/2022-ky-local-precinct-general.zip",
+  "bytes": 1463761,
+  "sha256": "af2e2ad9ee83268f3ccd22f6d3ad4e93db297dc80324750df66bd268d085a36d"
+}

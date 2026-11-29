@@ -1,0 +1,800 @@
+{
+  "year": 2010,
+  "scope": "state_house",
+  "contest_type": "state_senate",
+  "meta": {
+    "source": "data/atlas/mapped_results.json",
+    "office": "State Senate",
+    "match_coverage_pct": 59.45,
+    "district_lines_year": 2022,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3946,
+        "rep_votes": 841,
+        "other_votes": 0,
+        "total_votes": 4787,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -3105,
+        "margin_pct": -64.8632,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 980,
+        "rep_votes": 233,
+        "other_votes": 0,
+        "total_votes": 1213,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -747,
+        "margin_pct": -61.5829,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "3": {
+        "dem_votes": 6392,
+        "rep_votes": 801,
+        "other_votes": 0,
+        "total_votes": 7193,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -5591,
+        "margin_pct": -77.7283,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "6": {
+        "dem_votes": 6574,
+        "rep_votes": 1588,
+        "other_votes": 0,
+        "total_votes": 8162,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -4986,
+        "margin_pct": -61.088,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "7": {
+        "dem_votes": 4611,
+        "rep_votes": 4701,
+        "other_votes": 0,
+        "total_votes": 9312,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 90,
+        "margin_pct": 0.9665,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 3231,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 3231,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "No candidate",
+        "margin": -3231,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "11": {
+        "dem_votes": 9068,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 9068,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "No candidate",
+        "margin": -9068,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "12": {
+        "dem_votes": 11329,
+        "rep_votes": 1391,
+        "other_votes": 0,
+        "total_votes": 12720,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -9938,
+        "margin_pct": -78.1289,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "13": {
+        "dem_votes": 3347,
+        "rep_votes": 4332,
+        "other_votes": 0,
+        "total_votes": 7679,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 985,
+        "margin_pct": 12.8272,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "14": {
+        "dem_votes": 4777,
+        "rep_votes": 4513,
+        "other_votes": 0,
+        "total_votes": 9290,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -264,
+        "margin_pct": -2.8418,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "15": {
+        "dem_votes": 6108,
+        "rep_votes": 5488,
+        "other_votes": 0,
+        "total_votes": 11596,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -620,
+        "margin_pct": -5.3467,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "17": {
+        "dem_votes": 2060,
+        "rep_votes": 2877,
+        "other_votes": 0,
+        "total_votes": 4937,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 817,
+        "margin_pct": 16.5485,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 3486,
+        "rep_votes": 4012,
+        "other_votes": 0,
+        "total_votes": 7498,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 526,
+        "margin_pct": 7.0152,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 1476,
+        "rep_votes": 2525,
+        "other_votes": 0,
+        "total_votes": 4001,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 1049,
+        "margin_pct": 26.2184,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 0,
+        "rep_votes": 3480,
+        "other_votes": 0,
+        "total_votes": 3480,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Varies by source district",
+        "margin": 3480,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 749,
+        "rep_votes": 1145,
+        "other_votes": 0,
+        "total_votes": 1894,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 396,
+        "margin_pct": 20.9081,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 3480,
+        "rep_votes": 5225,
+        "other_votes": 0,
+        "total_votes": 8705,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 1745,
+        "margin_pct": 20.046,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "28": {
+        "dem_votes": 1648,
+        "rep_votes": 2363,
+        "other_votes": 0,
+        "total_votes": 4011,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 715,
+        "margin_pct": 17.826,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "29": {
+        "dem_votes": 4218,
+        "rep_votes": 7944,
+        "other_votes": 0,
+        "total_votes": 12162,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 3726,
+        "margin_pct": 30.6364,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "31": {
+        "dem_votes": 2095,
+        "rep_votes": 4517,
+        "other_votes": 0,
+        "total_votes": 6612,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 2422,
+        "margin_pct": 36.6304,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "32": {
+        "dem_votes": 4351,
+        "rep_votes": 5972,
+        "other_votes": 0,
+        "total_votes": 10323,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 1621,
+        "margin_pct": 15.7028,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "33": {
+        "dem_votes": 4756,
+        "rep_votes": 8838,
+        "other_votes": 0,
+        "total_votes": 13594,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 4082,
+        "margin_pct": 30.028,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "34": {
+        "dem_votes": 1455,
+        "rep_votes": 2189,
+        "other_votes": 0,
+        "total_votes": 3644,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 734,
+        "margin_pct": 20.1427,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 1884,
+        "rep_votes": 2099,
+        "other_votes": 0,
+        "total_votes": 3983,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 215,
+        "margin_pct": 5.3979,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "36": {
+        "dem_votes": 507,
+        "rep_votes": 722,
+        "other_votes": 0,
+        "total_votes": 1229,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 215,
+        "margin_pct": 17.4939,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "37": {
+        "dem_votes": 2757,
+        "rep_votes": 3829,
+        "other_votes": 0,
+        "total_votes": 6586,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 1072,
+        "margin_pct": 16.277,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "38": {
+        "dem_votes": 858,
+        "rep_votes": 1314,
+        "other_votes": 0,
+        "total_votes": 2172,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 456,
+        "margin_pct": 20.9945,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "39": {
+        "dem_votes": 110,
+        "rep_votes": 9048,
+        "other_votes": 0,
+        "total_votes": 9158,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 8938,
+        "margin_pct": 97.5977,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "43": {
+        "dem_votes": 293,
+        "rep_votes": 276,
+        "other_votes": 0,
+        "total_votes": 569,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -17,
+        "margin_pct": -2.9877,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 4310,
+        "rep_votes": 11314,
+        "other_votes": 0,
+        "total_votes": 15624,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 7004,
+        "margin_pct": 44.8285,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 3255,
+        "rep_votes": 4451,
+        "other_votes": 0,
+        "total_votes": 7706,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 1196,
+        "margin_pct": 15.5204,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "47": {
+        "dem_votes": 3893,
+        "rep_votes": 4466,
+        "other_votes": 0,
+        "total_votes": 8359,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 573,
+        "margin_pct": 6.8549,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "48": {
+        "dem_votes": 5127,
+        "rep_votes": 8783,
+        "other_votes": 0,
+        "total_votes": 13910,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 3656,
+        "margin_pct": 26.2832,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 4216,
+        "rep_votes": 6493,
+        "other_votes": 0,
+        "total_votes": 10709,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 2277,
+        "margin_pct": 21.2625,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 0,
+        "rep_votes": 8681,
+        "other_votes": 0,
+        "total_votes": 8681,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Varies by source district",
+        "margin": 8681,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 0,
+        "rep_votes": 10879,
+        "other_votes": 0,
+        "total_votes": 10879,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Varies by source district",
+        "margin": 10879,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 2365,
+        "rep_votes": 4087,
+        "other_votes": 0,
+        "total_votes": 6452,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 1722,
+        "margin_pct": 26.6894,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "54": {
+        "dem_votes": 0,
+        "rep_votes": 5783,
+        "other_votes": 0,
+        "total_votes": 5783,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Varies by source district",
+        "margin": 5783,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "55": {
+        "dem_votes": 0,
+        "rep_votes": 10031,
+        "other_votes": 0,
+        "total_votes": 10031,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Varies by source district",
+        "margin": 10031,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "56": {
+        "dem_votes": 0,
+        "rep_votes": 1568,
+        "other_votes": 0,
+        "total_votes": 1568,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Varies by source district",
+        "margin": 1568,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "58": {
+        "dem_votes": 5149,
+        "rep_votes": 7276,
+        "other_votes": 0,
+        "total_votes": 12425,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 2127,
+        "margin_pct": 17.1187,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 5171,
+        "rep_votes": 7117,
+        "other_votes": 0,
+        "total_votes": 12288,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 1946,
+        "margin_pct": 15.8366,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "67": {
+        "dem_votes": 1570,
+        "rep_votes": 1620,
+        "other_votes": 0,
+        "total_votes": 3190,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 50,
+        "margin_pct": 1.5674,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "68": {
+        "dem_votes": 1296,
+        "rep_votes": 3352,
+        "other_votes": 0,
+        "total_votes": 4648,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 2056,
+        "margin_pct": 44.2341,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "70": {
+        "dem_votes": 6197,
+        "rep_votes": 6215,
+        "other_votes": 0,
+        "total_votes": 12412,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 18,
+        "margin_pct": 0.145,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "72": {
+        "dem_votes": 2834,
+        "rep_votes": 2386,
+        "other_votes": 0,
+        "total_votes": 5220,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -448,
+        "margin_pct": -8.5824,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "73": {
+        "dem_votes": 973,
+        "rep_votes": 1159,
+        "other_votes": 0,
+        "total_votes": 2132,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 186,
+        "margin_pct": 8.7242,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "74": {
+        "dem_votes": 5575,
+        "rep_votes": 4393,
+        "other_votes": 0,
+        "total_votes": 9968,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -1182,
+        "margin_pct": -11.8579,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "75": {
+        "dem_votes": 1318,
+        "rep_votes": 1146,
+        "other_votes": 0,
+        "total_votes": 2464,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -172,
+        "margin_pct": -6.9805,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "76": {
+        "dem_votes": 427,
+        "rep_votes": 458,
+        "other_votes": 0,
+        "total_votes": 885,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 31,
+        "margin_pct": 3.5028,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 4065,
+        "rep_votes": 3343,
+        "other_votes": 0,
+        "total_votes": 7408,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": -722,
+        "margin_pct": -9.7462,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "80": {
+        "dem_votes": 0,
+        "rep_votes": 3487,
+        "other_votes": 0,
+        "total_votes": 3487,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Varies by source district",
+        "margin": 3487,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "82": {
+        "dem_votes": 0,
+        "rep_votes": 6571,
+        "other_votes": 0,
+        "total_votes": 6571,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Varies by source district",
+        "margin": 6571,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "88": {
+        "dem_votes": 2183,
+        "rep_votes": 3168,
+        "other_votes": 0,
+        "total_votes": 5351,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 985,
+        "margin_pct": 18.4078,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "93": {
+        "dem_votes": 4903,
+        "rep_votes": 6267,
+        "other_votes": 0,
+        "total_votes": 11170,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 1364,
+        "margin_pct": 12.2113,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "98": {
+        "dem_votes": 5034,
+        "rep_votes": 5069,
+        "other_votes": 0,
+        "total_votes": 10103,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 35,
+        "margin_pct": 0.3464,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

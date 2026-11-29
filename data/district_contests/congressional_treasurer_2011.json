@@ -1,0 +1,105 @@
+{
+  "year": 2011,
+  "scope": "congressional",
+  "contest_type": "treasurer",
+  "meta": {
+    "source": "data/openelections-data-ky",
+    "source_status": "OpenElections precinct compilation",
+    "office": "State Treasurer",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 76.24,
+    "matched_two_party_votes": 583453,
+    "source_two_party_votes": 765303,
+    "unmatched_precinct_keys": 704,
+    "counties_with_precinct_results": 120,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 59509,
+        "rep_votes": 53903,
+        "other_votes": 0,
+        "total_votes": 113412,
+        "dem_candidate": "L. J. \"Todd\" Hollenbach",
+        "rep_candidate": "K. C. Crosbie",
+        "margin": -5606,
+        "margin_pct": -4.943,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 40522,
+        "rep_votes": 40777,
+        "other_votes": 0,
+        "total_votes": 81299,
+        "dem_candidate": "L. J. \"Todd\" Hollenbach",
+        "rep_candidate": "K. C. Crosbie",
+        "margin": 255,
+        "margin_pct": 0.3137,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 76756,
+        "rep_votes": 42057,
+        "other_votes": 0,
+        "total_votes": 118813,
+        "dem_candidate": "L. J. \"Todd\" Hollenbach",
+        "rep_candidate": "K. C. Crosbie",
+        "margin": -34699,
+        "margin_pct": -29.2047,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 42768,
+        "rep_votes": 50209,
+        "other_votes": 0,
+        "total_votes": 92977,
+        "dem_candidate": "L. J. \"Todd\" Hollenbach",
+        "rep_candidate": "K. C. Crosbie",
+        "margin": 7441,
+        "margin_pct": 8.0031,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 29064,
+        "rep_votes": 30273,
+        "other_votes": 0,
+        "total_votes": 59337,
+        "dem_candidate": "L. J. \"Todd\" Hollenbach",
+        "rep_candidate": "K. C. Crosbie",
+        "margin": 1209,
+        "margin_pct": 2.0375,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 54272,
+        "rep_votes": 63343,
+        "other_votes": 0,
+        "total_votes": 117615,
+        "dem_candidate": "L. J. \"Todd\" Hollenbach",
+        "rep_candidate": "K. C. Crosbie",
+        "margin": 9071,
+        "margin_pct": 7.7125,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

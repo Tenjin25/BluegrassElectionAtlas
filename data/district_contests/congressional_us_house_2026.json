@@ -1,0 +1,103 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "us_house",
+  "meta": {
+    "source": "data/2026-general/20261103__ky__general__precinct_unofficial.csv",
+    "source_status": "unofficial",
+    "office": "US HOUSE",
+    "aggregation": "source district field",
+    "district_lines_year": 2022,
+    "district_lines_label": "2022 lines",
+    "districts_with_results": 6,
+    "source_precinct_district_keys": 3165
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 74260,
+        "rep_votes": 154910,
+        "other_votes": 0,
+        "total_votes": 229170,
+        "dem_candidate": "John \"Drew\" Williams",
+        "rep_candidate": "James R. Comer",
+        "margin": 80650,
+        "margin_pct": 35.1922,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 81112,
+        "rep_votes": 145139,
+        "other_votes": 4807,
+        "total_votes": 231058,
+        "dem_candidate": "Megan Wingfield",
+        "rep_candidate": "S. Brett Guthrie",
+        "margin": 64027,
+        "margin_pct": 27.7104,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "3": {
+        "dem_votes": 174781,
+        "rep_votes": 73719,
+        "other_votes": 0,
+        "total_votes": 248500,
+        "dem_candidate": "Morgan McGarvey",
+        "rep_candidate": "Maria Teresa Rodriguez",
+        "margin": -101062,
+        "margin_pct": -40.6688,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "4": {
+        "dem_votes": 103713,
+        "rep_votes": 137623,
+        "other_votes": 12499,
+        "total_votes": 253835,
+        "dem_candidate": "Melissa Claire Strange",
+        "rep_candidate": "Ed Gallrein",
+        "margin": 33910,
+        "margin_pct": 13.3591,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 49805,
+        "rep_votes": 139808,
+        "other_votes": 6863,
+        "total_votes": 196476,
+        "dem_candidate": "Ned Pillersdorf",
+        "rep_candidate": "Hal Rogers",
+        "margin": 90003,
+        "margin_pct": 45.8086,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 138777,
+        "rep_votes": 114030,
+        "other_votes": 10754,
+        "total_votes": 263561,
+        "dem_candidate": "Zach Dembo",
+        "rep_candidate": "Ralph Alvarado",
+        "margin": -24747,
+        "margin_pct": -9.3895,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+/* Kentucky blue-and-white interface accents. Election party colors retain their meaning. */
+:root {
+  --state-ribbon: linear-gradient(90deg, #0033a0 0%, #1e8aff 55%, #ffffff 100%);
+  --state-accent-gradient: linear-gradient(135deg, #0033a0 0%, #1e8aff 100%);
+  --nc-control-active: linear-gradient(135deg, #0033a0 0%, #1e8aff 100%);
+  --nc-control-active-strong: linear-gradient(135deg, #002675 0%, #0033a0 100%);
+  --nc-control-ring: rgba(30, 138, 255, 0.35);
+  --ui-accent: #0033a0;
+  --ui-accent-2: #002675;
+}
+
+body {
+  background: radial-gradient(circle at 16% 10%, rgba(30, 138, 255, 0.15), transparent 44%),
+    radial-gradient(circle at 86% 9%, rgba(0, 51, 160, 0.11), transparent 40%), #f6f9ff;
+}
+
+.map-topbar {
+  background: radial-gradient(circle at 14% 12%, rgba(177, 201, 232, 0.24), transparent 50%),
+    linear-gradient(145deg, #1b365d 0%, #0033a0 67%, #1e8aff 100%);
+}
+
+.map-topbar-badge,
+.controls-title-pill,
+.legend-badge {
+  background: linear-gradient(125deg, #0033a0 0%, #1e8aff 100%);
+  border-color: rgba(177, 201, 232, 0.7);
+}
+
+.fly-search-submit { border-color: rgba(177, 201, 232, 0.7); }
+
+.view-toggle-btn.active,
+.viz-mode-btn.active,
+.mode-toggle.active {
+  background: linear-gradient(180deg, #0033a0, #1b365d);
+  border-color: rgba(177, 201, 232, 0.8);
+}
+
+.minimize-btn {
+  background: #0033a0;
+  border-color: #002675;
+}
+
+.minimize-btn:hover { background: #1e8aff; }
+
+.region-jump-btn:hover,
+.region-jump-btn:focus-visible {
+  background: #e8f3ff;
+  border-color: rgba(0, 51, 160, 0.46);
+}
+
+.section-kicker { color: #0033a0; }
+
+@media (max-width: 768px) {
+  #main-controls .controls-header #controls-minimize-btn,
+  #legend-minimize-btn { background: #0033a0 !important; }
+}
+
+.maplibregl-canvas-container.maplibregl-interactive {
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .maplibregl-canvas-container.maplibregl-interactive { transition: none !important; }
+}

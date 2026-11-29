@@ -1,0 +1,105 @@
+{
+  "year": 2011,
+  "scope": "congressional",
+  "contest_type": "agriculture_commissioner",
+  "meta": {
+    "source": "data/openelections-data-ky",
+    "source_status": "OpenElections precinct compilation",
+    "office": "Commissioner of Agriculture",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 76.14,
+    "matched_two_party_votes": 616557,
+    "source_two_party_votes": 809740,
+    "unmatched_precinct_keys": 704,
+    "counties_with_precinct_results": 120,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 41525,
+        "rep_votes": 78223,
+        "other_votes": 0,
+        "total_votes": 119748,
+        "dem_candidate": "Robert \"Bob\" Farmer",
+        "rep_candidate": "James R. Comer",
+        "margin": 36698,
+        "margin_pct": 30.646,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 27720,
+        "rep_votes": 58234,
+        "other_votes": 0,
+        "total_votes": 85954,
+        "dem_candidate": "Robert \"Bob\" Farmer",
+        "rep_candidate": "James R. Comer",
+        "margin": 30514,
+        "margin_pct": 35.5004,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 52606,
+        "rep_votes": 70317,
+        "other_votes": 0,
+        "total_votes": 122923,
+        "dem_candidate": "Robert \"Bob\" Farmer",
+        "rep_candidate": "James R. Comer",
+        "margin": 17711,
+        "margin_pct": 14.4082,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 32210,
+        "rep_votes": 67939,
+        "other_votes": 0,
+        "total_votes": 100149,
+        "dem_candidate": "Robert \"Bob\" Farmer",
+        "rep_candidate": "James R. Comer",
+        "margin": 35729,
+        "margin_pct": 35.6758,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 24617,
+        "rep_votes": 38320,
+        "other_votes": 0,
+        "total_votes": 62937,
+        "dem_candidate": "Robert \"Bob\" Farmer",
+        "rep_candidate": "James R. Comer",
+        "margin": 13703,
+        "margin_pct": 21.7726,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 46805,
+        "rep_votes": 78041,
+        "other_votes": 0,
+        "total_votes": 124846,
+        "dem_candidate": "Robert \"Bob\" Farmer",
+        "rep_candidate": "James R. Comer",
+        "margin": 31236,
+        "margin_pct": 25.0196,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

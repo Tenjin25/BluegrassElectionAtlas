@@ -1,0 +1,1379 @@
+{
+  "year": 2019,
+  "scope": "state_house",
+  "contest_type": "attorney_general",
+  "meta": {
+    "source": "data/openelections-data-ky",
+    "source_status": "OpenElections precinct compilation",
+    "office": "Attorney General",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 92.62,
+    "matched_two_party_votes": 1206607,
+    "source_two_party_votes": 1302702,
+    "unmatched_precinct_keys": 336,
+    "counties_with_precinct_results": 104,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3806,
+        "rep_votes": 8427,
+        "other_votes": 0,
+        "total_votes": 12233,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4621,
+        "margin_pct": 37.7749,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 4639,
+        "rep_votes": 10247,
+        "other_votes": 0,
+        "total_votes": 14886,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5608,
+        "margin_pct": 37.673,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 3035,
+        "rep_votes": 6108,
+        "other_votes": 0,
+        "total_votes": 9143,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3073,
+        "margin_pct": 33.6104,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 4204,
+        "rep_votes": 8795,
+        "other_votes": 0,
+        "total_votes": 12999,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4591,
+        "margin_pct": 35.3181,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 4932,
+        "rep_votes": 8349,
+        "other_votes": 0,
+        "total_votes": 13281,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3417,
+        "margin_pct": 25.7285,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 5567,
+        "rep_votes": 10567,
+        "other_votes": 0,
+        "total_votes": 16134,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5000,
+        "margin_pct": 30.9905,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 6145,
+        "rep_votes": 8598,
+        "other_votes": 0,
+        "total_votes": 14743,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2453,
+        "margin_pct": 16.6384,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 4444,
+        "rep_votes": 7954,
+        "other_votes": 0,
+        "total_votes": 12398,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3510,
+        "margin_pct": 28.311,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 2280,
+        "rep_votes": 4065,
+        "other_votes": 0,
+        "total_votes": 6345,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1785,
+        "margin_pct": 28.1324,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 4618,
+        "rep_votes": 9603,
+        "other_votes": 0,
+        "total_votes": 14221,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4985,
+        "margin_pct": 35.0538,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 1048,
+        "rep_votes": 1975,
+        "other_votes": 0,
+        "total_votes": 3023,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 927,
+        "margin_pct": 30.6649,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 3062,
+        "rep_votes": 6774,
+        "other_votes": 0,
+        "total_votes": 9836,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3712,
+        "margin_pct": 37.7389,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 5595,
+        "rep_votes": 7828,
+        "other_votes": 0,
+        "total_votes": 13423,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2233,
+        "margin_pct": 16.6356,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "14": {
+        "dem_votes": 4867,
+        "rep_votes": 9369,
+        "other_votes": 0,
+        "total_votes": 14236,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4502,
+        "margin_pct": 31.6241,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 3949,
+        "rep_votes": 7710,
+        "other_votes": 0,
+        "total_votes": 11659,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3761,
+        "margin_pct": 32.2583,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 3472,
+        "rep_votes": 7514,
+        "other_votes": 0,
+        "total_votes": 10986,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4042,
+        "margin_pct": 36.7923,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 2532,
+        "rep_votes": 4370,
+        "other_votes": 0,
+        "total_votes": 6902,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1838,
+        "margin_pct": 26.63,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 3450,
+        "rep_votes": 9880,
+        "other_votes": 0,
+        "total_votes": 13330,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 6430,
+        "margin_pct": 48.2371,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 2423,
+        "rep_votes": 4459,
+        "other_votes": 0,
+        "total_votes": 6882,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2036,
+        "margin_pct": 29.5844,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 1655,
+        "rep_votes": 2547,
+        "other_votes": 0,
+        "total_votes": 4202,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 892,
+        "margin_pct": 21.228,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 2014,
+        "rep_votes": 8366,
+        "other_votes": 0,
+        "total_votes": 10380,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 6352,
+        "margin_pct": 61.1946,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 3758,
+        "rep_votes": 8001,
+        "other_votes": 0,
+        "total_votes": 11759,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4243,
+        "margin_pct": 36.083,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 4141,
+        "rep_votes": 8481,
+        "other_votes": 0,
+        "total_votes": 12622,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4340,
+        "margin_pct": 34.3844,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 3549,
+        "rep_votes": 9330,
+        "other_votes": 0,
+        "total_votes": 12879,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5781,
+        "margin_pct": 44.887,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 4724,
+        "rep_votes": 7639,
+        "other_votes": 0,
+        "total_votes": 12363,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2915,
+        "margin_pct": 23.5784,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 3933,
+        "rep_votes": 7341,
+        "other_votes": 0,
+        "total_votes": 11274,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3408,
+        "margin_pct": 30.2288,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "27": {
+        "dem_votes": 4587,
+        "rep_votes": 7066,
+        "other_votes": 0,
+        "total_votes": 11653,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2479,
+        "margin_pct": 21.2735,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "28": {
+        "dem_votes": 7444,
+        "rep_votes": 7390,
+        "other_votes": 0,
+        "total_votes": 14834,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -54,
+        "margin_pct": -0.364,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "29": {
+        "dem_votes": 7392,
+        "rep_votes": 9356,
+        "other_votes": 0,
+        "total_votes": 16748,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1964,
+        "margin_pct": 11.7268,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "30": {
+        "dem_votes": 8825,
+        "rep_votes": 3025,
+        "other_votes": 0,
+        "total_votes": 11850,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -5800,
+        "margin_pct": -48.9451,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "31": {
+        "dem_votes": 9065,
+        "rep_votes": 9486,
+        "other_votes": 0,
+        "total_votes": 18551,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 421,
+        "margin_pct": 2.2694,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "32": {
+        "dem_votes": 11134,
+        "rep_votes": 8019,
+        "other_votes": 0,
+        "total_votes": 19153,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -3115,
+        "margin_pct": -16.2638,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "33": {
+        "dem_votes": 6128,
+        "rep_votes": 7392,
+        "other_votes": 0,
+        "total_votes": 13520,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1264,
+        "margin_pct": 9.3491,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "34": {
+        "dem_votes": 14288,
+        "rep_votes": 8428,
+        "other_votes": 0,
+        "total_votes": 22716,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -5860,
+        "margin_pct": -25.7968,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "35": {
+        "dem_votes": 6120,
+        "rep_votes": 4382,
+        "other_votes": 0,
+        "total_votes": 10502,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -1738,
+        "margin_pct": -16.5492,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 7352,
+        "rep_votes": 10698,
+        "other_votes": 0,
+        "total_votes": 18050,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3346,
+        "margin_pct": 18.5374,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "37": {
+        "dem_votes": 6337,
+        "rep_votes": 6745,
+        "other_votes": 0,
+        "total_votes": 13082,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 408,
+        "margin_pct": 3.1188,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "38": {
+        "dem_votes": 7328,
+        "rep_votes": 5973,
+        "other_votes": 0,
+        "total_votes": 13301,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -1355,
+        "margin_pct": -10.1872,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "39": {
+        "dem_votes": 6545,
+        "rep_votes": 8580,
+        "other_votes": 0,
+        "total_votes": 15125,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2035,
+        "margin_pct": 13.4545,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "40": {
+        "dem_votes": 8340,
+        "rep_votes": 2186,
+        "other_votes": 0,
+        "total_votes": 10526,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -6154,
+        "margin_pct": -58.4648,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 15973,
+        "rep_votes": 6290,
+        "other_votes": 0,
+        "total_votes": 22263,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -9683,
+        "margin_pct": -43.4937,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "42": {
+        "dem_votes": 10969,
+        "rep_votes": 1594,
+        "other_votes": 0,
+        "total_votes": 12563,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -9375,
+        "margin_pct": -74.6239,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "43": {
+        "dem_votes": 10112,
+        "rep_votes": 1838,
+        "other_votes": 0,
+        "total_votes": 11950,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -8274,
+        "margin_pct": -69.2385,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "44": {
+        "dem_votes": 10152,
+        "rep_votes": 3216,
+        "other_votes": 0,
+        "total_votes": 13368,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -6936,
+        "margin_pct": -51.8851,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 9092,
+        "rep_votes": 10800,
+        "other_votes": 0,
+        "total_votes": 19892,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1708,
+        "margin_pct": 8.5864,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 9189,
+        "rep_votes": 7493,
+        "other_votes": 0,
+        "total_votes": 16682,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -1696,
+        "margin_pct": -10.1666,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "47": {
+        "dem_votes": 4742,
+        "rep_votes": 8953,
+        "other_votes": 0,
+        "total_votes": 13695,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4211,
+        "margin_pct": 30.7484,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "48": {
+        "dem_votes": 8011,
+        "rep_votes": 9401,
+        "other_votes": 0,
+        "total_votes": 17412,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1390,
+        "margin_pct": 7.983,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 4566,
+        "rep_votes": 9390,
+        "other_votes": 0,
+        "total_votes": 13956,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4824,
+        "margin_pct": 34.5658,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 5561,
+        "rep_votes": 8881,
+        "other_votes": 0,
+        "total_votes": 14442,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3320,
+        "margin_pct": 22.9885,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 2632,
+        "rep_votes": 3054,
+        "other_votes": 0,
+        "total_votes": 5686,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 422,
+        "margin_pct": 7.4217,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "52": {
+        "dem_votes": 2967,
+        "rep_votes": 9889,
+        "other_votes": 0,
+        "total_votes": 12856,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 6922,
+        "margin_pct": 53.8426,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "54": {
+        "dem_votes": 4716,
+        "rep_votes": 9643,
+        "other_votes": 0,
+        "total_votes": 14359,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4927,
+        "margin_pct": 34.313,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "55": {
+        "dem_votes": 2457,
+        "rep_votes": 4734,
+        "other_votes": 0,
+        "total_votes": 7191,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2277,
+        "margin_pct": 31.6646,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "56": {
+        "dem_votes": 5813,
+        "rep_votes": 8282,
+        "other_votes": 0,
+        "total_votes": 14095,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2469,
+        "margin_pct": 17.5168,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "58": {
+        "dem_votes": 5481,
+        "rep_votes": 9593,
+        "other_votes": 0,
+        "total_votes": 15074,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4112,
+        "margin_pct": 27.2788,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "60": {
+        "dem_votes": 4540,
+        "rep_votes": 9318,
+        "other_votes": 0,
+        "total_votes": 13858,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4778,
+        "margin_pct": 34.4783,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "61": {
+        "dem_votes": 3364,
+        "rep_votes": 8380,
+        "other_votes": 0,
+        "total_votes": 11744,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5016,
+        "margin_pct": 42.7112,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "62": {
+        "dem_votes": 5917,
+        "rep_votes": 9056,
+        "other_votes": 0,
+        "total_votes": 14973,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3139,
+        "margin_pct": 20.9644,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "63": {
+        "dem_votes": 5042,
+        "rep_votes": 7883,
+        "other_votes": 0,
+        "total_votes": 12925,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2841,
+        "margin_pct": 21.9807,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "64": {
+        "dem_votes": 5153,
+        "rep_votes": 7927,
+        "other_votes": 0,
+        "total_votes": 13080,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2774,
+        "margin_pct": 21.208,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "65": {
+        "dem_votes": 5940,
+        "rep_votes": 6623,
+        "other_votes": 0,
+        "total_votes": 12563,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 683,
+        "margin_pct": 5.4366,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "66": {
+        "dem_votes": 4333,
+        "rep_votes": 9547,
+        "other_votes": 0,
+        "total_votes": 13880,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5214,
+        "margin_pct": 37.5648,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "67": {
+        "dem_votes": 6054,
+        "rep_votes": 5835,
+        "other_votes": 0,
+        "total_votes": 11889,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -219,
+        "margin_pct": -1.842,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "68": {
+        "dem_votes": 5777,
+        "rep_votes": 9859,
+        "other_votes": 0,
+        "total_votes": 15636,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4082,
+        "margin_pct": 26.1064,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "69": {
+        "dem_votes": 4542,
+        "rep_votes": 6488,
+        "other_votes": 0,
+        "total_votes": 11030,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1946,
+        "margin_pct": 17.6428,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "70": {
+        "dem_votes": 258,
+        "rep_votes": 452,
+        "other_votes": 0,
+        "total_votes": 710,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 194,
+        "margin_pct": 27.3239,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "71": {
+        "dem_votes": 4031,
+        "rep_votes": 9194,
+        "other_votes": 0,
+        "total_votes": 13225,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5163,
+        "margin_pct": 39.0397,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "72": {
+        "dem_votes": 4041,
+        "rep_votes": 6849,
+        "other_votes": 0,
+        "total_votes": 10890,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2808,
+        "margin_pct": 25.7851,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "73": {
+        "dem_votes": 5869,
+        "rep_votes": 9058,
+        "other_votes": 0,
+        "total_votes": 14927,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3189,
+        "margin_pct": 21.364,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "74": {
+        "dem_votes": 5421,
+        "rep_votes": 8144,
+        "other_votes": 0,
+        "total_votes": 13565,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2723,
+        "margin_pct": 20.0737,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "75": {
+        "dem_votes": 8046,
+        "rep_votes": 4379,
+        "other_votes": 0,
+        "total_votes": 12425,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -3667,
+        "margin_pct": -29.5131,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "76": {
+        "dem_votes": 9952,
+        "rep_votes": 5576,
+        "other_votes": 0,
+        "total_votes": 15528,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -4376,
+        "margin_pct": -28.1813,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "77": {
+        "dem_votes": 9273,
+        "rep_votes": 3050,
+        "other_votes": 0,
+        "total_votes": 12323,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -6223,
+        "margin_pct": -50.4991,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "78": {
+        "dem_votes": 3571,
+        "rep_votes": 9129,
+        "other_votes": 0,
+        "total_votes": 12700,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5558,
+        "margin_pct": 43.7638,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 8783,
+        "rep_votes": 5104,
+        "other_votes": 0,
+        "total_votes": 13887,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -3679,
+        "margin_pct": -26.4924,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "80": {
+        "dem_votes": 3467,
+        "rep_votes": 9185,
+        "other_votes": 0,
+        "total_votes": 12652,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5718,
+        "margin_pct": 45.1944,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "81": {
+        "dem_votes": 6024,
+        "rep_votes": 9303,
+        "other_votes": 0,
+        "total_votes": 15327,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3279,
+        "margin_pct": 21.3936,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "82": {
+        "dem_votes": 2392,
+        "rep_votes": 8693,
+        "other_votes": 0,
+        "total_votes": 11085,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 6301,
+        "margin_pct": 56.8426,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "83": {
+        "dem_votes": 1364,
+        "rep_votes": 6231,
+        "other_votes": 0,
+        "total_votes": 7595,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4867,
+        "margin_pct": 64.0816,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "84": {
+        "dem_votes": 4394,
+        "rep_votes": 5911,
+        "other_votes": 0,
+        "total_votes": 10305,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1517,
+        "margin_pct": 14.721,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "85": {
+        "dem_votes": 3065,
+        "rep_votes": 10770,
+        "other_votes": 0,
+        "total_votes": 13835,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 7705,
+        "margin_pct": 55.6921,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "86": {
+        "dem_votes": 2579,
+        "rep_votes": 8095,
+        "other_votes": 0,
+        "total_votes": 10674,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5516,
+        "margin_pct": 51.677,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "87": {
+        "dem_votes": 1195,
+        "rep_votes": 2974,
+        "other_votes": 0,
+        "total_votes": 4169,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1779,
+        "margin_pct": 42.6721,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "88": {
+        "dem_votes": 7556,
+        "rep_votes": 8040,
+        "other_votes": 0,
+        "total_votes": 15596,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 484,
+        "margin_pct": 3.1034,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "89": {
+        "dem_votes": 2296,
+        "rep_votes": 7732,
+        "other_votes": 0,
+        "total_votes": 10028,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5436,
+        "margin_pct": 54.2082,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "90": {
+        "dem_votes": 2308,
+        "rep_votes": 9416,
+        "other_votes": 0,
+        "total_votes": 11724,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 7108,
+        "margin_pct": 60.6278,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 5282,
+        "rep_votes": 7608,
+        "other_votes": 0,
+        "total_votes": 12890,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2326,
+        "margin_pct": 18.045,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "92": {
+        "dem_votes": 5571,
+        "rep_votes": 7222,
+        "other_votes": 0,
+        "total_votes": 12793,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1651,
+        "margin_pct": 12.9055,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "93": {
+        "dem_votes": 8291,
+        "rep_votes": 6519,
+        "other_votes": 0,
+        "total_votes": 14810,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -1772,
+        "margin_pct": -11.9649,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "94": {
+        "dem_votes": 4867,
+        "rep_votes": 7335,
+        "other_votes": 0,
+        "total_votes": 12202,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2468,
+        "margin_pct": 20.2262,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "95": {
+        "dem_votes": 6886,
+        "rep_votes": 6589,
+        "other_votes": 0,
+        "total_votes": 13475,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -297,
+        "margin_pct": -2.2041,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "96": {
+        "dem_votes": 779,
+        "rep_votes": 1047,
+        "other_votes": 0,
+        "total_votes": 1826,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 268,
+        "margin_pct": 14.6769,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "97": {
+        "dem_votes": 3478,
+        "rep_votes": 7560,
+        "other_votes": 0,
+        "total_votes": 11038,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4082,
+        "margin_pct": 36.9813,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "98": {
+        "dem_votes": 5340,
+        "rep_votes": 7377,
+        "other_votes": 0,
+        "total_votes": 12717,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2037,
+        "margin_pct": 16.0179,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "99": {
+        "dem_votes": 903,
+        "rep_votes": 818,
+        "other_votes": 0,
+        "total_votes": 1721,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -85,
+        "margin_pct": -4.939,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "100": {
+        "dem_votes": 4723,
+        "rep_votes": 6430,
+        "other_votes": 0,
+        "total_votes": 11153,
+        "dem_candidate": "Gregory D. Stumbo",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1707,
+        "margin_pct": 15.3053,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

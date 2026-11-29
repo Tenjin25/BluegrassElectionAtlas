@@ -1,0 +1,560 @@
+{
+  "year": 2023,
+  "scope": "state_senate",
+  "contest_type": "treasurer",
+  "meta": {
+    "source": "data/openelections-data-ky/2023/General",
+    "source_status": "certified county totals; partial precinct coverage",
+    "office": "State Treasurer",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 86.83,
+    "matched_two_party_votes": 1108058,
+    "source_two_party_votes": 1276066,
+    "unmatched_precinct_keys": 466,
+    "counties_with_precinct_results": 116,
+    "county_totals_source": "data/2023-general/2023_general_certification.pdf",
+    "missing_precinct_counties": [
+      "LESLIE",
+      "OWSLEY",
+      "ROCKCASTLE",
+      "WOLFE"
+    ],
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 10589,
+        "rep_votes": 22745,
+        "other_votes": 0,
+        "total_votes": 33334,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 12156,
+        "margin_pct": 36.4673,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 13121,
+        "rep_votes": 25800,
+        "other_votes": 0,
+        "total_votes": 38921,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 12679,
+        "margin_pct": 32.5762,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 8523,
+        "rep_votes": 14902,
+        "other_votes": 0,
+        "total_votes": 23425,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 6379,
+        "margin_pct": 27.2316,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 9727,
+        "rep_votes": 16434,
+        "other_votes": 0,
+        "total_votes": 26161,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 6707,
+        "margin_pct": 25.6374,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 8748,
+        "rep_votes": 21931,
+        "other_votes": 0,
+        "total_votes": 30679,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 13183,
+        "margin_pct": 42.9708,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 14872,
+        "rep_votes": 20416,
+        "other_votes": 0,
+        "total_votes": 35288,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 5544,
+        "margin_pct": 15.7107,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 13634,
+        "rep_votes": 23059,
+        "other_votes": 0,
+        "total_votes": 36693,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 9425,
+        "margin_pct": 25.6861,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 14662,
+        "rep_votes": 20651,
+        "other_votes": 0,
+        "total_votes": 35313,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 5989,
+        "margin_pct": 16.9598,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 7354,
+        "rep_votes": 17456,
+        "other_votes": 0,
+        "total_votes": 24810,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 10102,
+        "margin_pct": 40.7175,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 11639,
+        "rep_votes": 16627,
+        "other_votes": 0,
+        "total_votes": 28266,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 4988,
+        "margin_pct": 17.6466,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 11728,
+        "rep_votes": 21113,
+        "other_votes": 0,
+        "total_votes": 32841,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 9385,
+        "margin_pct": 28.5771,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 20719,
+        "rep_votes": 24718,
+        "other_votes": 0,
+        "total_votes": 45437,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 3999,
+        "margin_pct": 8.8012,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 22874,
+        "rep_votes": 9919,
+        "other_votes": 0,
+        "total_votes": 32793,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": -12955,
+        "margin_pct": -39.5054,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "14": {
+        "dem_votes": 12317,
+        "rep_votes": 21892,
+        "other_votes": 0,
+        "total_votes": 34209,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 9575,
+        "margin_pct": 27.9897,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 6655,
+        "rep_votes": 25975,
+        "other_votes": 0,
+        "total_votes": 32630,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 19320,
+        "margin_pct": 59.2093,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 7885,
+        "rep_votes": 22092,
+        "other_votes": 0,
+        "total_votes": 29977,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 14207,
+        "margin_pct": 47.393,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 14875,
+        "rep_votes": 22658,
+        "other_votes": 0,
+        "total_votes": 37533,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 7783,
+        "margin_pct": 20.7364,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 6120,
+        "rep_votes": 11996,
+        "other_votes": 0,
+        "total_votes": 18116,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 5876,
+        "margin_pct": 32.4354,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 10344,
+        "rep_votes": 5308,
+        "other_votes": 0,
+        "total_votes": 15652,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": -5036,
+        "margin_pct": -32.1748,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "20": {
+        "dem_votes": 10349,
+        "rep_votes": 16114,
+        "other_votes": 0,
+        "total_votes": 26463,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 5765,
+        "margin_pct": 21.7851,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 5175,
+        "rep_votes": 20587,
+        "other_votes": 0,
+        "total_votes": 25762,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 15412,
+        "margin_pct": 59.8245,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 16557,
+        "rep_votes": 21396,
+        "other_votes": 0,
+        "total_votes": 37953,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 4839,
+        "margin_pct": 12.75,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 16481,
+        "rep_votes": 19086,
+        "other_votes": 0,
+        "total_votes": 35567,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 2605,
+        "margin_pct": 7.3242,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 15993,
+        "rep_votes": 21312,
+        "other_votes": 0,
+        "total_votes": 37305,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 5319,
+        "margin_pct": 14.2581,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 4660,
+        "rep_votes": 19690,
+        "other_votes": 0,
+        "total_votes": 24350,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 15030,
+        "margin_pct": 61.7248,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 10444,
+        "rep_votes": 7062,
+        "other_votes": 0,
+        "total_votes": 17506,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": -3382,
+        "margin_pct": -19.3191,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "27": {
+        "dem_votes": 15779,
+        "rep_votes": 19112,
+        "other_votes": 0,
+        "total_votes": 34891,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 3333,
+        "margin_pct": 9.5526,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "28": {
+        "dem_votes": 16622,
+        "rep_votes": 19302,
+        "other_votes": 0,
+        "total_votes": 35924,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 2680,
+        "margin_pct": 7.4602,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "29": {
+        "dem_votes": 9340,
+        "rep_votes": 17107,
+        "other_votes": 0,
+        "total_votes": 26447,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 7767,
+        "margin_pct": 29.3682,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "30": {
+        "dem_votes": 8204,
+        "rep_votes": 13455,
+        "other_votes": 0,
+        "total_votes": 21659,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 5251,
+        "margin_pct": 24.244,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "31": {
+        "dem_votes": 7456,
+        "rep_votes": 16602,
+        "other_votes": 0,
+        "total_votes": 24058,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 9146,
+        "margin_pct": 38.0165,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "32": {
+        "dem_votes": 8598,
+        "rep_votes": 17362,
+        "other_votes": 0,
+        "total_votes": 25960,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 8764,
+        "margin_pct": 33.7596,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "33": {
+        "dem_votes": 10427,
+        "rep_votes": 3014,
+        "other_votes": 0,
+        "total_votes": 13441,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": -7413,
+        "margin_pct": -55.1521,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "34": {
+        "dem_votes": 17247,
+        "rep_votes": 21463,
+        "other_votes": 0,
+        "total_votes": 38710,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 4216,
+        "margin_pct": 10.8912,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 7729,
+        "rep_votes": 2869,
+        "other_votes": 0,
+        "total_votes": 10598,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": -4860,
+        "margin_pct": -45.8577,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 16265,
+        "rep_votes": 17334,
+        "other_votes": 0,
+        "total_votes": 33599,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 1069,
+        "margin_pct": 3.1816,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "37": {
+        "dem_votes": 8189,
+        "rep_votes": 5664,
+        "other_votes": 0,
+        "total_votes": 13853,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": -2525,
+        "margin_pct": -18.2271,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "38": {
+        "dem_votes": 11618,
+        "rep_votes": 20316,
+        "other_votes": 0,
+        "total_votes": 31934,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": 8698,
+        "margin_pct": 27.2374,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

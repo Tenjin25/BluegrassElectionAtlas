@@ -1,0 +1,105 @@
+{
+  "year": 2011,
+  "scope": "congressional",
+  "contest_type": "attorney_general",
+  "meta": {
+    "source": "data/openelections-data-ky",
+    "source_status": "OpenElections precinct compilation",
+    "office": "Attorney General",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 76.14,
+    "matched_two_party_votes": 619154,
+    "source_two_party_votes": 813125,
+    "unmatched_precinct_keys": 704,
+    "counties_with_precinct_results": 120,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 61774,
+        "rep_votes": 57893,
+        "other_votes": 0,
+        "total_votes": 119667,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Todd P'Pool",
+        "margin": -3881,
+        "margin_pct": -3.2432,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 45548,
+        "rep_votes": 40593,
+        "other_votes": 0,
+        "total_votes": 86141,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Todd P'Pool",
+        "margin": -4955,
+        "margin_pct": -5.7522,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "3": {
+        "dem_votes": 84303,
+        "rep_votes": 40475,
+        "other_votes": 0,
+        "total_votes": 124778,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Todd P'Pool",
+        "margin": -43828,
+        "margin_pct": -35.1248,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 49151,
+        "rep_votes": 51558,
+        "other_votes": 0,
+        "total_votes": 100709,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Todd P'Pool",
+        "margin": 2407,
+        "margin_pct": 2.3901,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 33291,
+        "rep_votes": 29623,
+        "other_votes": 0,
+        "total_votes": 62914,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Todd P'Pool",
+        "margin": -3668,
+        "margin_pct": -5.8302,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "6": {
+        "dem_votes": 71757,
+        "rep_votes": 53188,
+        "other_votes": 0,
+        "total_votes": 124945,
+        "dem_candidate": "Jack Conway",
+        "rep_candidate": "Todd P'Pool",
+        "margin": -18569,
+        "margin_pct": -14.8617,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      }
+    }
+  }
+}

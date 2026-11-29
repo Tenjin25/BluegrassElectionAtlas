@@ -1,0 +1,100 @@
+{
+  "year": 2012,
+  "scope": "congressional",
+  "contest_type": "president",
+  "meta": {
+    "source": "data/atlas/mapped_results.json",
+    "office": "President",
+    "match_coverage_pct": 76.56,
+    "district_lines_year": 2022,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 86308,
+        "rep_votes": 165875,
+        "other_votes": 0,
+        "total_votes": 252183,
+        "dem_candidate": "Barack Obama / Joe Biden",
+        "rep_candidate": "Mitt Romney / Paul Ryan",
+        "margin": 79567,
+        "margin_pct": 31.5513,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 62002,
+        "rep_votes": 118649,
+        "other_votes": 0,
+        "total_votes": 180651,
+        "dem_candidate": "Barack Obama / Joe Biden",
+        "rep_candidate": "Mitt Romney / Paul Ryan",
+        "margin": 56647,
+        "margin_pct": 31.3571,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 146562,
+        "rep_votes": 104715,
+        "other_votes": 0,
+        "total_votes": 251277,
+        "dem_candidate": "Barack Obama / Joe Biden",
+        "rep_candidate": "Mitt Romney / Paul Ryan",
+        "margin": -41847,
+        "margin_pct": -16.6537,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 82514,
+        "rep_votes": 148789,
+        "other_votes": 0,
+        "total_votes": 231303,
+        "dem_candidate": "Barack Obama / Joe Biden",
+        "rep_candidate": "Mitt Romney / Paul Ryan",
+        "margin": 66275,
+        "margin_pct": 28.6529,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 43163,
+        "rep_votes": 132960,
+        "other_votes": 0,
+        "total_votes": 176123,
+        "dem_candidate": "Barack Obama / Joe Biden",
+        "rep_candidate": "Mitt Romney / Paul Ryan",
+        "margin": 89797,
+        "margin_pct": 50.9854,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 103638,
+        "rep_votes": 144416,
+        "other_votes": 0,
+        "total_votes": 248054,
+        "dem_candidate": "Barack Obama / Joe Biden",
+        "rep_candidate": "Mitt Romney / Paul Ryan",
+        "margin": 40778,
+        "margin_pct": 16.4392,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

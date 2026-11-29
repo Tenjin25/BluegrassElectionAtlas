@@ -1,0 +1,6 @@
+county,source_code,target_kind,target_id,note
+CLINTON,A104,sbe_code,A102,East Albany name agrees; source code differs from current SBE layer
+GREEN,E101,sbe_code,D101,Donnasburg/Donansburg name agrees; source code differs from current SBE layer
+GREEN,E102,sbe_code,D102,Pierce name agrees; source code differs from current SBE layer
+OLDHAM,D103,vtd20_geoid,2118500D103,East Ballardsville present in 2020 VTD and election results but absent from current SBE layer
+OWSLEY,B103,sbe_code,C101,Elk Lick name agrees; source code differs from current SBE layer

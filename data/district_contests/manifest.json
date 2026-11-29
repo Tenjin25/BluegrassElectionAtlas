@@ -1,0 +1,922 @@
+{
+  "files": [
+    {
+      "year": 2010,
+      "contest_type": "us_senate",
+      "scope": "congressional",
+      "file": "congressional_us_senate_2010.json",
+      "districts": 6
+    },
+    {
+      "year": 2010,
+      "contest_type": "us_senate",
+      "scope": "state_house",
+      "file": "state_house_us_senate_2010.json",
+      "districts": 87
+    },
+    {
+      "year": 2010,
+      "contest_type": "us_senate",
+      "scope": "state_senate",
+      "file": "state_senate_us_senate_2010.json",
+      "districts": 34
+    },
+    {
+      "year": 2011,
+      "scope": "congressional",
+      "contest_type": "agriculture_commissioner",
+      "file": "congressional_agriculture_commissioner_2011.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "state_house",
+      "contest_type": "agriculture_commissioner",
+      "file": "state_house_agriculture_commissioner_2011.json",
+      "districts": 95,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "state_senate",
+      "contest_type": "agriculture_commissioner",
+      "file": "state_senate_agriculture_commissioner_2011.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "congressional",
+      "contest_type": "attorney_general",
+      "file": "congressional_attorney_general_2011.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "state_house",
+      "contest_type": "attorney_general",
+      "file": "state_house_attorney_general_2011.json",
+      "districts": 95,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "state_senate",
+      "contest_type": "attorney_general",
+      "file": "state_senate_attorney_general_2011.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "congressional",
+      "contest_type": "auditor",
+      "file": "congressional_auditor_2011.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "state_house",
+      "contest_type": "auditor",
+      "file": "state_house_auditor_2011.json",
+      "districts": 95,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "state_senate",
+      "contest_type": "auditor",
+      "file": "state_senate_auditor_2011.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "contest_type": "governor",
+      "scope": "congressional",
+      "file": "congressional_governor_2011.json",
+      "districts": 6
+    },
+    {
+      "year": 2011,
+      "contest_type": "governor",
+      "scope": "state_house",
+      "file": "state_house_governor_2011.json",
+      "districts": 95
+    },
+    {
+      "year": 2011,
+      "contest_type": "governor",
+      "scope": "state_senate",
+      "file": "state_senate_governor_2011.json",
+      "districts": 38
+    },
+    {
+      "year": 2011,
+      "scope": "congressional",
+      "contest_type": "secretary_of_state",
+      "file": "congressional_secretary_of_state_2011.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "state_house",
+      "contest_type": "secretary_of_state",
+      "file": "state_house_secretary_of_state_2011.json",
+      "districts": 95,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "state_senate",
+      "contest_type": "secretary_of_state",
+      "file": "state_senate_secretary_of_state_2011.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "congressional",
+      "contest_type": "treasurer",
+      "file": "congressional_treasurer_2011.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "state_house",
+      "contest_type": "treasurer",
+      "file": "state_house_treasurer_2011.json",
+      "districts": 95,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2011,
+      "scope": "state_senate",
+      "contest_type": "treasurer",
+      "file": "state_senate_treasurer_2011.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2012,
+      "contest_type": "president",
+      "scope": "congressional",
+      "file": "congressional_president_2012.json",
+      "districts": 6
+    },
+    {
+      "year": 2012,
+      "contest_type": "president",
+      "scope": "state_house",
+      "file": "state_house_president_2012.json",
+      "districts": 97
+    },
+    {
+      "year": 2012,
+      "contest_type": "president",
+      "scope": "state_senate",
+      "file": "state_senate_president_2012.json",
+      "districts": 38
+    },
+    {
+      "year": 2014,
+      "contest_type": "us_senate",
+      "scope": "congressional",
+      "file": "congressional_us_senate_2014.json",
+      "districts": 6
+    },
+    {
+      "year": 2014,
+      "contest_type": "us_senate",
+      "scope": "state_house",
+      "file": "state_house_us_senate_2014.json",
+      "districts": 96
+    },
+    {
+      "year": 2014,
+      "contest_type": "us_senate",
+      "scope": "state_senate",
+      "file": "state_senate_us_senate_2014.json",
+      "districts": 38
+    },
+    {
+      "year": 2015,
+      "scope": "congressional",
+      "contest_type": "agriculture_commissioner",
+      "file": "congressional_agriculture_commissioner_2015.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "state_house",
+      "contest_type": "agriculture_commissioner",
+      "file": "state_house_agriculture_commissioner_2015.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "state_senate",
+      "contest_type": "agriculture_commissioner",
+      "file": "state_senate_agriculture_commissioner_2015.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "congressional",
+      "contest_type": "attorney_general",
+      "file": "congressional_attorney_general_2015.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "state_house",
+      "contest_type": "attorney_general",
+      "file": "state_house_attorney_general_2015.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "state_senate",
+      "contest_type": "attorney_general",
+      "file": "state_senate_attorney_general_2015.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "congressional",
+      "contest_type": "auditor",
+      "file": "congressional_auditor_2015.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "state_house",
+      "contest_type": "auditor",
+      "file": "state_house_auditor_2015.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "state_senate",
+      "contest_type": "auditor",
+      "file": "state_senate_auditor_2015.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "contest_type": "governor",
+      "scope": "congressional",
+      "file": "congressional_governor_2015.json",
+      "districts": 6
+    },
+    {
+      "year": 2015,
+      "contest_type": "governor",
+      "scope": "state_house",
+      "file": "state_house_governor_2015.json",
+      "districts": 100
+    },
+    {
+      "year": 2015,
+      "contest_type": "governor",
+      "scope": "state_senate",
+      "file": "state_senate_governor_2015.json",
+      "districts": 38
+    },
+    {
+      "year": 2015,
+      "scope": "congressional",
+      "contest_type": "secretary_of_state",
+      "file": "congressional_secretary_of_state_2015.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "state_house",
+      "contest_type": "secretary_of_state",
+      "file": "state_house_secretary_of_state_2015.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "state_senate",
+      "contest_type": "secretary_of_state",
+      "file": "state_senate_secretary_of_state_2015.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "congressional",
+      "contest_type": "treasurer",
+      "file": "congressional_treasurer_2015.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "state_house",
+      "contest_type": "treasurer",
+      "file": "state_house_treasurer_2015.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2015,
+      "scope": "state_senate",
+      "contest_type": "treasurer",
+      "file": "state_senate_treasurer_2015.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2016,
+      "contest_type": "president",
+      "scope": "congressional",
+      "file": "congressional_president_2016.json",
+      "districts": 6
+    },
+    {
+      "year": 2016,
+      "contest_type": "president",
+      "scope": "state_house",
+      "file": "state_house_president_2016.json",
+      "districts": 100
+    },
+    {
+      "year": 2016,
+      "contest_type": "president",
+      "scope": "state_senate",
+      "file": "state_senate_president_2016.json",
+      "districts": 38
+    },
+    {
+      "year": 2016,
+      "contest_type": "us_senate",
+      "scope": "congressional",
+      "file": "congressional_us_senate_2016.json",
+      "districts": 6
+    },
+    {
+      "year": 2016,
+      "contest_type": "us_senate",
+      "scope": "state_house",
+      "file": "state_house_us_senate_2016.json",
+      "districts": 100
+    },
+    {
+      "year": 2016,
+      "contest_type": "us_senate",
+      "scope": "state_senate",
+      "file": "state_senate_us_senate_2016.json",
+      "districts": 38
+    },
+    {
+      "year": 2019,
+      "scope": "congressional",
+      "contest_type": "agriculture_commissioner",
+      "file": "congressional_agriculture_commissioner_2019.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "state_house",
+      "contest_type": "agriculture_commissioner",
+      "file": "state_house_agriculture_commissioner_2019.json",
+      "districts": 97,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "state_senate",
+      "contest_type": "agriculture_commissioner",
+      "file": "state_senate_agriculture_commissioner_2019.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "congressional",
+      "contest_type": "attorney_general",
+      "file": "congressional_attorney_general_2019.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "state_house",
+      "contest_type": "attorney_general",
+      "file": "state_house_attorney_general_2019.json",
+      "districts": 97,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "state_senate",
+      "contest_type": "attorney_general",
+      "file": "state_senate_attorney_general_2019.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "congressional",
+      "contest_type": "auditor",
+      "file": "congressional_auditor_2019.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "state_house",
+      "contest_type": "auditor",
+      "file": "state_house_auditor_2019.json",
+      "districts": 97,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "state_senate",
+      "contest_type": "auditor",
+      "file": "state_senate_auditor_2019.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "contest_type": "governor",
+      "scope": "congressional",
+      "file": "congressional_governor_2019.json",
+      "districts": 6
+    },
+    {
+      "year": 2019,
+      "contest_type": "governor",
+      "scope": "state_house",
+      "file": "state_house_governor_2019.json",
+      "districts": 97
+    },
+    {
+      "year": 2019,
+      "contest_type": "governor",
+      "scope": "state_senate",
+      "file": "state_senate_governor_2019.json",
+      "districts": 38
+    },
+    {
+      "year": 2019,
+      "scope": "congressional",
+      "contest_type": "secretary_of_state",
+      "file": "congressional_secretary_of_state_2019.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "state_house",
+      "contest_type": "secretary_of_state",
+      "file": "state_house_secretary_of_state_2019.json",
+      "districts": 97,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "state_senate",
+      "contest_type": "secretary_of_state",
+      "file": "state_senate_secretary_of_state_2019.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "congressional",
+      "contest_type": "treasurer",
+      "file": "congressional_treasurer_2019.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "state_house",
+      "contest_type": "treasurer",
+      "file": "state_house_treasurer_2019.json",
+      "districts": 97,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2019,
+      "scope": "state_senate",
+      "contest_type": "treasurer",
+      "file": "state_senate_treasurer_2019.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2020,
+      "scope": "congressional",
+      "contest_type": "president",
+      "file": "congressional_president_2020.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2020,
+      "scope": "state_house",
+      "contest_type": "president",
+      "file": "state_house_president_2020.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2020,
+      "scope": "state_senate",
+      "contest_type": "president",
+      "file": "state_senate_president_2020.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2020,
+      "scope": "congressional",
+      "contest_type": "us_senate",
+      "file": "congressional_us_senate_2020.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2020,
+      "scope": "state_house",
+      "contest_type": "us_senate",
+      "file": "state_house_us_senate_2020.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2020,
+      "scope": "state_senate",
+      "contest_type": "us_senate",
+      "file": "state_senate_us_senate_2020.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2022,
+      "scope": "state_house",
+      "contest_type": "state_house",
+      "file": "state_house_state_house_2022.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2022,
+      "scope": "state_senate",
+      "contest_type": "state_senate",
+      "file": "state_senate_state_senate_2022.json",
+      "districts": 19,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2022,
+      "scope": "congressional",
+      "contest_type": "us_house",
+      "file": "congressional_us_house_2022.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "congressional",
+      "contest_type": "agriculture_commissioner",
+      "file": "congressional_agriculture_commissioner_2023.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_house",
+      "contest_type": "agriculture_commissioner",
+      "file": "state_house_agriculture_commissioner_2023.json",
+      "districts": 99,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_senate",
+      "contest_type": "agriculture_commissioner",
+      "file": "state_senate_agriculture_commissioner_2023.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "congressional",
+      "contest_type": "attorney_general",
+      "file": "congressional_attorney_general_2023.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_house",
+      "contest_type": "attorney_general",
+      "file": "state_house_attorney_general_2023.json",
+      "districts": 99,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_senate",
+      "contest_type": "attorney_general",
+      "file": "state_senate_attorney_general_2023.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "congressional",
+      "contest_type": "auditor",
+      "file": "congressional_auditor_2023.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_house",
+      "contest_type": "auditor",
+      "file": "state_house_auditor_2023.json",
+      "districts": 99,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_senate",
+      "contest_type": "auditor",
+      "file": "state_senate_auditor_2023.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "congressional",
+      "contest_type": "governor",
+      "file": "congressional_governor_2023.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_house",
+      "contest_type": "governor",
+      "file": "state_house_governor_2023.json",
+      "districts": 99,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_senate",
+      "contest_type": "governor",
+      "file": "state_senate_governor_2023.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "congressional",
+      "contest_type": "secretary_of_state",
+      "file": "congressional_secretary_of_state_2023.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_house",
+      "contest_type": "secretary_of_state",
+      "file": "state_house_secretary_of_state_2023.json",
+      "districts": 99,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_senate",
+      "contest_type": "secretary_of_state",
+      "file": "state_senate_secretary_of_state_2023.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "congressional",
+      "contest_type": "treasurer",
+      "file": "congressional_treasurer_2023.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_house",
+      "contest_type": "treasurer",
+      "file": "state_house_treasurer_2023.json",
+      "districts": 99,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2023,
+      "scope": "state_senate",
+      "contest_type": "treasurer",
+      "file": "state_senate_treasurer_2023.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2024,
+      "contest_type": "president",
+      "scope": "congressional",
+      "file": "congressional_president_2024.json",
+      "districts": 6
+    },
+    {
+      "year": 2024,
+      "contest_type": "president",
+      "scope": "state_house",
+      "file": "state_house_president_2024.json",
+      "districts": 98
+    },
+    {
+      "year": 2024,
+      "contest_type": "president",
+      "scope": "state_senate",
+      "file": "state_senate_president_2024.json",
+      "districts": 38
+    },
+    {
+      "year": 2024,
+      "scope": "state_house",
+      "contest_type": "state_house",
+      "file": "state_house_state_house_2024.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2024,
+      "scope": "state_senate",
+      "contest_type": "state_senate",
+      "file": "state_senate_state_senate_2024.json",
+      "districts": 20,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2024,
+      "scope": "congressional",
+      "contest_type": "us_house",
+      "file": "congressional_us_house_2024.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2026,
+      "scope": "state_house",
+      "contest_type": "state_house",
+      "file": "state_house_state_house_2026.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2026,
+      "scope": "state_senate",
+      "contest_type": "state_senate",
+      "file": "state_senate_state_senate_2026.json",
+      "districts": 19,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "us_house",
+      "file": "congressional_us_house_2026.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "us_senate",
+      "file": "congressional_us_senate_2026.json",
+      "districts": 6,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2026,
+      "scope": "state_house",
+      "contest_type": "us_senate",
+      "file": "state_house_us_senate_2026.json",
+      "districts": 100,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    },
+    {
+      "year": 2026,
+      "scope": "state_senate",
+      "contest_type": "us_senate",
+      "file": "state_senate_us_senate_2026.json",
+      "districts": 38,
+      "district_lines_year": 2022,
+      "district_lines_label": "2022 lines"
+    }
+  ]
+}

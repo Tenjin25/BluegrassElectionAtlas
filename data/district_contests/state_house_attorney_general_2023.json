@@ -1,0 +1,1414 @@
+{
+  "year": 2023,
+  "scope": "state_house",
+  "contest_type": "attorney_general",
+  "meta": {
+    "source": "data/openelections-data-ky/2023/General",
+    "source_status": "certified county totals; partial precinct coverage",
+    "office": "Attorney General",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 86.81,
+    "matched_two_party_votes": 1118345,
+    "source_two_party_votes": 1288320,
+    "unmatched_precinct_keys": 466,
+    "counties_with_precinct_results": 116,
+    "county_totals_source": "data/2023-general/2023_general_certification.pdf",
+    "missing_precinct_counties": [
+      "LESLIE",
+      "OWSLEY",
+      "ROCKCASTLE",
+      "WOLFE"
+    ],
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 4094,
+        "rep_votes": 9698,
+        "other_votes": 0,
+        "total_votes": 13792,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5604,
+        "margin_pct": 40.6323,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 3402,
+        "rep_votes": 9975,
+        "other_votes": 0,
+        "total_votes": 13377,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 6573,
+        "margin_pct": 49.1366,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 5017,
+        "rep_votes": 7747,
+        "other_votes": 0,
+        "total_votes": 12764,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2730,
+        "margin_pct": 21.3883,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 1890,
+        "rep_votes": 5048,
+        "other_votes": 0,
+        "total_votes": 6938,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3158,
+        "margin_pct": 45.5174,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 4645,
+        "rep_votes": 8563,
+        "other_votes": 0,
+        "total_votes": 13208,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3918,
+        "margin_pct": 29.6638,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 4490,
+        "rep_votes": 10846,
+        "other_votes": 0,
+        "total_votes": 15336,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 6356,
+        "margin_pct": 41.445,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 5809,
+        "rep_votes": 8010,
+        "other_votes": 0,
+        "total_votes": 13819,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2201,
+        "margin_pct": 15.9273,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 3899,
+        "rep_votes": 6996,
+        "other_votes": 0,
+        "total_votes": 10895,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3097,
+        "margin_pct": 28.4259,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 2084,
+        "rep_votes": 3514,
+        "other_votes": 0,
+        "total_votes": 5598,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1430,
+        "margin_pct": 25.5448,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 4590,
+        "rep_votes": 9297,
+        "other_votes": 0,
+        "total_votes": 13887,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4707,
+        "margin_pct": 33.895,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 5361,
+        "rep_votes": 6964,
+        "other_votes": 0,
+        "total_votes": 12325,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1603,
+        "margin_pct": 13.0061,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 3744,
+        "rep_votes": 8765,
+        "other_votes": 0,
+        "total_votes": 12509,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5021,
+        "margin_pct": 40.1391,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 5207,
+        "rep_votes": 7041,
+        "other_votes": 0,
+        "total_votes": 12248,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1834,
+        "margin_pct": 14.9739,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "14": {
+        "dem_votes": 3947,
+        "rep_votes": 8940,
+        "other_votes": 0,
+        "total_votes": 12887,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4993,
+        "margin_pct": 38.7445,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 3602,
+        "rep_votes": 8047,
+        "other_votes": 0,
+        "total_votes": 11649,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4445,
+        "margin_pct": 38.1578,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 2762,
+        "rep_votes": 7341,
+        "other_votes": 0,
+        "total_votes": 10103,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4579,
+        "margin_pct": 45.3232,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 2582,
+        "rep_votes": 4535,
+        "other_votes": 0,
+        "total_votes": 7117,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1953,
+        "margin_pct": 27.4413,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 3170,
+        "rep_votes": 9175,
+        "other_votes": 0,
+        "total_votes": 12345,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 6005,
+        "margin_pct": 48.6432,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 3384,
+        "rep_votes": 7489,
+        "other_votes": 0,
+        "total_votes": 10873,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4105,
+        "margin_pct": 37.7541,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 1702,
+        "rep_votes": 2776,
+        "other_votes": 0,
+        "total_votes": 4478,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1074,
+        "margin_pct": 23.9839,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 2645,
+        "rep_votes": 11093,
+        "other_votes": 0,
+        "total_votes": 13738,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 8448,
+        "margin_pct": 61.4937,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 3448,
+        "rep_votes": 8462,
+        "other_votes": 0,
+        "total_votes": 11910,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5014,
+        "margin_pct": 42.0991,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 3572,
+        "rep_votes": 8024,
+        "other_votes": 0,
+        "total_votes": 11596,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4452,
+        "margin_pct": 38.3925,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 2810,
+        "rep_votes": 8615,
+        "other_votes": 0,
+        "total_votes": 11425,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5805,
+        "margin_pct": 50.8096,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 5034,
+        "rep_votes": 6545,
+        "other_votes": 0,
+        "total_votes": 11579,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1511,
+        "margin_pct": 13.0495,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 3460,
+        "rep_votes": 7218,
+        "other_votes": 0,
+        "total_votes": 10678,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3758,
+        "margin_pct": 35.1939,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "27": {
+        "dem_votes": 4137,
+        "rep_votes": 6861,
+        "other_votes": 0,
+        "total_votes": 10998,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2724,
+        "margin_pct": 24.7681,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "28": {
+        "dem_votes": 3713,
+        "rep_votes": 3954,
+        "other_votes": 0,
+        "total_votes": 7667,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 241,
+        "margin_pct": 3.1433,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "29": {
+        "dem_votes": 6205,
+        "rep_votes": 6902,
+        "other_votes": 0,
+        "total_votes": 13107,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 697,
+        "margin_pct": 5.3178,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "30": {
+        "dem_votes": 5748,
+        "rep_votes": 1745,
+        "other_votes": 0,
+        "total_votes": 7493,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -4003,
+        "margin_pct": -53.4232,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "31": {
+        "dem_votes": 3255,
+        "rep_votes": 2442,
+        "other_votes": 0,
+        "total_votes": 5697,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -813,
+        "margin_pct": -14.2707,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "32": {
+        "dem_votes": 4020,
+        "rep_votes": 2402,
+        "other_votes": 0,
+        "total_votes": 6422,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -1618,
+        "margin_pct": -25.1946,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "33": {
+        "dem_votes": 8168,
+        "rep_votes": 9468,
+        "other_votes": 0,
+        "total_votes": 17636,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1300,
+        "margin_pct": 7.3713,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "34": {
+        "dem_votes": 5960,
+        "rep_votes": 2640,
+        "other_votes": 0,
+        "total_votes": 8600,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -3320,
+        "margin_pct": -38.6047,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "35": {
+        "dem_votes": 2234,
+        "rep_votes": 1709,
+        "other_votes": 0,
+        "total_votes": 3943,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -525,
+        "margin_pct": -13.3147,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 7164,
+        "rep_votes": 9401,
+        "other_votes": 0,
+        "total_votes": 16565,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2237,
+        "margin_pct": 13.5044,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "37": {
+        "dem_votes": 2844,
+        "rep_votes": 3104,
+        "other_votes": 0,
+        "total_votes": 5948,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 260,
+        "margin_pct": 4.3712,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "38": {
+        "dem_votes": 3053,
+        "rep_votes": 2585,
+        "other_votes": 0,
+        "total_votes": 5638,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -468,
+        "margin_pct": -8.3008,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "39": {
+        "dem_votes": 6272,
+        "rep_votes": 7580,
+        "other_votes": 0,
+        "total_votes": 13852,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1308,
+        "margin_pct": 9.4427,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "40": {
+        "dem_votes": 3065,
+        "rep_votes": 788,
+        "other_votes": 0,
+        "total_votes": 3853,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -2277,
+        "margin_pct": -59.0968,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "42": {
+        "dem_votes": 2243,
+        "rep_votes": 259,
+        "other_votes": 0,
+        "total_votes": 2502,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -1984,
+        "margin_pct": -79.2966,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "43": {
+        "dem_votes": 4397,
+        "rep_votes": 731,
+        "other_votes": 0,
+        "total_votes": 5128,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -3666,
+        "margin_pct": -71.4899,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "44": {
+        "dem_votes": 5180,
+        "rep_votes": 1884,
+        "other_votes": 0,
+        "total_votes": 7064,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -3296,
+        "margin_pct": -46.6591,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 9542,
+        "rep_votes": 9987,
+        "other_votes": 0,
+        "total_votes": 19529,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 445,
+        "margin_pct": 2.2787,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 2566,
+        "rep_votes": 1911,
+        "other_votes": 0,
+        "total_votes": 4477,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -655,
+        "margin_pct": -14.6303,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "47": {
+        "dem_votes": 4259,
+        "rep_votes": 9147,
+        "other_votes": 0,
+        "total_votes": 13406,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4888,
+        "margin_pct": 36.4613,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "48": {
+        "dem_votes": 8016,
+        "rep_votes": 8120,
+        "other_votes": 0,
+        "total_votes": 16136,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 104,
+        "margin_pct": 0.6445,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 4217,
+        "rep_votes": 9676,
+        "other_votes": 0,
+        "total_votes": 13893,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5459,
+        "margin_pct": 39.2932,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 5598,
+        "rep_votes": 9011,
+        "other_votes": 0,
+        "total_votes": 14609,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3413,
+        "margin_pct": 23.3623,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 4283,
+        "rep_votes": 8785,
+        "other_votes": 0,
+        "total_votes": 13068,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4502,
+        "margin_pct": 34.4506,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "52": {
+        "dem_votes": 2320,
+        "rep_votes": 8472,
+        "other_votes": 0,
+        "total_votes": 10792,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 6152,
+        "margin_pct": 57.0052,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 4340,
+        "rep_votes": 10798,
+        "other_votes": 0,
+        "total_votes": 15138,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 6458,
+        "margin_pct": 42.6609,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "54": {
+        "dem_votes": 4514,
+        "rep_votes": 9106,
+        "other_votes": 0,
+        "total_votes": 13620,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4592,
+        "margin_pct": 33.7151,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "55": {
+        "dem_votes": 4556,
+        "rep_votes": 9773,
+        "other_votes": 0,
+        "total_votes": 14329,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5217,
+        "margin_pct": 36.4087,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "56": {
+        "dem_votes": 7635,
+        "rep_votes": 9557,
+        "other_votes": 0,
+        "total_votes": 17192,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1922,
+        "margin_pct": 11.1796,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 3231,
+        "rep_votes": 3386,
+        "other_votes": 0,
+        "total_votes": 6617,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 155,
+        "margin_pct": 2.3425,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "58": {
+        "dem_votes": 5633,
+        "rep_votes": 9852,
+        "other_votes": 0,
+        "total_votes": 15485,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4219,
+        "margin_pct": 27.2457,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 6793,
+        "rep_votes": 10467,
+        "other_votes": 0,
+        "total_votes": 17260,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3674,
+        "margin_pct": 21.2862,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "60": {
+        "dem_votes": 5485,
+        "rep_votes": 9061,
+        "other_votes": 0,
+        "total_votes": 14546,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3576,
+        "margin_pct": 24.5841,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "61": {
+        "dem_votes": 3264,
+        "rep_votes": 8608,
+        "other_votes": 0,
+        "total_votes": 11872,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5344,
+        "margin_pct": 45.0135,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "62": {
+        "dem_votes": 6142,
+        "rep_votes": 8753,
+        "other_votes": 0,
+        "total_votes": 14895,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2611,
+        "margin_pct": 17.5294,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "63": {
+        "dem_votes": 5550,
+        "rep_votes": 6902,
+        "other_votes": 0,
+        "total_votes": 12452,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1352,
+        "margin_pct": 10.8577,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "64": {
+        "dem_votes": 5572,
+        "rep_votes": 7451,
+        "other_votes": 0,
+        "total_votes": 13023,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1879,
+        "margin_pct": 14.4283,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "65": {
+        "dem_votes": 6554,
+        "rep_votes": 6184,
+        "other_votes": 0,
+        "total_votes": 12738,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -370,
+        "margin_pct": -2.9047,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "66": {
+        "dem_votes": 4800,
+        "rep_votes": 9354,
+        "other_votes": 0,
+        "total_votes": 14154,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4554,
+        "margin_pct": 32.1747,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "67": {
+        "dem_votes": 6569,
+        "rep_votes": 5255,
+        "other_votes": 0,
+        "total_votes": 11824,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -1314,
+        "margin_pct": -11.113,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "68": {
+        "dem_votes": 6722,
+        "rep_votes": 9655,
+        "other_votes": 0,
+        "total_votes": 16377,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2933,
+        "margin_pct": 17.9093,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "69": {
+        "dem_votes": 4588,
+        "rep_votes": 5559,
+        "other_votes": 0,
+        "total_votes": 10147,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 971,
+        "margin_pct": 9.5693,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "70": {
+        "dem_votes": 4512,
+        "rep_votes": 8525,
+        "other_votes": 0,
+        "total_votes": 13037,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4013,
+        "margin_pct": 30.7816,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "71": {
+        "dem_votes": 2470,
+        "rep_votes": 4628,
+        "other_votes": 0,
+        "total_votes": 7098,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2158,
+        "margin_pct": 30.4029,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "72": {
+        "dem_votes": 4404,
+        "rep_votes": 7862,
+        "other_votes": 0,
+        "total_votes": 12266,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3458,
+        "margin_pct": 28.1917,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "73": {
+        "dem_votes": 5759,
+        "rep_votes": 8369,
+        "other_votes": 0,
+        "total_votes": 14128,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2610,
+        "margin_pct": 18.474,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "74": {
+        "dem_votes": 4568,
+        "rep_votes": 8174,
+        "other_votes": 0,
+        "total_votes": 12742,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3606,
+        "margin_pct": 28.3001,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "75": {
+        "dem_votes": 7649,
+        "rep_votes": 3638,
+        "other_votes": 0,
+        "total_votes": 11287,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -4011,
+        "margin_pct": -35.5365,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "76": {
+        "dem_votes": 10051,
+        "rep_votes": 4799,
+        "other_votes": 0,
+        "total_votes": 14850,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -5252,
+        "margin_pct": -35.367,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "77": {
+        "dem_votes": 9482,
+        "rep_votes": 2663,
+        "other_votes": 0,
+        "total_votes": 12145,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -6819,
+        "margin_pct": -56.1466,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "78": {
+        "dem_votes": 3807,
+        "rep_votes": 9221,
+        "other_votes": 0,
+        "total_votes": 13028,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5414,
+        "margin_pct": 41.5566,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 8334,
+        "rep_votes": 4170,
+        "other_votes": 0,
+        "total_votes": 12504,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -4164,
+        "margin_pct": -33.3013,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "80": {
+        "dem_votes": 3073,
+        "rep_votes": 9751,
+        "other_votes": 0,
+        "total_votes": 12824,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 6678,
+        "margin_pct": 52.0742,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "81": {
+        "dem_votes": 5235,
+        "rep_votes": 8318,
+        "other_votes": 0,
+        "total_votes": 13553,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3083,
+        "margin_pct": 22.7477,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "82": {
+        "dem_votes": 1933,
+        "rep_votes": 7617,
+        "other_votes": 0,
+        "total_votes": 9550,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5684,
+        "margin_pct": 59.5183,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "83": {
+        "dem_votes": 2110,
+        "rep_votes": 10320,
+        "other_votes": 0,
+        "total_votes": 12430,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 8210,
+        "margin_pct": 66.0499,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "84": {
+        "dem_votes": 3251,
+        "rep_votes": 4854,
+        "other_votes": 0,
+        "total_votes": 8105,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1603,
+        "margin_pct": 19.7779,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "85": {
+        "dem_votes": 2793,
+        "rep_votes": 9946,
+        "other_votes": 0,
+        "total_votes": 12739,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 7153,
+        "margin_pct": 56.1504,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "86": {
+        "dem_votes": 1889,
+        "rep_votes": 7100,
+        "other_votes": 0,
+        "total_votes": 8989,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5211,
+        "margin_pct": 57.9709,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "87": {
+        "dem_votes": 2086,
+        "rep_votes": 6790,
+        "other_votes": 0,
+        "total_votes": 8876,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4704,
+        "margin_pct": 52.9968,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "88": {
+        "dem_votes": 8221,
+        "rep_votes": 7745,
+        "other_votes": 0,
+        "total_votes": 15966,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -476,
+        "margin_pct": -2.9813,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "89": {
+        "dem_votes": 2298,
+        "rep_votes": 8002,
+        "other_votes": 0,
+        "total_votes": 10300,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 5704,
+        "margin_pct": 55.3786,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "90": {
+        "dem_votes": 1510,
+        "rep_votes": 6434,
+        "other_votes": 0,
+        "total_votes": 7944,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4924,
+        "margin_pct": 61.9839,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 4338,
+        "rep_votes": 6778,
+        "other_votes": 0,
+        "total_votes": 11116,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2440,
+        "margin_pct": 21.9503,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "92": {
+        "dem_votes": 3495,
+        "rep_votes": 6473,
+        "other_votes": 0,
+        "total_votes": 9968,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2978,
+        "margin_pct": 29.8756,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "93": {
+        "dem_votes": 8148,
+        "rep_votes": 5625,
+        "other_votes": 0,
+        "total_votes": 13773,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -2523,
+        "margin_pct": -18.3184,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "94": {
+        "dem_votes": 2967,
+        "rep_votes": 6486,
+        "other_votes": 0,
+        "total_votes": 9453,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3519,
+        "margin_pct": 37.2263,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "95": {
+        "dem_votes": 4367,
+        "rep_votes": 6667,
+        "other_votes": 0,
+        "total_votes": 11034,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2300,
+        "margin_pct": 20.8447,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "96": {
+        "dem_votes": 2498,
+        "rep_votes": 6104,
+        "other_votes": 0,
+        "total_votes": 8602,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 3606,
+        "margin_pct": 41.9205,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "97": {
+        "dem_votes": 2101,
+        "rep_votes": 6876,
+        "other_votes": 0,
+        "total_votes": 8977,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 4775,
+        "margin_pct": 53.1915,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "98": {
+        "dem_votes": 3447,
+        "rep_votes": 6226,
+        "other_votes": 0,
+        "total_votes": 9673,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 2779,
+        "margin_pct": 28.7295,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "99": {
+        "dem_votes": 4718,
+        "rep_votes": 6361,
+        "other_votes": 0,
+        "total_votes": 11079,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1643,
+        "margin_pct": 14.8299,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "100": {
+        "dem_votes": 930,
+        "rep_votes": 2613,
+        "other_votes": 0,
+        "total_votes": 3543,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": 1683,
+        "margin_pct": 47.5021,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

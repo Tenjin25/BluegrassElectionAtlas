@@ -1,0 +1,299 @@
+{
+  "year": 2024,
+  "scope": "state_senate",
+  "contest_type": "state_senate",
+  "meta": {
+    "source": "data/openelections-data-ky/2024/20241105__ky__general__precinct.csv",
+    "source_status": "OpenElections precinct compilation",
+    "office": "STATE SENATE",
+    "aggregation": "source district field",
+    "district_lines_year": 2022,
+    "district_lines_label": "2022 lines",
+    "districts_with_results": 20,
+    "source_precinct_district_keys": 1627
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 42109,
+        "other_votes": 0,
+        "total_votes": 42109,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Jason G. Howell",
+        "margin": 42109,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 0,
+        "rep_votes": 31672,
+        "other_votes": 0,
+        "total_votes": 31672,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Craig B. Richardson",
+        "margin": 31672,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 10404,
+        "rep_votes": 41431,
+        "other_votes": 0,
+        "total_votes": 51835,
+        "dem_candidate": "Jamie Skudlarek",
+        "rep_candidate": "Stephen Meredith",
+        "margin": 31027,
+        "margin_pct": 59.8572,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 19112,
+        "rep_votes": 40538,
+        "other_votes": 14,
+        "total_votes": 59664,
+        "dem_candidate": "Rhonda Davis",
+        "rep_candidate": "Aaron Reed",
+        "margin": 21426,
+        "margin_pct": 35.9111,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 12303,
+        "rep_votes": 37580,
+        "other_votes": 0,
+        "total_votes": 49883,
+        "dem_candidate": "Karen M. Pennington",
+        "rep_candidate": "David P. Givens",
+        "margin": 25277,
+        "margin_pct": 50.6726,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "11": {
+        "dem_votes": 0,
+        "rep_votes": 42770,
+        "other_votes": 0,
+        "total_votes": 42770,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Steve Rawlings",
+        "margin": 42770,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "13": {
+        "dem_votes": 34195,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 34195,
+        "dem_candidate": "Reggie Thomas",
+        "rep_candidate": "No candidate",
+        "margin": -34195,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "15": {
+        "dem_votes": 0,
+        "rep_votes": 47378,
+        "other_votes": 7,
+        "total_votes": 47385,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Rick Girdler",
+        "margin": 47378,
+        "margin_pct": 99.9852,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "17": {
+        "dem_votes": 19015,
+        "rep_votes": 42430,
+        "other_votes": 9,
+        "total_votes": 61454,
+        "dem_candidate": "Kiana Fields",
+        "rep_candidate": "Matt Nunn",
+        "margin": 23415,
+        "margin_pct": 38.1017,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "19": {
+        "dem_votes": 41206,
+        "rep_votes": 0,
+        "other_votes": 1230,
+        "total_votes": 42436,
+        "dem_candidate": "Cassie Chambers Armstrong",
+        "rep_candidate": "No candidate",
+        "margin": -41206,
+        "margin_pct": -97.1015,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "21": {
+        "dem_votes": 0,
+        "rep_votes": 46323,
+        "other_votes": 170,
+        "total_votes": 46493,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Brandon J. Storm",
+        "margin": 46323,
+        "margin_pct": 99.6344,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "23": {
+        "dem_votes": 22731,
+        "rep_votes": 34101,
+        "other_votes": 40,
+        "total_votes": 56872,
+        "dem_candidate": "Jennifer Sierra",
+        "rep_candidate": "Chris McDaniel",
+        "margin": 11370,
+        "margin_pct": 19.9923,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 0,
+        "rep_votes": 2090,
+        "other_votes": 0,
+        "total_votes": 2090,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Phillip Wheeler Jr.",
+        "margin": 2090,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 0,
+        "rep_votes": 41174,
+        "other_votes": 186,
+        "total_votes": 41360,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Robert Stivers",
+        "margin": 41174,
+        "margin_pct": 99.5503,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "27": {
+        "dem_votes": 20682,
+        "rep_votes": 34870,
+        "other_votes": 0,
+        "total_votes": 55552,
+        "dem_candidate": "Molly Gene Crain",
+        "rep_candidate": "Steve West",
+        "margin": 14188,
+        "margin_pct": 25.54,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "29": {
+        "dem_votes": 0,
+        "rep_votes": 16921,
+        "other_votes": 24094,
+        "total_votes": 41015,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "Johnnie L. Turner",
+        "margin": 16921,
+        "margin_pct": 41.2556,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 0,
+        "rep_votes": 35332,
+        "other_votes": 94,
+        "total_votes": 35426,
+        "dem_candidate": "No candidate",
+        "rep_candidate": "C. Phillip Wheeler Jr.",
+        "margin": 35332,
+        "margin_pct": 99.7347,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "33": {
+        "dem_votes": 31265,
+        "rep_votes": 0,
+        "other_votes": 711,
+        "total_votes": 31976,
+        "dem_candidate": "Gerald A. Neal",
+        "rep_candidate": "No candidate",
+        "margin": -31265,
+        "margin_pct": -97.7765,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "35": {
+        "dem_votes": 24717,
+        "rep_votes": 0,
+        "other_votes": 803,
+        "total_votes": 25520,
+        "dem_candidate": "Keturah J. Herron",
+        "rep_candidate": "No candidate",
+        "margin": -24717,
+        "margin_pct": -96.8534,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "37": {
+        "dem_votes": 25124,
+        "rep_votes": 16460,
+        "other_votes": 81,
+        "total_votes": 41665,
+        "dem_candidate": "David Yates",
+        "rep_candidate": "Calvin Leach",
+        "margin": -8664,
+        "margin_pct": -20.7944,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "year": 2011,
+  "scope": "congressional",
+  "contest_type": "governor",
+  "meta": {
+    "source": "data/atlas/mapped_results.json",
+    "office": "Governor",
+    "match_coverage_pct": 75.8,
+    "district_lines_year": 2022,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 66906,
+        "rep_votes": 46130,
+        "other_votes": 0,
+        "total_votes": 113036,
+        "dem_candidate": "Steven L. Beshear / Jerry E. Abramson",
+        "rep_candidate": "David L. Williams / Richie Farmer",
+        "margin": -20776,
+        "margin_pct": -18.38,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 49125,
+        "rep_votes": 34123,
+        "other_votes": 0,
+        "total_votes": 83248,
+        "dem_candidate": "Steven L. Beshear / Jerry E. Abramson",
+        "rep_candidate": "David L. Williams / Richie Farmer",
+        "margin": -15002,
+        "margin_pct": -18.0209,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "3": {
+        "dem_votes": 85914,
+        "rep_votes": 32136,
+        "other_votes": 0,
+        "total_votes": 118050,
+        "dem_candidate": "Steven L. Beshear / Jerry E. Abramson",
+        "rep_candidate": "David L. Williams / Richie Farmer",
+        "margin": -53778,
+        "margin_pct": -45.5553,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 53681,
+        "rep_votes": 42199,
+        "other_votes": 0,
+        "total_votes": 95880,
+        "dem_candidate": "Steven L. Beshear / Jerry E. Abramson",
+        "rep_candidate": "David L. Williams / Richie Farmer",
+        "margin": -11482,
+        "margin_pct": -11.9754,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "5": {
+        "dem_votes": 32523,
+        "rep_votes": 27530,
+        "other_votes": 0,
+        "total_votes": 60053,
+        "dem_candidate": "Steven L. Beshear / Jerry E. Abramson",
+        "rep_candidate": "David L. Williams / Richie Farmer",
+        "margin": -4993,
+        "margin_pct": -8.3143,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "6": {
+        "dem_votes": 66372,
+        "rep_votes": 35095,
+        "other_votes": 0,
+        "total_votes": 101467,
+        "dem_candidate": "Steven L. Beshear / Jerry E. Abramson",
+        "rep_candidate": "David L. Williams / Richie Farmer",
+        "margin": -31277,
+        "margin_pct": -30.8248,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "year": 2020,
+  "scope": "state_senate",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "VEST ky_2020.zip and ky_2020_vtd_estimates.zip",
+    "source_status": "county totals from reporting units; precinct and district votes estimated",
+    "target_precincts": "2020 VTDs",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 100.0,
+    "matched_two_party_votes": 2049572,
+    "source_two_party_votes": 2049572,
+    "unmatched_precinct_keys": 0,
+    "reporting_units_source": "data/2020-general/ky_2020.zip",
+    "vtd_estimates_source": "data/2020-general/ky_2020_vtd_estimates.zip",
+    "source_documentation": "https://election.lab.ufl.edu/data-downloads/resultsdata/2020/precinct/documentation.txt",
+    "official_totals_source": "https://elect.ky.gov/results/2020-2029/Documents/2020%20General%20Election%20Results.pdf",
+    "note": "County major-party totals match certified results. VTD and 2022-line district votes are VEST estimates because most 2020 returns were not reported by precinct. Other votes omit write-ins and minor candidates absent from VEST.",
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 15548,
+        "rep_votes": 37115,
+        "other_votes": 2213,
+        "total_votes": 54876,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 21567,
+        "margin_pct": 39.3013,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 18746,
+        "rep_votes": 42132,
+        "other_votes": 2156,
+        "total_votes": 63034,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 23386,
+        "margin_pct": 37.1006,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 14980,
+        "rep_votes": 27197,
+        "other_votes": 2197,
+        "total_votes": 44374,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 12217,
+        "margin_pct": 27.5319,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 17725,
+        "rep_votes": 34137,
+        "other_votes": 2818,
+        "total_votes": 54680,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 16412,
+        "margin_pct": 30.0146,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 13626,
+        "rep_votes": 36668,
+        "other_votes": 3133,
+        "total_votes": 53427,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 23042,
+        "margin_pct": 43.128,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 29401,
+        "rep_votes": 34737,
+        "other_votes": 2128,
+        "total_votes": 66266,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 5336,
+        "margin_pct": 8.0524,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 21412,
+        "rep_votes": 36109,
+        "other_votes": 2588,
+        "total_votes": 60109,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 14697,
+        "margin_pct": 24.4506,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 21204,
+        "rep_votes": 34027,
+        "other_votes": 3411,
+        "total_votes": 58642,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 12823,
+        "margin_pct": 21.8666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 15961,
+        "rep_votes": 33195,
+        "other_votes": 2604,
+        "total_votes": 51760,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 17234,
+        "margin_pct": 33.296,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 19532,
+        "rep_votes": 27971,
+        "other_votes": 2352,
+        "total_votes": 49855,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 8439,
+        "margin_pct": 16.9271,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 19211,
+        "rep_votes": 34921,
+        "other_votes": 2405,
+        "total_votes": 56537,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 15710,
+        "margin_pct": 27.7871,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 28215,
+        "rep_votes": 37138,
+        "other_votes": 2310,
+        "total_votes": 67663,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 8923,
+        "margin_pct": 13.1874,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 33810,
+        "rep_votes": 15924,
+        "other_votes": 1287,
+        "total_votes": 51021,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": -17886,
+        "margin_pct": -35.0562,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "14": {
+        "dem_votes": 17430,
+        "rep_votes": 36763,
+        "other_votes": 2794,
+        "total_votes": 56987,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 19333,
+        "margin_pct": 33.9253,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 10989,
+        "rep_votes": 43923,
+        "other_votes": 2865,
+        "total_votes": 57777,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 32934,
+        "margin_pct": 57.0019,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 15389,
+        "rep_votes": 38948,
+        "other_votes": 2479,
+        "total_votes": 56816,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 23559,
+        "margin_pct": 41.4654,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 22005,
+        "rep_votes": 36245,
+        "other_votes": 2603,
+        "total_votes": 60853,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 14240,
+        "margin_pct": 23.4007,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 17832,
+        "rep_votes": 36756,
+        "other_votes": 2708,
+        "total_votes": 57296,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 18924,
+        "margin_pct": 33.0285,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 41587,
+        "rep_votes": 20886,
+        "other_votes": 1669,
+        "total_votes": 64142,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": -20701,
+        "margin_pct": -32.2737,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "20": {
+        "dem_votes": 21480,
+        "rep_votes": 30912,
+        "other_votes": 2277,
+        "total_votes": 54669,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 9432,
+        "margin_pct": 17.2529,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 9656,
+        "rep_votes": 41829,
+        "other_votes": 2455,
+        "total_votes": 53940,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 32173,
+        "margin_pct": 59.6459,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 25643,
+        "rep_votes": 32910,
+        "other_votes": 2132,
+        "total_votes": 60685,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 7267,
+        "margin_pct": 11.975,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 26682,
+        "rep_votes": 31401,
+        "other_votes": 2294,
+        "total_votes": 60377,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 4719,
+        "margin_pct": 7.8159,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 24235,
+        "rep_votes": 34723,
+        "other_votes": 2546,
+        "total_votes": 61504,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 10488,
+        "margin_pct": 17.0525,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 8174,
+        "rep_votes": 40031,
+        "other_votes": 2254,
+        "total_votes": 50459,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 31857,
+        "margin_pct": 63.1344,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 38111,
+        "rep_votes": 24614,
+        "other_votes": 1657,
+        "total_votes": 64382,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": -13497,
+        "margin_pct": -20.9639,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "27": {
+        "dem_votes": 21493,
+        "rep_votes": 32896,
+        "other_votes": 2219,
+        "total_votes": 56608,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 11403,
+        "margin_pct": 20.1438,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "28": {
+        "dem_votes": 23720,
+        "rep_votes": 32512,
+        "other_votes": 2018,
+        "total_votes": 58250,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 8792,
+        "margin_pct": 15.0936,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "29": {
+        "dem_votes": 12884,
+        "rep_votes": 37492,
+        "other_votes": 2055,
+        "total_votes": 52431,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 24608,
+        "margin_pct": 46.9341,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "30": {
+        "dem_votes": 12384,
+        "rep_votes": 35415,
+        "other_votes": 1905,
+        "total_votes": 49704,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 23031,
+        "margin_pct": 46.3363,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "31": {
+        "dem_votes": 10770,
+        "rep_votes": 36659,
+        "other_votes": 1802,
+        "total_votes": 49231,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 25889,
+        "margin_pct": 52.5868,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "32": {
+        "dem_votes": 18833,
+        "rep_votes": 32847,
+        "other_votes": 2593,
+        "total_votes": 54273,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 14014,
+        "margin_pct": 25.8213,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "33": {
+        "dem_votes": 36607,
+        "rep_votes": 8634,
+        "other_votes": 1208,
+        "total_votes": 46449,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": -27973,
+        "margin_pct": -60.223,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "34": {
+        "dem_votes": 25442,
+        "rep_votes": 34256,
+        "other_votes": 2202,
+        "total_votes": 61900,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 8814,
+        "margin_pct": 14.2391,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 28187,
+        "rep_votes": 11692,
+        "other_votes": 1251,
+        "total_votes": 41130,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": -16495,
+        "margin_pct": -40.1045,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 32136,
+        "rep_votes": 35014,
+        "other_votes": 1601,
+        "total_votes": 68751,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 2878,
+        "margin_pct": 4.1861,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "37": {
+        "dem_votes": 26369,
+        "rep_votes": 19075,
+        "other_votes": 1661,
+        "total_votes": 47105,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": -7294,
+        "margin_pct": -15.4846,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "38": {
+        "dem_votes": 18848,
+        "rep_votes": 35611,
+        "other_votes": 2536,
+        "total_votes": 56995,
+        "dem_candidate": "Amy McGrath",
+        "rep_candidate": "Mitch McConnell",
+        "margin": 16763,
+        "margin_pct": 29.4114,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "year": 2011,
+  "scope": "congressional",
+  "contest_type": "auditor",
+  "meta": {
+    "source": "data/openelections-data-ky",
+    "source_status": "OpenElections precinct compilation",
+    "office": "Auditor of Public Accounts",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 76.19,
+    "matched_two_party_votes": 598619,
+    "source_two_party_votes": 785657,
+    "unmatched_precinct_keys": 704,
+    "counties_with_precinct_results": 120,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 60622,
+        "rep_votes": 54133,
+        "other_votes": 0,
+        "total_votes": 114755,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -6489,
+        "margin_pct": -5.6547,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 44325,
+        "rep_votes": 38656,
+        "other_votes": 0,
+        "total_votes": 82981,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -5669,
+        "margin_pct": -6.8317,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "3": {
+        "dem_votes": 82240,
+        "rep_votes": 38394,
+        "other_votes": 0,
+        "total_votes": 120634,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -43846,
+        "margin_pct": -36.3463,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 46040,
+        "rep_votes": 51583,
+        "other_votes": 0,
+        "total_votes": 97623,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": 5543,
+        "margin_pct": 5.678,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 31941,
+        "rep_votes": 28663,
+        "other_votes": 0,
+        "total_votes": 60604,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -3278,
+        "margin_pct": -5.4089,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "6": {
+        "dem_votes": 74013,
+        "rep_votes": 48009,
+        "other_votes": 0,
+        "total_votes": 122022,
+        "dem_candidate": "Adam H. Edelen",
+        "rep_candidate": "John T. Kemper Iii.",
+        "margin": -26004,
+        "margin_pct": -21.3109,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      }
+    }
+  }
+}

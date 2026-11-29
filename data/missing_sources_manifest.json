@@ -1,0 +1,21 @@
+{
+  "retrieved_at_utc": "2026-11-28T23:45:46.399432+00:00",
+  "official_2023_recaps": {
+    "Leslie": {
+      "url": "https://elect.ky.gov/results/2020-2029/2023ElectionReports/GeneralRecaps/Leslie.pdf",
+      "bytes": 90116,
+      "sha256": "750f6d9c6b7963489111fc0b4e6af691c9d40d6542f330f1888d952b7ba4dfb1"
+    },
+    "Rockcastle": {
+      "url": "https://elect.ky.gov/results/2020-2029/2023ElectionReports/GeneralRecaps/Rockcastle.pdf",
+      "bytes": 91655,
+      "sha256": "3e830df35e516a22554b1bbee67ec37ee04b0206c5ce21d4233078ff59837442"
+    }
+  },
+  "current_precinct_layer": {
+    "url": "https://services3.arcgis.com/ghsX9CKghMvyYjBU/ArcGIS/rest/services/SBE_Voting_Precincts_with_Attributes/FeatureServer/0",
+    "path": "data/sbe_precincts_2026.geojson",
+    "features": 3193,
+    "note": "Current state layer, not a 2023 snapshot"
+  }
+}

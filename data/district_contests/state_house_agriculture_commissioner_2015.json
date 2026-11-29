@@ -1,0 +1,1421 @@
+{
+  "year": 2015,
+  "scope": "state_house",
+  "contest_type": "agriculture_commissioner",
+  "meta": {
+    "source": "data/openelections-data-ky",
+    "source_status": "OpenElections precinct compilation",
+    "office": "Commissioner of Agriculture",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 91.42,
+    "matched_two_party_votes": 856677,
+    "source_two_party_votes": 937090,
+    "unmatched_precinct_keys": 278,
+    "counties_with_precinct_results": 120,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3195,
+        "rep_votes": 6904,
+        "other_votes": 0,
+        "total_votes": 10099,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3709,
+        "margin_pct": 36.7264,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 3277,
+        "rep_votes": 7050,
+        "other_votes": 0,
+        "total_votes": 10327,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3773,
+        "margin_pct": 36.5353,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 2014,
+        "rep_votes": 4204,
+        "other_votes": 0,
+        "total_votes": 6218,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2190,
+        "margin_pct": 35.2203,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 3173,
+        "rep_votes": 5705,
+        "other_votes": 0,
+        "total_votes": 8878,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2532,
+        "margin_pct": 28.5199,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 2778,
+        "rep_votes": 5272,
+        "other_votes": 0,
+        "total_votes": 8050,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2494,
+        "margin_pct": 30.9814,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 4913,
+        "rep_votes": 8365,
+        "other_votes": 0,
+        "total_votes": 13278,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3452,
+        "margin_pct": 25.9979,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 3080,
+        "rep_votes": 4520,
+        "other_votes": 0,
+        "total_votes": 7600,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1440,
+        "margin_pct": 18.9474,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 2807,
+        "rep_votes": 5162,
+        "other_votes": 0,
+        "total_votes": 7969,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2355,
+        "margin_pct": 29.552,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 1304,
+        "rep_votes": 2399,
+        "other_votes": 0,
+        "total_votes": 3703,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1095,
+        "margin_pct": 29.5706,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 3226,
+        "rep_votes": 5835,
+        "other_votes": 0,
+        "total_votes": 9061,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2609,
+        "margin_pct": 28.7937,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 4414,
+        "rep_votes": 4765,
+        "other_votes": 0,
+        "total_votes": 9179,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 351,
+        "margin_pct": 3.8239,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 4118,
+        "rep_votes": 6318,
+        "other_votes": 0,
+        "total_votes": 10436,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2200,
+        "margin_pct": 21.0809,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 2384,
+        "rep_votes": 3490,
+        "other_votes": 0,
+        "total_votes": 5874,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1106,
+        "margin_pct": 18.8287,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "14": {
+        "dem_votes": 3461,
+        "rep_votes": 5662,
+        "other_votes": 0,
+        "total_votes": 9123,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2201,
+        "margin_pct": 24.1258,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 3817,
+        "rep_votes": 5330,
+        "other_votes": 0,
+        "total_votes": 9147,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1513,
+        "margin_pct": 16.5409,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 1901,
+        "rep_votes": 3879,
+        "other_votes": 0,
+        "total_votes": 5780,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1978,
+        "margin_pct": 34.2215,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 2418,
+        "rep_votes": 4381,
+        "other_votes": 0,
+        "total_votes": 6799,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1963,
+        "margin_pct": 28.8719,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 2498,
+        "rep_votes": 5992,
+        "other_votes": 0,
+        "total_votes": 8490,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3494,
+        "margin_pct": 41.1543,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 2539,
+        "rep_votes": 5555,
+        "other_votes": 0,
+        "total_votes": 8094,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3016,
+        "margin_pct": 37.2622,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 2861,
+        "rep_votes": 4358,
+        "other_votes": 0,
+        "total_votes": 7219,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1497,
+        "margin_pct": 20.7369,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 2140,
+        "rep_votes": 7202,
+        "other_votes": 0,
+        "total_votes": 9342,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 5062,
+        "margin_pct": 54.1854,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 2004,
+        "rep_votes": 5091,
+        "other_votes": 0,
+        "total_votes": 7095,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3087,
+        "margin_pct": 43.5095,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 3076,
+        "rep_votes": 5496,
+        "other_votes": 0,
+        "total_votes": 8572,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2420,
+        "margin_pct": 28.2315,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 2813,
+        "rep_votes": 6200,
+        "other_votes": 0,
+        "total_votes": 9013,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3387,
+        "margin_pct": 37.5791,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 3225,
+        "rep_votes": 4923,
+        "other_votes": 0,
+        "total_votes": 8148,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1698,
+        "margin_pct": 20.8395,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 2715,
+        "rep_votes": 4395,
+        "other_votes": 0,
+        "total_votes": 7110,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1680,
+        "margin_pct": 23.6287,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "27": {
+        "dem_votes": 4015,
+        "rep_votes": 4103,
+        "other_votes": 0,
+        "total_votes": 8118,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 88,
+        "margin_pct": 1.084,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "28": {
+        "dem_votes": 4619,
+        "rep_votes": 4831,
+        "other_votes": 0,
+        "total_votes": 9450,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 212,
+        "margin_pct": 2.2434,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "29": {
+        "dem_votes": 3968,
+        "rep_votes": 6247,
+        "other_votes": 0,
+        "total_votes": 10215,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2279,
+        "margin_pct": 22.3103,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "30": {
+        "dem_votes": 5741,
+        "rep_votes": 2084,
+        "other_votes": 0,
+        "total_votes": 7825,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -3657,
+        "margin_pct": -46.7348,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "31": {
+        "dem_votes": 5145,
+        "rep_votes": 7455,
+        "other_votes": 0,
+        "total_votes": 12600,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2310,
+        "margin_pct": 18.3333,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "32": {
+        "dem_votes": 6096,
+        "rep_votes": 6278,
+        "other_votes": 0,
+        "total_votes": 12374,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 182,
+        "margin_pct": 1.4708,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "33": {
+        "dem_votes": 4457,
+        "rep_votes": 8306,
+        "other_votes": 0,
+        "total_votes": 12763,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3849,
+        "margin_pct": 30.1575,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "34": {
+        "dem_votes": 8319,
+        "rep_votes": 7343,
+        "other_votes": 0,
+        "total_votes": 15662,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -976,
+        "margin_pct": -6.2316,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "35": {
+        "dem_votes": 3677,
+        "rep_votes": 3148,
+        "other_votes": 0,
+        "total_votes": 6825,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -529,
+        "margin_pct": -7.7509,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 3579,
+        "rep_votes": 7407,
+        "other_votes": 0,
+        "total_votes": 10986,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3828,
+        "margin_pct": 34.8443,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "37": {
+        "dem_votes": 3737,
+        "rep_votes": 4338,
+        "other_votes": 0,
+        "total_votes": 8075,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 601,
+        "margin_pct": 7.4427,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "38": {
+        "dem_votes": 4591,
+        "rep_votes": 4266,
+        "other_votes": 0,
+        "total_votes": 8857,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -325,
+        "margin_pct": -3.6694,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "39": {
+        "dem_votes": 3222,
+        "rep_votes": 6001,
+        "other_votes": 0,
+        "total_votes": 9223,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2779,
+        "margin_pct": 30.1312,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "40": {
+        "dem_votes": 5451,
+        "rep_votes": 1524,
+        "other_votes": 0,
+        "total_votes": 6975,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -3927,
+        "margin_pct": -56.3011,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 9473,
+        "rep_votes": 5409,
+        "other_votes": 0,
+        "total_votes": 14882,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -4064,
+        "margin_pct": -27.3082,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "42": {
+        "dem_votes": 7095,
+        "rep_votes": 1254,
+        "other_votes": 0,
+        "total_votes": 8349,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -5841,
+        "margin_pct": -69.9605,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "43": {
+        "dem_votes": 6426,
+        "rep_votes": 1176,
+        "other_votes": 0,
+        "total_votes": 7602,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -5250,
+        "margin_pct": -69.0608,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "44": {
+        "dem_votes": 6558,
+        "rep_votes": 2048,
+        "other_votes": 0,
+        "total_votes": 8606,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -4510,
+        "margin_pct": -52.4053,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 4665,
+        "rep_votes": 8755,
+        "other_votes": 0,
+        "total_votes": 13420,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 4090,
+        "margin_pct": 30.4769,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 5362,
+        "rep_votes": 5301,
+        "other_votes": 0,
+        "total_votes": 10663,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -61,
+        "margin_pct": -0.5721,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "47": {
+        "dem_votes": 3833,
+        "rep_votes": 5961,
+        "other_votes": 0,
+        "total_votes": 9794,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2128,
+        "margin_pct": 21.7276,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "48": {
+        "dem_votes": 5083,
+        "rep_votes": 8826,
+        "other_votes": 0,
+        "total_votes": 13909,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3743,
+        "margin_pct": 26.9106,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 3156,
+        "rep_votes": 5592,
+        "other_votes": 0,
+        "total_votes": 8748,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2436,
+        "margin_pct": 27.8464,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 4318,
+        "rep_votes": 5089,
+        "other_votes": 0,
+        "total_votes": 9407,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 771,
+        "margin_pct": 8.196,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 3660,
+        "rep_votes": 5687,
+        "other_votes": 0,
+        "total_votes": 9347,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2027,
+        "margin_pct": 21.6861,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "52": {
+        "dem_votes": 1901,
+        "rep_votes": 5733,
+        "other_votes": 0,
+        "total_votes": 7634,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3832,
+        "margin_pct": 50.1965,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 3554,
+        "rep_votes": 7525,
+        "other_votes": 0,
+        "total_votes": 11079,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3971,
+        "margin_pct": 35.8426,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "54": {
+        "dem_votes": 2431,
+        "rep_votes": 4247,
+        "other_votes": 0,
+        "total_votes": 6678,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1816,
+        "margin_pct": 27.1938,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "55": {
+        "dem_votes": 3363,
+        "rep_votes": 6925,
+        "other_votes": 0,
+        "total_votes": 10288,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3562,
+        "margin_pct": 34.6229,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "56": {
+        "dem_votes": 4522,
+        "rep_votes": 8039,
+        "other_votes": 0,
+        "total_votes": 12561,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3517,
+        "margin_pct": 27.9994,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 2168,
+        "rep_votes": 3300,
+        "other_votes": 0,
+        "total_votes": 5468,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1132,
+        "margin_pct": 20.7023,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "58": {
+        "dem_votes": 3498,
+        "rep_votes": 6808,
+        "other_votes": 0,
+        "total_votes": 10306,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3310,
+        "margin_pct": 32.1172,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 3447,
+        "rep_votes": 7709,
+        "other_votes": 0,
+        "total_votes": 11156,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 4262,
+        "margin_pct": 38.2037,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "60": {
+        "dem_votes": 2256,
+        "rep_votes": 5815,
+        "other_votes": 0,
+        "total_votes": 8071,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3559,
+        "margin_pct": 44.0961,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "61": {
+        "dem_votes": 2139,
+        "rep_votes": 4892,
+        "other_votes": 0,
+        "total_votes": 7031,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2753,
+        "margin_pct": 39.1552,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "62": {
+        "dem_votes": 2644,
+        "rep_votes": 6679,
+        "other_votes": 0,
+        "total_votes": 9323,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 4035,
+        "margin_pct": 43.2801,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "63": {
+        "dem_votes": 2747,
+        "rep_votes": 5376,
+        "other_votes": 0,
+        "total_votes": 8123,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2629,
+        "margin_pct": 32.3649,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "64": {
+        "dem_votes": 2548,
+        "rep_votes": 4754,
+        "other_votes": 0,
+        "total_votes": 7302,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2206,
+        "margin_pct": 30.2109,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "65": {
+        "dem_votes": 3346,
+        "rep_votes": 4696,
+        "other_votes": 0,
+        "total_votes": 8042,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1350,
+        "margin_pct": 16.7869,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "66": {
+        "dem_votes": 2025,
+        "rep_votes": 5736,
+        "other_votes": 0,
+        "total_votes": 7761,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3711,
+        "margin_pct": 47.816,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "67": {
+        "dem_votes": 3328,
+        "rep_votes": 3767,
+        "other_votes": 0,
+        "total_votes": 7095,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 439,
+        "margin_pct": 6.1875,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "68": {
+        "dem_votes": 3451,
+        "rep_votes": 6300,
+        "other_votes": 0,
+        "total_votes": 9751,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2849,
+        "margin_pct": 29.2175,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "69": {
+        "dem_votes": 2385,
+        "rep_votes": 4129,
+        "other_votes": 0,
+        "total_votes": 6514,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1744,
+        "margin_pct": 26.7731,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "70": {
+        "dem_votes": 3099,
+        "rep_votes": 5121,
+        "other_votes": 0,
+        "total_votes": 8220,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2022,
+        "margin_pct": 24.5985,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "71": {
+        "dem_votes": 2245,
+        "rep_votes": 6088,
+        "other_votes": 0,
+        "total_votes": 8333,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3843,
+        "margin_pct": 46.1178,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "72": {
+        "dem_votes": 3441,
+        "rep_votes": 5537,
+        "other_votes": 0,
+        "total_votes": 8978,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2096,
+        "margin_pct": 23.346,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "73": {
+        "dem_votes": 3506,
+        "rep_votes": 6008,
+        "other_votes": 0,
+        "total_votes": 9514,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2502,
+        "margin_pct": 26.2981,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "74": {
+        "dem_votes": 3942,
+        "rep_votes": 5370,
+        "other_votes": 0,
+        "total_votes": 9312,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1428,
+        "margin_pct": 15.3351,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "75": {
+        "dem_votes": 4289,
+        "rep_votes": 3629,
+        "other_votes": 0,
+        "total_votes": 7918,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -660,
+        "margin_pct": -8.3354,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "76": {
+        "dem_votes": 5399,
+        "rep_votes": 4377,
+        "other_votes": 0,
+        "total_votes": 9776,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -1022,
+        "margin_pct": -10.4542,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "77": {
+        "dem_votes": 4670,
+        "rep_votes": 2192,
+        "other_votes": 0,
+        "total_votes": 6862,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -2478,
+        "margin_pct": -36.1119,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "78": {
+        "dem_votes": 2234,
+        "rep_votes": 5385,
+        "other_votes": 0,
+        "total_votes": 7619,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3151,
+        "margin_pct": 41.3571,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 4430,
+        "rep_votes": 4313,
+        "other_votes": 0,
+        "total_votes": 8743,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": -117,
+        "margin_pct": -1.3382,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "80": {
+        "dem_votes": 2394,
+        "rep_votes": 6308,
+        "other_votes": 0,
+        "total_votes": 8702,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3914,
+        "margin_pct": 44.9782,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "81": {
+        "dem_votes": 3039,
+        "rep_votes": 5878,
+        "other_votes": 0,
+        "total_votes": 8917,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2839,
+        "margin_pct": 31.8381,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "82": {
+        "dem_votes": 1574,
+        "rep_votes": 5774,
+        "other_votes": 0,
+        "total_votes": 7348,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 4200,
+        "margin_pct": 57.1584,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "83": {
+        "dem_votes": 1690,
+        "rep_votes": 7874,
+        "other_votes": 0,
+        "total_votes": 9564,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 6184,
+        "margin_pct": 64.6591,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "84": {
+        "dem_votes": 1909,
+        "rep_votes": 2857,
+        "other_votes": 0,
+        "total_votes": 4766,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 948,
+        "margin_pct": 19.8909,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "85": {
+        "dem_votes": 1919,
+        "rep_votes": 7596,
+        "other_votes": 0,
+        "total_votes": 9515,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 5677,
+        "margin_pct": 59.6637,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "86": {
+        "dem_votes": 1683,
+        "rep_votes": 5285,
+        "other_votes": 0,
+        "total_votes": 6968,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3602,
+        "margin_pct": 51.6935,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "87": {
+        "dem_votes": 1163,
+        "rep_votes": 1837,
+        "other_votes": 0,
+        "total_votes": 3000,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 674,
+        "margin_pct": 22.4667,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "88": {
+        "dem_votes": 3022,
+        "rep_votes": 5672,
+        "other_votes": 0,
+        "total_votes": 8694,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2650,
+        "margin_pct": 30.4808,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "89": {
+        "dem_votes": 1269,
+        "rep_votes": 4914,
+        "other_votes": 0,
+        "total_votes": 6183,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 3645,
+        "margin_pct": 58.952,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "90": {
+        "dem_votes": 1477,
+        "rep_votes": 6345,
+        "other_votes": 0,
+        "total_votes": 7822,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 4868,
+        "margin_pct": 62.2347,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 2045,
+        "rep_votes": 3519,
+        "other_votes": 0,
+        "total_votes": 5564,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1474,
+        "margin_pct": 26.4917,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "92": {
+        "dem_votes": 3513,
+        "rep_votes": 4733,
+        "other_votes": 0,
+        "total_votes": 8246,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1220,
+        "margin_pct": 14.7951,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "93": {
+        "dem_votes": 4209,
+        "rep_votes": 5110,
+        "other_votes": 0,
+        "total_votes": 9319,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 901,
+        "margin_pct": 9.6684,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "94": {
+        "dem_votes": 3367,
+        "rep_votes": 4690,
+        "other_votes": 0,
+        "total_votes": 8057,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1323,
+        "margin_pct": 16.4205,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "95": {
+        "dem_votes": 4648,
+        "rep_votes": 4676,
+        "other_votes": 0,
+        "total_votes": 9324,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 28,
+        "margin_pct": 0.3003,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "96": {
+        "dem_votes": 539,
+        "rep_votes": 748,
+        "other_votes": 0,
+        "total_votes": 1287,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 209,
+        "margin_pct": 16.2393,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "97": {
+        "dem_votes": 1145,
+        "rep_votes": 2300,
+        "other_votes": 0,
+        "total_votes": 3445,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1155,
+        "margin_pct": 33.5269,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "98": {
+        "dem_votes": 3595,
+        "rep_votes": 4838,
+        "other_votes": 0,
+        "total_votes": 8433,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 1243,
+        "margin_pct": 14.7397,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "99": {
+        "dem_votes": 2654,
+        "rep_votes": 2785,
+        "other_votes": 0,
+        "total_votes": 5439,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 131,
+        "margin_pct": 2.4085,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "100": {
+        "dem_votes": 3193,
+        "rep_votes": 4154,
+        "other_votes": 0,
+        "total_votes": 7347,
+        "dem_candidate": "Jean-Marie Lawson Spann",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 961,
+        "margin_pct": 13.0802,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

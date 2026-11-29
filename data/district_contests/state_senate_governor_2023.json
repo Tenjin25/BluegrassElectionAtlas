@@ -1,0 +1,560 @@
+{
+  "year": 2023,
+  "scope": "state_senate",
+  "contest_type": "governor",
+  "meta": {
+    "source": "data/openelections-data-ky/2023/General",
+    "source_status": "certified county totals; incomplete precinct results",
+    "target_precincts": "2020 VTDs",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 87.68,
+    "matched_two_party_votes": 1144415,
+    "source_two_party_votes": 1305267,
+    "unmatched_precinct_keys": 465,
+    "missing_precinct_counties": [
+      "BOYD",
+      "LESLIE",
+      "OWSLEY",
+      "WOLFE"
+    ],
+    "county_totals_source": "data/2023-general/certified_governor_counties.csv",
+    "note": "County totals are certified. Precinct rows and districts omit unmatched 2023 precincts and four counties without complete precinct files.",
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 13792,
+        "rep_votes": 20395,
+        "other_votes": 0,
+        "total_votes": 34187,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 6603,
+        "margin_pct": 19.3144,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 17046,
+        "rep_votes": 22810,
+        "other_votes": 0,
+        "total_votes": 39856,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5764,
+        "margin_pct": 14.4621,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 10487,
+        "rep_votes": 13591,
+        "other_votes": 0,
+        "total_votes": 24078,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3104,
+        "margin_pct": 12.8914,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 12933,
+        "rep_votes": 14033,
+        "other_votes": 0,
+        "total_votes": 26966,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1100,
+        "margin_pct": 4.0792,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 12373,
+        "rep_votes": 19117,
+        "other_votes": 0,
+        "total_votes": 31490,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 6744,
+        "margin_pct": 21.4163,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 18866,
+        "rep_votes": 17332,
+        "other_votes": 0,
+        "total_votes": 36198,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -1534,
+        "margin_pct": -4.2378,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "7": {
+        "dem_votes": 18114,
+        "rep_votes": 19610,
+        "other_votes": 0,
+        "total_votes": 37724,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1496,
+        "margin_pct": 3.9656,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 18274,
+        "rep_votes": 18133,
+        "other_votes": 0,
+        "total_votes": 36407,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -141,
+        "margin_pct": -0.3873,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "9": {
+        "dem_votes": 9951,
+        "rep_votes": 15634,
+        "other_votes": 0,
+        "total_votes": 25585,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 5683,
+        "margin_pct": 22.2122,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 14336,
+        "rep_votes": 14511,
+        "other_votes": 0,
+        "total_votes": 28847,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 175,
+        "margin_pct": 0.6066,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 15252,
+        "rep_votes": 18300,
+        "other_votes": 0,
+        "total_votes": 33552,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3048,
+        "margin_pct": 9.0844,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 26977,
+        "rep_votes": 19986,
+        "other_votes": 0,
+        "total_votes": 46963,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -6991,
+        "margin_pct": -14.8862,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "13": {
+        "dem_votes": 26587,
+        "rep_votes": 7270,
+        "other_votes": 0,
+        "total_votes": 33857,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -19317,
+        "margin_pct": -57.0547,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "14": {
+        "dem_votes": 16238,
+        "rep_votes": 19077,
+        "other_votes": 0,
+        "total_votes": 35315,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2839,
+        "margin_pct": 8.0391,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 10607,
+        "rep_votes": 22867,
+        "other_votes": 0,
+        "total_votes": 33474,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 12260,
+        "margin_pct": 36.6254,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 11497,
+        "rep_votes": 19633,
+        "other_votes": 0,
+        "total_votes": 31130,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 8136,
+        "margin_pct": 26.1356,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 19498,
+        "rep_votes": 19015,
+        "other_votes": 0,
+        "total_votes": 38513,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -483,
+        "margin_pct": -1.2541,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "18": {
+        "dem_votes": 8180,
+        "rep_votes": 10395,
+        "other_votes": 0,
+        "total_votes": 18575,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2215,
+        "margin_pct": 11.9246,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 11830,
+        "rep_votes": 4325,
+        "other_votes": 0,
+        "total_votes": 16155,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -7505,
+        "margin_pct": -46.4562,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "20": {
+        "dem_votes": 13382,
+        "rep_votes": 13896,
+        "other_votes": 0,
+        "total_votes": 27278,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 514,
+        "margin_pct": 1.8843,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 9558,
+        "rep_votes": 20998,
+        "other_votes": 0,
+        "total_votes": 30556,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 11440,
+        "margin_pct": 37.4395,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 21580,
+        "rep_votes": 17438,
+        "other_votes": 0,
+        "total_votes": 39018,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -4142,
+        "margin_pct": -10.6156,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "23": {
+        "dem_votes": 20117,
+        "rep_votes": 16306,
+        "other_votes": 0,
+        "total_votes": 36423,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -3811,
+        "margin_pct": -10.4632,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "24": {
+        "dem_votes": 20008,
+        "rep_votes": 18289,
+        "other_votes": 0,
+        "total_votes": 38297,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -1719,
+        "margin_pct": -4.4886,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "25": {
+        "dem_votes": 8020,
+        "rep_votes": 17145,
+        "other_votes": 0,
+        "total_votes": 25165,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 9125,
+        "margin_pct": 36.2607,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 12326,
+        "rep_votes": 5756,
+        "other_votes": 0,
+        "total_votes": 18082,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -6570,
+        "margin_pct": -36.3345,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "27": {
+        "dem_votes": 20148,
+        "rep_votes": 15936,
+        "other_votes": 0,
+        "total_votes": 36084,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -4212,
+        "margin_pct": -11.6728,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "28": {
+        "dem_votes": 21222,
+        "rep_votes": 15864,
+        "other_votes": 0,
+        "total_votes": 37086,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -5358,
+        "margin_pct": -14.4475,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "29": {
+        "dem_votes": 13373,
+        "rep_votes": 14494,
+        "other_votes": 0,
+        "total_votes": 27867,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 1121,
+        "margin_pct": 4.0227,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "30": {
+        "dem_votes": 11453,
+        "rep_votes": 11136,
+        "other_votes": 0,
+        "total_votes": 22589,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -317,
+        "margin_pct": -1.4033,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "31": {
+        "dem_votes": 10444,
+        "rep_votes": 14430,
+        "other_votes": 0,
+        "total_votes": 24874,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 3986,
+        "margin_pct": 16.0248,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "32": {
+        "dem_votes": 11011,
+        "rep_votes": 15556,
+        "other_votes": 0,
+        "total_votes": 26567,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 4545,
+        "margin_pct": 17.1077,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "33": {
+        "dem_votes": 11239,
+        "rep_votes": 2399,
+        "other_votes": 0,
+        "total_votes": 13638,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -8840,
+        "margin_pct": -64.8189,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "34": {
+        "dem_votes": 22219,
+        "rep_votes": 17422,
+        "other_votes": 0,
+        "total_votes": 39641,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -4797,
+        "margin_pct": -12.1011,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "35": {
+        "dem_votes": 8476,
+        "rep_votes": 2285,
+        "other_votes": 0,
+        "total_votes": 10761,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -6191,
+        "margin_pct": -57.5318,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 19955,
+        "rep_votes": 14727,
+        "other_votes": 0,
+        "total_votes": 34682,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -5228,
+        "margin_pct": -15.0741,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "37": {
+        "dem_votes": 9496,
+        "rep_votes": 4684,
+        "other_votes": 0,
+        "total_votes": 14180,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -4812,
+        "margin_pct": -33.9351,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "38": {
+        "dem_votes": 15328,
+        "rep_votes": 17427,
+        "other_votes": 0,
+        "total_votes": 32755,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": 2099,
+        "margin_pct": 6.4082,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

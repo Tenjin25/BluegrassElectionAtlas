@@ -1,0 +1,112 @@
+{
+  "year": 2023,
+  "scope": "congressional",
+  "contest_type": "agriculture_commissioner",
+  "meta": {
+    "source": "data/openelections-data-ky/2023/General",
+    "source_status": "certified county totals; partial precinct coverage",
+    "office": "Commissioner of Agriculture",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 87.52,
+    "matched_two_party_votes": 1105571,
+    "source_two_party_votes": 1263241,
+    "unmatched_precinct_keys": 466,
+    "counties_with_precinct_results": 116,
+    "county_totals_source": "data/2023-general/2023_general_certification.pdf",
+    "missing_precinct_counties": [
+      "LESLIE",
+      "OWSLEY",
+      "ROCKCASTLE",
+      "WOLFE"
+    ],
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 59018,
+        "rep_votes": 137080,
+        "other_votes": 0,
+        "total_votes": 196098,
+        "dem_candidate": "Sierra J. Enlow",
+        "rep_candidate": "Jonathan Shell",
+        "margin": 78062,
+        "margin_pct": 39.8076,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 65496,
+        "rep_votes": 129499,
+        "other_votes": 0,
+        "total_votes": 194995,
+        "dem_candidate": "Sierra J. Enlow",
+        "rep_candidate": "Jonathan Shell",
+        "margin": 64003,
+        "margin_pct": 32.8229,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 66856,
+        "rep_votes": 45243,
+        "other_votes": 0,
+        "total_votes": 112099,
+        "dem_candidate": "Sierra J. Enlow",
+        "rep_candidate": "Jonathan Shell",
+        "margin": -21613,
+        "margin_pct": -19.2803,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 82684,
+        "rep_votes": 137577,
+        "other_votes": 0,
+        "total_votes": 220261,
+        "dem_candidate": "Sierra J. Enlow",
+        "rep_candidate": "Jonathan Shell",
+        "margin": 54893,
+        "margin_pct": 24.9218,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 38930,
+        "rep_votes": 111385,
+        "other_votes": 0,
+        "total_votes": 150315,
+        "dem_candidate": "Sierra J. Enlow",
+        "rep_candidate": "Jonathan Shell",
+        "margin": 72455,
+        "margin_pct": 48.2021,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 106991,
+        "rep_votes": 124812,
+        "other_votes": 0,
+        "total_votes": 231803,
+        "dem_candidate": "Sierra J. Enlow",
+        "rep_candidate": "Jonathan Shell",
+        "margin": 17821,
+        "margin_pct": 7.688,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

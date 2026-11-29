@@ -1,0 +1,320 @@
+
+  :root {
+    --initial-margin-1: #67000d;
+    --initial-margin-2: #a50f15;
+    --initial-margin-3: #cb181d;
+    --initial-margin-4: #e93a2d;
+    --initial-margin-5: #f7634b;
+    --initial-margin-6: #fcae91;
+    --initial-margin-7: #f4c9c5;
+    --initial-margin-8: #f7f7f7;
+    --initial-margin-9: #9ecae1;
+    --initial-margin-10: #9ecae1;
+    --initial-margin-11: #9ecae1;
+    --initial-margin-12: #5b9fd0;
+    --initial-margin-13: #2876b5;
+    --initial-margin-14: #08519c;
+    --initial-margin-15: #08306b;
+  }
+  /* Mobile Styles - Enhanced for touch and small screens */
+  @media (max-width: 768px) {
+    /* Make minimize buttons touch-friendly */
+    #main-controls .controls-header #controls-minimize-btn,
+    #legend-minimize-btn {
+      position: absolute !important;
+      top: 8px !important;
+      right: 8px !important;
+      z-index: 10002 !important;
+      font-size: 20px !important;
+      background: linear-gradient(180deg, #8f2433 0%, #6e1b2a 100%) !important;
+      color: #fff !important;
+      border-radius: 8px !important;
+      min-width: 44px !important;
+      min-height: 44px !important;
+      border: 1px solid rgba(245, 221, 153, 0.72) !important;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+      padding: 8px !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      font-weight: 700 !important;
+      transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+    }
+    #main-controls .controls-header #controls-minimize-btn {
+      left: 8px !important;
+      right: auto !important;
+    }
+    .legend-header {
+      position: relative !important;
+      min-height: 56px;
+      padding: 12px 60px 12px 16px !important;
+    }
+    .legend-header h4 {
+      margin: 0 !important;
+      font-size: 16px !important;
+    }
+  }
+  /* Mobile safe-area + scroll ergonomics (iOS notch, bottom gesture bar). */
+  @media (max-width: 768px) {
+    :root {
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-right: env(safe-area-inset-right, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --safe-left: env(safe-area-inset-left, 0px);
+    }
+
+    body {
+      overscroll-behavior: none;
+    }
+
+    /* Keep top-sheet controls clear of notches and avoid covering the full map. */
+    .main-controls {
+      top: var(--safe-top) !important;
+      left: var(--safe-left) !important;
+      right: var(--safe-right) !important;
+      padding-top: calc(12px + var(--safe-top)) !important;
+      padding-left: calc(16px + var(--safe-left)) !important;
+      padding-right: calc(16px + var(--safe-right)) !important;
+      max-height: calc(52vh - var(--safe-bottom)) !important;
+      overscroll-behavior: contain;
+    }
+
+    .main-controls.minimized {
+      height: auto !important;
+      max-height: none !important;
+      padding: 10px 12px !important;
+      border-radius: 14px !important;
+    }
+
+    /* Bottom-sheet legend should clear the iOS home indicator. */
+    .legend {
+      padding-bottom: calc(8px + var(--safe-bottom)) !important;
+      overscroll-behavior: contain;
+    }
+
+    /* Prefer stable viewport units on mobile (helps Android Chrome with collapsing URL bar). */
+    @supports (height: 100svh) {
+      .main-controls { max-height: 52svh !important; }
+      .legend { max-height: 45svh !important; }
+    }
+
+    /* Avoid iOS zoom-on-focus while keeping text readable. */
+    .control-group select,
+    .main-controls input[type="search"],
+    .main-controls input[type="text"] {
+      font-size: 16px !important;
+    }
+  }
+  @media (max-width: 768px) {
+    /* Legend at bottom of screen on mobile */
+    .legend {
+      position: fixed !important;
+      bottom: 0 !important;
+      left: 0 !important;
+      width: 100vw !important;
+      max-width: 100vw !important;
+      z-index: 10005 !important;
+      background: #fff !important;
+      box-shadow: 0 -4px 16px rgba(0,0,0,0.15) !important;
+      border-radius: 16px 16px 0 0 !important;
+      overflow-y: auto;
+      max-height: 50vh;
+      min-width: auto !important;
+    }
+    .legend.minimized {
+      max-height: 56px !important;
+    }
+    .legend-header {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      z-index: 10006;
+      border-radius: 16px 16px 0 0;
+    }
+    .legend-content {
+      padding: 16px !important;
+    }
+    .legend-item {
+      font-size: 14px !important;
+      margin-bottom: 10px !important;
+    }
+    .legend-color {
+      width: 20px !important;
+      height: 20px !important;
+      margin-right: 12px !important;
+    }
+  }
+  @media (max-width: 768px) {
+    /* Mobile: dock hover tooltip above the dock controls for easier reading/taps. */
+    #hover-tooltip {
+      position: fixed !important;
+      left: 8px !important;
+      right: 8px !important;
+      top: auto !important;
+        bottom: calc(var(--safe-bottom, 0px) + var(--mobile-dock-h, 62px) + 24px + var(--vote-counter-h, 0px) + 8px) !important;
+      max-width: none !important;
+      width: auto !important;
+      max-height: min(58vh, calc(100vh - 12px - var(--safe-top, 0px) - var(--safe-bottom, 0px) - var(--mobile-dock-h, 62px) - var(--vote-counter-h, 0px)));
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      touch-action: pan-y;
+      overscroll-behavior: contain;
+      z-index: 10031 !important;
+      padding: 12px 14px !important;
+      border-radius: 12px !important;
+      font-size: 13.5px !important;
+      line-height: 1.5 !important;
+    }
+    @supports (height: 100svh) {
+      #hover-tooltip {
+        max-height: min(58svh, calc(100svh - 12px - var(--safe-top, 0px) - var(--safe-bottom, 0px) - var(--mobile-dock-h, 62px) - var(--vote-counter-h, 0px)));
+      }
+    }
+    #hover-tooltip .tooltip-trends {
+      font-size: 13.5px;
+    }
+    #hover-tooltip .tooltip-vote-line {
+      margin: 5px 0;
+    }
+    #hover-tooltip .tooltip-vote-pct {
+      padding: 1px 6px;
+      font-size: 0.94em;
+    }
+    #hover-tooltip .tooltip-btn {
+      min-height: 44px;
+      padding: 10px 12px;
+      font-size: 13px;
+      border-radius: 12px;
+    }
+    #hover-tooltip .tooltip-head {
+      flex-direction: column;
+      gap: 8px;
+    }
+    #hover-tooltip .tooltip-actions {
+      width: 100%;
+    }
+    #hover-tooltip .tooltip-btn {
+      flex: 1 1 auto;
+    }
+  }
+    .spinner svg {
+      vertical-align: middle;
+    }
+    @keyframes spinner-rotate {
+      to { transform: rotate(360deg); }
+    }
+    .spinner svg circle {
+      animation: spinner-rotate 0.8s linear infinite;
+    }
+    .district-lines-loading-hint {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      margin-top: 6px;
+      font-size: 11px;
+      color: #6b7280;
+    }
+    .district-lines-loading-hint.is-visible {
+      display: flex;
+    }
+  /* Color-blind mode legend readability. Keep the active palette unmistakable
+     even when adjacent light tiers are viewed on a bright display. */
+  body.colorblind-mode .legend-spectrum {
+    height: 24px;
+    gap: 1px;
+    padding: 3px;
+    border-color: rgba(15, 23, 42, 0.34);
+    background: #ffffff;
+  }
+  body.colorblind-mode .legend-spectrum .legend-segment.legend-color {
+    box-sizing: border-box;
+    border: 0 !important;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.42) !important;
+  }
+  body.colorblind-mode .legend-spectrum.margins .legend-segment.legend-color:nth-child(-n+7) {
+    border-color: rgba(217, 119, 6, 0.75) !important;
+  }
+  body.colorblind-mode .legend-spectrum.margins .legend-segment.legend-color:nth-child(8) {
+    border-color: rgba(100, 116, 139, 0.6) !important;
+  }
+  body.colorblind-mode .legend-spectrum.margins .legend-segment.legend-color:nth-child(n+9) {
+    border-color: rgba(37, 99, 235, 0.75) !important;
+  }
+  body.colorblind-mode .legend-spectrum.shift .legend-segment.legend-color:nth-child(-n+7) {
+    border-color: rgba(37, 99, 235, 0.75) !important;
+  }
+  body.colorblind-mode .legend-spectrum.shift .legend-segment.legend-color:nth-child(8) {
+    border-color: rgba(100, 116, 139, 0.6) !important;
+  }
+  body.colorblind-mode .legend-spectrum.shift .legend-segment.legend-color:nth-child(n+9) {
+    border-color: rgba(217, 119, 6, 0.75) !important;
+  }
+  body.colorblind-mode .legend-swatch-card .legend-color {
+    border: 2px solid #ffffff !important;
+    outline: 1px solid rgba(15, 23, 42, 0.72);
+  }
+  body.colorblind-mode .legend-tier-row .legend-color {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ffffff !important;
+    outline: 1px solid rgba(15, 23, 42, 0.68);
+  }
+  body.colorblind-mode .legend-tier-label.rep {
+    color: #a23b00 !important;
+  }
+  body.colorblind-mode .legend-axis .rep,
+  body.colorblind-mode .legend-scale-caption .rep {
+    color: #b45309 !important;
+  }
+  body.colorblind-mode .legend-axis .dem,
+  body.colorblind-mode .legend-scale-caption .dem {
+    color: #00629b !important;
+  }
+  .colorblind-legend-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px 10px;
+    padding: 8px 10px;
+    border: 1px solid rgba(2, 132, 199, 0.26);
+    border-radius: 10px;
+    background: linear-gradient(90deg, rgba(245, 158, 11, 0.10), rgba(14, 165, 233, 0.10));
+    color: #334155;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1.2;
+  }
+  .colorblind-legend-note strong { color: #0f172a; }
+  .colorblind-legend-key {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+  }
+  .colorblind-legend-key i {
+    width: 13px;
+    height: 13px;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    outline: 1px solid rgba(15, 23, 42, 0.72);
+  }
+
+  @media (min-width: 769px) {
+    .main-controls {
+      overflow: visible !important; /* Allows dropdowns to pop out of the container */
+      max-height: none !important;  /* Prevents the container from clipping its children */
+    }
+  }
+
+  #basemap-toggle {
+    width: auto !important;
+    min-width: 72px !important;
+    padding: 0 10px !important;
+    font-size: 11px !important;
+    line-height: 1 !important;
+    white-space: nowrap;
+  }
+  #basemap-toggle[aria-pressed="true"] { background: var(--nc-control-active) !important; }
+  #basemap-toggle[aria-pressed="false"] { background: var(--nc-control-idle) !important; }
+

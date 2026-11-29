@@ -1,0 +1,1421 @@
+{
+  "year": 2015,
+  "scope": "state_house",
+  "contest_type": "treasurer",
+  "meta": {
+    "source": "data/openelections-data-ky",
+    "source_status": "OpenElections precinct compilation",
+    "office": "State Treasurer",
+    "district_lines_year": 2022,
+    "match_coverage_pct": 91.38,
+    "matched_two_party_votes": 861846,
+    "source_two_party_votes": 943140,
+    "unmatched_precinct_keys": 278,
+    "counties_with_precinct_results": 120,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3537,
+        "rep_votes": 6662,
+        "other_votes": 0,
+        "total_votes": 10199,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3125,
+        "margin_pct": 30.6403,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 3565,
+        "rep_votes": 6863,
+        "other_votes": 0,
+        "total_votes": 10428,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3298,
+        "margin_pct": 31.6264,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 2101,
+        "rep_votes": 4192,
+        "other_votes": 0,
+        "total_votes": 6293,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2091,
+        "margin_pct": 33.2274,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 3547,
+        "rep_votes": 5407,
+        "other_votes": 0,
+        "total_votes": 8954,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1860,
+        "margin_pct": 20.7728,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 2973,
+        "rep_votes": 5101,
+        "other_votes": 0,
+        "total_votes": 8074,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2128,
+        "margin_pct": 26.3562,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 5446,
+        "rep_votes": 8015,
+        "other_votes": 0,
+        "total_votes": 13461,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2569,
+        "margin_pct": 19.0848,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 3168,
+        "rep_votes": 4520,
+        "other_votes": 0,
+        "total_votes": 7688,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1352,
+        "margin_pct": 17.5858,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 3170,
+        "rep_votes": 4845,
+        "other_votes": 0,
+        "total_votes": 8015,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1675,
+        "margin_pct": 20.8983,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 1340,
+        "rep_votes": 2385,
+        "other_votes": 0,
+        "total_votes": 3725,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1045,
+        "margin_pct": 28.0537,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 3127,
+        "rep_votes": 5989,
+        "other_votes": 0,
+        "total_votes": 9116,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2862,
+        "margin_pct": 31.3953,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 4306,
+        "rep_votes": 4954,
+        "other_votes": 0,
+        "total_votes": 9260,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 648,
+        "margin_pct": 6.9978,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 4478,
+        "rep_votes": 6010,
+        "other_votes": 0,
+        "total_votes": 10488,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1532,
+        "margin_pct": 14.6072,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 2369,
+        "rep_votes": 3555,
+        "other_votes": 0,
+        "total_votes": 5924,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1186,
+        "margin_pct": 20.0203,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "14": {
+        "dem_votes": 3650,
+        "rep_votes": 5613,
+        "other_votes": 0,
+        "total_votes": 9263,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1963,
+        "margin_pct": 21.1918,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 4159,
+        "rep_votes": 5110,
+        "other_votes": 0,
+        "total_votes": 9269,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 951,
+        "margin_pct": 10.26,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 2143,
+        "rep_votes": 3654,
+        "other_votes": 0,
+        "total_votes": 5797,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1511,
+        "margin_pct": 26.0652,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 2274,
+        "rep_votes": 4583,
+        "other_votes": 0,
+        "total_votes": 6857,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2309,
+        "margin_pct": 33.6736,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 2469,
+        "rep_votes": 6030,
+        "other_votes": 0,
+        "total_votes": 8499,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3561,
+        "margin_pct": 41.899,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 2687,
+        "rep_votes": 5426,
+        "other_votes": 0,
+        "total_votes": 8113,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2739,
+        "margin_pct": 33.7606,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 2617,
+        "rep_votes": 4656,
+        "other_votes": 0,
+        "total_votes": 7273,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2039,
+        "margin_pct": 28.0352,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 2409,
+        "rep_votes": 6950,
+        "other_votes": 0,
+        "total_votes": 9359,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 4541,
+        "margin_pct": 48.5201,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 2088,
+        "rep_votes": 5072,
+        "other_votes": 0,
+        "total_votes": 7160,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2984,
+        "margin_pct": 41.676,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 2743,
+        "rep_votes": 5757,
+        "other_votes": 0,
+        "total_votes": 8500,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3014,
+        "margin_pct": 35.4588,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 3065,
+        "rep_votes": 5968,
+        "other_votes": 0,
+        "total_votes": 9033,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2903,
+        "margin_pct": 32.1377,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 3021,
+        "rep_votes": 5193,
+        "other_votes": 0,
+        "total_votes": 8214,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2172,
+        "margin_pct": 26.4427,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 2493,
+        "rep_votes": 4691,
+        "other_votes": 0,
+        "total_votes": 7184,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2198,
+        "margin_pct": 30.5958,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "27": {
+        "dem_votes": 3409,
+        "rep_votes": 4657,
+        "other_votes": 0,
+        "total_votes": 8066,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1248,
+        "margin_pct": 15.4724,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "28": {
+        "dem_votes": 4243,
+        "rep_votes": 5263,
+        "other_votes": 0,
+        "total_votes": 9506,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1020,
+        "margin_pct": 10.7301,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "29": {
+        "dem_votes": 3614,
+        "rep_votes": 6674,
+        "other_votes": 0,
+        "total_votes": 10288,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3060,
+        "margin_pct": 29.7434,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "30": {
+        "dem_votes": 5396,
+        "rep_votes": 2456,
+        "other_votes": 0,
+        "total_votes": 7852,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": -2940,
+        "margin_pct": -37.4427,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "31": {
+        "dem_votes": 4636,
+        "rep_votes": 8078,
+        "other_votes": 0,
+        "total_votes": 12714,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3442,
+        "margin_pct": 27.0725,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "32": {
+        "dem_votes": 5486,
+        "rep_votes": 6993,
+        "other_votes": 0,
+        "total_votes": 12479,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1507,
+        "margin_pct": 12.0763,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "33": {
+        "dem_votes": 4017,
+        "rep_votes": 8853,
+        "other_votes": 0,
+        "total_votes": 12870,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 4836,
+        "margin_pct": 37.5758,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "34": {
+        "dem_votes": 7621,
+        "rep_votes": 8129,
+        "other_votes": 0,
+        "total_votes": 15750,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 508,
+        "margin_pct": 3.2254,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 3383,
+        "rep_votes": 3510,
+        "other_votes": 0,
+        "total_votes": 6893,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 127,
+        "margin_pct": 1.8424,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "36": {
+        "dem_votes": 3119,
+        "rep_votes": 7960,
+        "other_votes": 0,
+        "total_votes": 11079,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 4841,
+        "margin_pct": 43.6953,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "37": {
+        "dem_votes": 3452,
+        "rep_votes": 4696,
+        "other_votes": 0,
+        "total_votes": 8148,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1244,
+        "margin_pct": 15.2676,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "38": {
+        "dem_votes": 4304,
+        "rep_votes": 4614,
+        "other_votes": 0,
+        "total_votes": 8918,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 310,
+        "margin_pct": 3.4761,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "39": {
+        "dem_votes": 3027,
+        "rep_votes": 6196,
+        "other_votes": 0,
+        "total_votes": 9223,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3169,
+        "margin_pct": 34.3598,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "40": {
+        "dem_votes": 5223,
+        "rep_votes": 1770,
+        "other_votes": 0,
+        "total_votes": 6993,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": -3453,
+        "margin_pct": -49.3779,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 8855,
+        "rep_votes": 6036,
+        "other_votes": 0,
+        "total_votes": 14891,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": -2819,
+        "margin_pct": -18.9309,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "42": {
+        "dem_votes": 6817,
+        "rep_votes": 1555,
+        "other_votes": 0,
+        "total_votes": 8372,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": -5262,
+        "margin_pct": -62.8524,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "43": {
+        "dem_votes": 6120,
+        "rep_votes": 1490,
+        "other_votes": 0,
+        "total_votes": 7610,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": -4630,
+        "margin_pct": -60.841,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "44": {
+        "dem_votes": 6292,
+        "rep_votes": 2356,
+        "other_votes": 0,
+        "total_votes": 8648,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": -3936,
+        "margin_pct": -45.5134,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 4337,
+        "rep_votes": 9034,
+        "other_votes": 0,
+        "total_votes": 13371,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 4697,
+        "margin_pct": 35.1283,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 4903,
+        "rep_votes": 5816,
+        "other_votes": 0,
+        "total_votes": 10719,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 913,
+        "margin_pct": 8.5176,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "47": {
+        "dem_votes": 4146,
+        "rep_votes": 5647,
+        "other_votes": 0,
+        "total_votes": 9793,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1501,
+        "margin_pct": 15.3273,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "48": {
+        "dem_votes": 4382,
+        "rep_votes": 9674,
+        "other_votes": 0,
+        "total_votes": 14056,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 5292,
+        "margin_pct": 37.6494,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 2953,
+        "rep_votes": 5863,
+        "other_votes": 0,
+        "total_votes": 8816,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2910,
+        "margin_pct": 33.0082,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 3927,
+        "rep_votes": 5575,
+        "other_votes": 0,
+        "total_votes": 9502,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1648,
+        "margin_pct": 17.3437,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 3711,
+        "rep_votes": 5746,
+        "other_votes": 0,
+        "total_votes": 9457,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2035,
+        "margin_pct": 21.5185,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "52": {
+        "dem_votes": 1912,
+        "rep_votes": 5814,
+        "other_votes": 0,
+        "total_votes": 7726,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3902,
+        "margin_pct": 50.5048,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 3634,
+        "rep_votes": 7450,
+        "other_votes": 0,
+        "total_votes": 11084,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3816,
+        "margin_pct": 34.428,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "54": {
+        "dem_votes": 2395,
+        "rep_votes": 4363,
+        "other_votes": 0,
+        "total_votes": 6758,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1968,
+        "margin_pct": 29.121,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "55": {
+        "dem_votes": 3368,
+        "rep_votes": 6950,
+        "other_votes": 0,
+        "total_votes": 10318,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3582,
+        "margin_pct": 34.716,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "56": {
+        "dem_votes": 4572,
+        "rep_votes": 7975,
+        "other_votes": 0,
+        "total_votes": 12547,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3403,
+        "margin_pct": 27.122,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 2636,
+        "rep_votes": 2760,
+        "other_votes": 0,
+        "total_votes": 5396,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 124,
+        "margin_pct": 2.298,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "58": {
+        "dem_votes": 3479,
+        "rep_votes": 6816,
+        "other_votes": 0,
+        "total_votes": 10295,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3337,
+        "margin_pct": 32.4138,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 3070,
+        "rep_votes": 8168,
+        "other_votes": 0,
+        "total_votes": 11238,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 5098,
+        "margin_pct": 45.3639,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "60": {
+        "dem_votes": 2032,
+        "rep_votes": 6111,
+        "other_votes": 0,
+        "total_votes": 8143,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 4079,
+        "margin_pct": 50.0921,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "61": {
+        "dem_votes": 2229,
+        "rep_votes": 4832,
+        "other_votes": 0,
+        "total_votes": 7061,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2603,
+        "margin_pct": 36.8645,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "62": {
+        "dem_votes": 3106,
+        "rep_votes": 5982,
+        "other_votes": 0,
+        "total_votes": 9088,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2876,
+        "margin_pct": 31.6461,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "63": {
+        "dem_votes": 2547,
+        "rep_votes": 5693,
+        "other_votes": 0,
+        "total_votes": 8240,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3146,
+        "margin_pct": 38.1796,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "64": {
+        "dem_votes": 2427,
+        "rep_votes": 4959,
+        "other_votes": 0,
+        "total_votes": 7386,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2532,
+        "margin_pct": 34.2811,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "65": {
+        "dem_votes": 3157,
+        "rep_votes": 4987,
+        "other_votes": 0,
+        "total_votes": 8144,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1830,
+        "margin_pct": 22.4705,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "66": {
+        "dem_votes": 1910,
+        "rep_votes": 5936,
+        "other_votes": 0,
+        "total_votes": 7846,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 4026,
+        "margin_pct": 51.3128,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "67": {
+        "dem_votes": 3129,
+        "rep_votes": 4050,
+        "other_votes": 0,
+        "total_votes": 7179,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 921,
+        "margin_pct": 12.8291,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "68": {
+        "dem_votes": 3196,
+        "rep_votes": 6710,
+        "other_votes": 0,
+        "total_votes": 9906,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3514,
+        "margin_pct": 35.4735,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "69": {
+        "dem_votes": 2304,
+        "rep_votes": 4282,
+        "other_votes": 0,
+        "total_votes": 6586,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1978,
+        "margin_pct": 30.0334,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "70": {
+        "dem_votes": 3281,
+        "rep_votes": 4909,
+        "other_votes": 0,
+        "total_votes": 8190,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1628,
+        "margin_pct": 19.8779,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "71": {
+        "dem_votes": 2162,
+        "rep_votes": 6165,
+        "other_votes": 0,
+        "total_votes": 8327,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 4003,
+        "margin_pct": 48.0725,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "72": {
+        "dem_votes": 3387,
+        "rep_votes": 5594,
+        "other_votes": 0,
+        "total_votes": 8981,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2207,
+        "margin_pct": 24.5741,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "73": {
+        "dem_votes": 3270,
+        "rep_votes": 6234,
+        "other_votes": 0,
+        "total_votes": 9504,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2964,
+        "margin_pct": 31.1869,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "74": {
+        "dem_votes": 3910,
+        "rep_votes": 5445,
+        "other_votes": 0,
+        "total_votes": 9355,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1535,
+        "margin_pct": 16.4083,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "75": {
+        "dem_votes": 4072,
+        "rep_votes": 3800,
+        "other_votes": 0,
+        "total_votes": 7872,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": -272,
+        "margin_pct": -3.4553,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "76": {
+        "dem_votes": 5200,
+        "rep_votes": 4525,
+        "other_votes": 0,
+        "total_votes": 9725,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": -675,
+        "margin_pct": -6.9409,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "77": {
+        "dem_votes": 4573,
+        "rep_votes": 2277,
+        "other_votes": 0,
+        "total_votes": 6850,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": -2296,
+        "margin_pct": -33.5182,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "78": {
+        "dem_votes": 2257,
+        "rep_votes": 5411,
+        "other_votes": 0,
+        "total_votes": 7668,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3154,
+        "margin_pct": 41.132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 4251,
+        "rep_votes": 4431,
+        "other_votes": 0,
+        "total_votes": 8682,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 180,
+        "margin_pct": 2.0733,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "80": {
+        "dem_votes": 2255,
+        "rep_votes": 6481,
+        "other_votes": 0,
+        "total_votes": 8736,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 4226,
+        "margin_pct": 48.3745,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "81": {
+        "dem_votes": 2963,
+        "rep_votes": 5947,
+        "other_votes": 0,
+        "total_votes": 8910,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2984,
+        "margin_pct": 33.4905,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "82": {
+        "dem_votes": 1598,
+        "rep_votes": 5787,
+        "other_votes": 0,
+        "total_votes": 7385,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 4189,
+        "margin_pct": 56.7231,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "83": {
+        "dem_votes": 1801,
+        "rep_votes": 7753,
+        "other_votes": 0,
+        "total_votes": 9554,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 5952,
+        "margin_pct": 62.2985,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "84": {
+        "dem_votes": 2042,
+        "rep_votes": 2818,
+        "other_votes": 0,
+        "total_votes": 4860,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 776,
+        "margin_pct": 15.9671,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "85": {
+        "dem_votes": 1779,
+        "rep_votes": 7792,
+        "other_votes": 0,
+        "total_votes": 9571,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 6013,
+        "margin_pct": 62.8252,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "86": {
+        "dem_votes": 1875,
+        "rep_votes": 5145,
+        "other_votes": 0,
+        "total_votes": 7020,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3270,
+        "margin_pct": 46.5812,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "87": {
+        "dem_votes": 2186,
+        "rep_votes": 1076,
+        "other_votes": 0,
+        "total_votes": 3262,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": -1110,
+        "margin_pct": -34.0282,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "88": {
+        "dem_votes": 3004,
+        "rep_votes": 5620,
+        "other_votes": 0,
+        "total_votes": 8624,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 2616,
+        "margin_pct": 30.334,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "89": {
+        "dem_votes": 1218,
+        "rep_votes": 4906,
+        "other_votes": 0,
+        "total_votes": 6124,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 3688,
+        "margin_pct": 60.2221,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "90": {
+        "dem_votes": 1582,
+        "rep_votes": 6261,
+        "other_votes": 0,
+        "total_votes": 7843,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 4679,
+        "margin_pct": 59.6583,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 1987,
+        "rep_votes": 3595,
+        "other_votes": 0,
+        "total_votes": 5582,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1608,
+        "margin_pct": 28.8069,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "92": {
+        "dem_votes": 3820,
+        "rep_votes": 4621,
+        "other_votes": 0,
+        "total_votes": 8441,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 801,
+        "margin_pct": 9.4894,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "93": {
+        "dem_votes": 3898,
+        "rep_votes": 5394,
+        "other_votes": 0,
+        "total_votes": 9292,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1496,
+        "margin_pct": 16.0999,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "94": {
+        "dem_votes": 4120,
+        "rep_votes": 4247,
+        "other_votes": 0,
+        "total_votes": 8367,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 127,
+        "margin_pct": 1.5179,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "95": {
+        "dem_votes": 4123,
+        "rep_votes": 5577,
+        "other_votes": 0,
+        "total_votes": 9700,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1454,
+        "margin_pct": 14.9897,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "96": {
+        "dem_votes": 574,
+        "rep_votes": 739,
+        "other_votes": 0,
+        "total_votes": 1313,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 165,
+        "margin_pct": 12.5666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "97": {
+        "dem_votes": 1178,
+        "rep_votes": 2339,
+        "other_votes": 0,
+        "total_votes": 3517,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 1161,
+        "margin_pct": 33.0111,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "98": {
+        "dem_votes": 3909,
+        "rep_votes": 4628,
+        "other_votes": 0,
+        "total_votes": 8537,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 719,
+        "margin_pct": 8.4222,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "99": {
+        "dem_votes": 2624,
+        "rep_votes": 2868,
+        "other_votes": 0,
+        "total_votes": 5492,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 244,
+        "margin_pct": 4.4428,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "100": {
+        "dem_votes": 3242,
+        "rep_votes": 4219,
+        "other_votes": 0,
+        "total_votes": 7461,
+        "dem_candidate": "Rick Nelson",
+        "rep_candidate": "Allison Ball",
+        "margin": 977,
+        "margin_pct": 13.0948,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "year": 2019,
+  "scope": "congressional",
+  "contest_type": "state_house",
+  "meta": {
+    "source": "data/atlas/mapped_results.json",
+    "office": "State House",
+    "match_coverage_pct": 96.01,
+    "district_lines_year": 2022,
+    "district_lines_label": "2022 lines"
+  },
+  "general": {
+    "results": {
+      "2": {
+        "dem_votes": 5467,
+        "rep_votes": 8266,
+        "other_votes": 0,
+        "total_votes": 13733,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 2799,
+        "margin_pct": 20.3816,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 6129,
+        "rep_votes": 10538,
+        "other_votes": 0,
+        "total_votes": 16667,
+        "dem_candidate": "Varies by source district",
+        "rep_candidate": "Varies by source district",
+        "margin": 4409,
+        "margin_pct": 26.4535,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}
