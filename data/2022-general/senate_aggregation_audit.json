@@ -1,0 +1,141 @@
+{
+  "source_totals": {
+    "REP": 913257,
+    "DEM": 564231,
+    "OTHER": 134
+  },
+  "certified_totals": {
+    "DEM": 564311,
+    "REP": 913326,
+    "OTHER": 193
+  },
+  "county_discrepancies": {
+    "BOURBON": {
+      "DEM": 0,
+      "REP": 0,
+      "OTHER": 8
+    },
+    "CARLISLE": {
+      "DEM": 0,
+      "REP": 0,
+      "OTHER": 1
+    },
+    "FAYETTE": {
+      "DEM": 2,
+      "REP": 0,
+      "OTHER": 0
+    },
+    "FLOYD": {
+      "DEM": 0,
+      "REP": 0,
+      "OTHER": 1
+    },
+    "GARRARD": {
+      "DEM": 1,
+      "REP": 0,
+      "OTHER": 0
+    },
+    "GRAYSON": {
+      "DEM": 0,
+      "REP": 0,
+      "OTHER": 1
+    },
+    "HOPKINS": {
+      "DEM": -1,
+      "REP": 0,
+      "OTHER": 0
+    },
+    "JEFFERSON": {
+      "DEM": 66,
+      "REP": 19,
+      "OTHER": 31
+    },
+    "KENTON": {
+      "DEM": 0,
+      "REP": 0,
+      "OTHER": 5
+    },
+    "KNOX": {
+      "DEM": 0,
+      "REP": 0,
+      "OTHER": 4
+    },
+    "LAUREL": {
+      "DEM": 0,
+      "REP": 0,
+      "OTHER": 1
+    },
+    "LESLIE": {
+      "DEM": 0,
+      "REP": 0,
+      "OTHER": 1
+    },
+    "MADISON": {
+      "DEM": 0,
+      "REP": 1,
+      "OTHER": 6
+    },
+    "RUSSELL": {
+      "DEM": 12,
+      "REP": 49,
+      "OTHER": 0
+    }
+  },
+  "district_layers": {
+    "congressional": {
+      "districts": 6,
+      "totals": {
+        "DEM": 564245,
+        "REP": 913307,
+        "OTHER": 162
+      },
+      "difference_from_certified": {
+        "DEM": 66,
+        "REP": 19,
+        "OTHER": 31
+      },
+      "coverage_pct": 99.99,
+      "methods": {
+        "whole_county": 1152654,
+        "reported_district": 325060
+      }
+    },
+    "state_house": {
+      "districts": 100,
+      "totals": {
+        "DEM": 561437,
+        "REP": 910585,
+        "OTHER": 150
+      },
+      "difference_from_certified": {
+        "DEM": 2874,
+        "REP": 2741,
+        "OTHER": 43
+      },
+      "coverage_pct": 99.62,
+      "methods": {
+        "whole_county": 582119,
+        "reported_district": 890053
+      }
+    },
+    "state_senate": {
+      "districts": 38,
+      "totals": {
+        "DEM": 508829,
+        "REP": 885682,
+        "OTHER": 157
+      },
+      "difference_from_certified": {
+        "DEM": 55482,
+        "REP": 27644,
+        "OTHER": 36
+      },
+      "coverage_pct": 94.37,
+      "methods": {
+        "whole_county": 958558,
+        "vtd_crosswalk": 199347,
+        "reported_district": 236763
+      }
+    }
+  }
+}

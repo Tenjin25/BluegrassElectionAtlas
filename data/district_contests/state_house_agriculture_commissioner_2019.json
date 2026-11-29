@@ -7,24 +7,24 @@
     "source_status": "OpenElections precinct compilation",
     "office": "Commissioner of Agriculture",
     "district_lines_year": 2022,
-    "match_coverage_pct": 92.59,
-    "matched_two_party_votes": 1155456,
-    "source_two_party_votes": 1247936,
-    "unmatched_precinct_keys": 336,
-    "counties_with_precinct_results": 104,
+    "match_coverage_pct": 92.18,
+    "matched_two_party_votes": 1258952,
+    "source_two_party_votes": 1365746,
+    "unmatched_precinct_keys": 380,
+    "counties_with_precinct_results": 120,
     "district_lines_label": "2022 lines"
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 3325,
-        "rep_votes": 8556,
-        "other_votes": 0,
-        "total_votes": 11881,
+        "dem_votes": 3737,
+        "rep_votes": 9870,
+        "other_votes": 271,
+        "total_votes": 13878,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 5231,
-        "margin_pct": 44.0283,
+        "margin": 6133,
+        "margin_pct": 44.1922,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -33,12 +33,12 @@
       "2": {
         "dem_votes": 3823,
         "rep_votes": 10203,
-        "other_votes": 0,
-        "total_votes": 14026,
+        "other_votes": 644,
+        "total_votes": 14670,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 6380,
-        "margin_pct": 45.487,
+        "margin_pct": 43.4901,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -47,12 +47,12 @@
       "3": {
         "dem_votes": 2702,
         "rep_votes": 6146,
-        "other_votes": 0,
-        "total_votes": 8848,
+        "other_votes": 228,
+        "total_votes": 9076,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 3444,
-        "margin_pct": 38.9241,
+        "margin_pct": 37.9462,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -61,12 +61,12 @@
       "4": {
         "dem_votes": 3983,
         "rep_votes": 8485,
-        "other_votes": 0,
-        "total_votes": 12468,
+        "other_votes": 365,
+        "total_votes": 12833,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4502,
-        "margin_pct": 36.1084,
+        "margin_pct": 35.0814,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -75,12 +75,12 @@
       "5": {
         "dem_votes": 4253,
         "rep_votes": 8625,
-        "other_votes": 0,
-        "total_votes": 12878,
+        "other_votes": 351,
+        "total_votes": 13229,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4372,
-        "margin_pct": 33.9494,
+        "margin_pct": 33.0486,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -89,12 +89,12 @@
       "6": {
         "dem_votes": 4995,
         "rep_votes": 10608,
-        "other_votes": 0,
-        "total_votes": 15603,
+        "other_votes": 417,
+        "total_votes": 16020,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 5613,
-        "margin_pct": 35.9739,
+        "margin_pct": 35.0375,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -103,12 +103,12 @@
       "7": {
         "dem_votes": 5720,
         "rep_votes": 8394,
-        "other_votes": 0,
-        "total_votes": 14114,
+        "other_votes": 491,
+        "total_votes": 14605,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2674,
-        "margin_pct": 18.9457,
+        "margin_pct": 18.3088,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -117,12 +117,12 @@
       "8": {
         "dem_votes": 3998,
         "rep_votes": 8031,
-        "other_votes": 0,
-        "total_votes": 12029,
+        "other_votes": 304,
+        "total_votes": 12333,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4033,
-        "margin_pct": 33.5273,
+        "margin_pct": 32.7009,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -131,12 +131,12 @@
       "9": {
         "dem_votes": 2174,
         "rep_votes": 3942,
-        "other_votes": 0,
-        "total_votes": 6116,
+        "other_votes": 178,
+        "total_votes": 6294,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 1768,
-        "margin_pct": 28.9078,
+        "margin_pct": 28.0902,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -145,12 +145,12 @@
       "10": {
         "dem_votes": 4428,
         "rep_votes": 9126,
-        "other_votes": 0,
-        "total_votes": 13554,
+        "other_votes": 521,
+        "total_votes": 14075,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4698,
-        "margin_pct": 34.6614,
+        "margin_pct": 33.3783,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -159,26 +159,26 @@
       "11": {
         "dem_votes": 1014,
         "rep_votes": 1907,
-        "other_votes": 0,
-        "total_votes": 2921,
+        "other_votes": 95,
+        "total_votes": 3016,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 893,
-        "margin_pct": 30.5717,
+        "margin_pct": 29.6088,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "12": {
-        "dem_votes": 2856,
-        "rep_votes": 6686,
-        "other_votes": 0,
-        "total_votes": 9542,
+        "dem_votes": 4257,
+        "rep_votes": 9293,
+        "other_votes": 267,
+        "total_votes": 13817,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 3830,
-        "margin_pct": 40.1383,
+        "margin": 5036,
+        "margin_pct": 36.4479,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -187,12 +187,12 @@
       "13": {
         "dem_votes": 5202,
         "rep_votes": 7604,
-        "other_votes": 0,
-        "total_votes": 12806,
+        "other_votes": 471,
+        "total_votes": 13277,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2402,
-        "margin_pct": 18.7568,
+        "margin_pct": 18.0914,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -201,12 +201,12 @@
       "14": {
         "dem_votes": 4698,
         "rep_votes": 8976,
-        "other_votes": 0,
-        "total_votes": 13674,
+        "other_votes": 406,
+        "total_votes": 14080,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4278,
-        "margin_pct": 31.2857,
+        "margin_pct": 30.3835,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -215,12 +215,12 @@
       "15": {
         "dem_votes": 3878,
         "rep_votes": 7357,
-        "other_votes": 0,
-        "total_votes": 11235,
+        "other_votes": 266,
+        "total_votes": 11501,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 3479,
-        "margin_pct": 30.9657,
+        "margin_pct": 30.2495,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -229,12 +229,12 @@
       "16": {
         "dem_votes": 3110,
         "rep_votes": 7541,
-        "other_votes": 0,
-        "total_votes": 10651,
+        "other_votes": 271,
+        "total_votes": 10922,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4431,
-        "margin_pct": 41.6017,
+        "margin_pct": 40.5695,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -243,12 +243,12 @@
       "17": {
         "dem_votes": 2171,
         "rep_votes": 4429,
-        "other_votes": 0,
-        "total_votes": 6600,
+        "other_votes": 210,
+        "total_votes": 6810,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2258,
-        "margin_pct": 34.2121,
+        "margin_pct": 33.1571,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -257,26 +257,26 @@
       "18": {
         "dem_votes": 3229,
         "rep_votes": 9588,
-        "other_votes": 0,
-        "total_votes": 12817,
+        "other_votes": 384,
+        "total_votes": 13201,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 6359,
-        "margin_pct": 49.6138,
+        "margin_pct": 48.1706,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "19": {
-        "dem_votes": 2168,
-        "rep_votes": 4439,
-        "other_votes": 0,
-        "total_votes": 6607,
+        "dem_votes": 2979,
+        "rep_votes": 7065,
+        "other_votes": 284,
+        "total_votes": 10328,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 2271,
-        "margin_pct": 34.3726,
+        "margin": 4086,
+        "margin_pct": 39.5624,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -285,26 +285,26 @@
       "20": {
         "dem_votes": 1389,
         "rep_votes": 2634,
-        "other_votes": 0,
-        "total_votes": 4023,
+        "other_votes": 115,
+        "total_votes": 4138,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 1245,
-        "margin_pct": 30.9471,
+        "margin_pct": 30.087,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "21": {
-        "dem_votes": 1698,
-        "rep_votes": 8365,
-        "other_votes": 0,
-        "total_votes": 10063,
+        "dem_votes": 2682,
+        "rep_votes": 10639,
+        "other_votes": 324,
+        "total_votes": 13645,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 6667,
-        "margin_pct": 66.2526,
+        "margin": 7957,
+        "margin_pct": 58.3144,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -313,12 +313,12 @@
       "22": {
         "dem_votes": 3339,
         "rep_votes": 8049,
-        "other_votes": 0,
-        "total_votes": 11388,
+        "other_votes": 295,
+        "total_votes": 11683,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4710,
-        "margin_pct": 41.3593,
+        "margin_pct": 40.315,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -327,12 +327,12 @@
       "23": {
         "dem_votes": 3614,
         "rep_votes": 8374,
-        "other_votes": 0,
-        "total_votes": 11988,
+        "other_votes": 377,
+        "total_votes": 12365,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4760,
-        "margin_pct": 39.7064,
+        "margin_pct": 38.4958,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -341,12 +341,12 @@
       "24": {
         "dem_votes": 3157,
         "rep_votes": 9309,
-        "other_votes": 0,
-        "total_votes": 12466,
+        "other_votes": 327,
+        "total_votes": 12793,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 6152,
-        "margin_pct": 49.3502,
+        "margin_pct": 48.0888,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -355,12 +355,12 @@
       "25": {
         "dem_votes": 4798,
         "rep_votes": 6901,
-        "other_votes": 0,
-        "total_votes": 11699,
+        "other_votes": 531,
+        "total_votes": 12230,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2103,
-        "margin_pct": 17.9759,
+        "margin_pct": 17.1954,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -369,12 +369,12 @@
       "26": {
         "dem_votes": 3748,
         "rep_votes": 6921,
-        "other_votes": 0,
-        "total_votes": 10669,
+        "other_votes": 476,
+        "total_votes": 11145,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 3173,
-        "margin_pct": 29.7404,
+        "margin_pct": 28.4702,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -383,12 +383,12 @@
       "27": {
         "dem_votes": 4373,
         "rep_votes": 6713,
-        "other_votes": 0,
-        "total_votes": 11086,
+        "other_votes": 488,
+        "total_votes": 11574,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2340,
-        "margin_pct": 21.1077,
+        "margin_pct": 20.2177,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -397,12 +397,12 @@
       "28": {
         "dem_votes": 7322,
         "rep_votes": 6748,
-        "other_votes": 0,
-        "total_votes": 14070,
+        "other_votes": 555,
+        "total_votes": 14625,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -574,
-        "margin_pct": -4.0796,
+        "margin_pct": -3.9248,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -411,12 +411,12 @@
       "29": {
         "dem_votes": 7191,
         "rep_votes": 8770,
-        "other_votes": 0,
-        "total_votes": 15961,
+        "other_votes": 550,
+        "total_votes": 16511,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 1579,
-        "margin_pct": 9.8929,
+        "margin_pct": 9.5633,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -425,12 +425,12 @@
       "30": {
         "dem_votes": 8871,
         "rep_votes": 2541,
-        "other_votes": 0,
-        "total_votes": 11412,
+        "other_votes": 390,
+        "total_votes": 11802,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -6330,
-        "margin_pct": -55.4679,
+        "margin_pct": -53.635,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -439,12 +439,12 @@
       "31": {
         "dem_votes": 8773,
         "rep_votes": 8998,
-        "other_votes": 0,
-        "total_votes": 17771,
+        "other_votes": 552,
+        "total_votes": 18323,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 225,
-        "margin_pct": 1.2661,
+        "margin_pct": 1.228,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -453,26 +453,26 @@
       "32": {
         "dem_votes": 10656,
         "rep_votes": 7541,
-        "other_votes": 0,
-        "total_votes": 18197,
+        "other_votes": 722,
+        "total_votes": 18919,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -3115,
-        "margin_pct": -17.1182,
+        "margin_pct": -16.4649,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
         }
       },
       "33": {
-        "dem_votes": 5790,
-        "rep_votes": 7053,
-        "other_votes": 0,
-        "total_votes": 12843,
+        "dem_votes": 7420,
+        "rep_votes": 10229,
+        "other_votes": 670,
+        "total_votes": 18319,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 1263,
-        "margin_pct": 9.8342,
+        "margin": 2809,
+        "margin_pct": 15.3338,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -481,12 +481,12 @@
       "34": {
         "dem_votes": 13472,
         "rep_votes": 8063,
-        "other_votes": 0,
-        "total_votes": 21535,
+        "other_votes": 804,
+        "total_votes": 22339,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -5409,
-        "margin_pct": -25.1173,
+        "margin_pct": -24.2133,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -495,12 +495,12 @@
       "35": {
         "dem_votes": 6004,
         "rep_votes": 3965,
-        "other_votes": 0,
-        "total_votes": 9969,
+        "other_votes": 444,
+        "total_votes": 10413,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -2039,
-        "margin_pct": -20.4534,
+        "margin_pct": -19.5813,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -509,12 +509,12 @@
       "36": {
         "dem_votes": 6995,
         "rep_votes": 10238,
-        "other_votes": 0,
-        "total_votes": 17233,
+        "other_votes": 536,
+        "total_votes": 17769,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 3243,
-        "margin_pct": 18.8185,
+        "margin_pct": 18.2509,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -523,12 +523,12 @@
       "37": {
         "dem_votes": 6262,
         "rep_votes": 6134,
-        "other_votes": 0,
-        "total_votes": 12396,
+        "other_votes": 595,
+        "total_votes": 12991,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -128,
-        "margin_pct": -1.0326,
+        "margin_pct": -0.9853,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -537,12 +537,12 @@
       "38": {
         "dem_votes": 7290,
         "rep_votes": 5371,
-        "other_votes": 0,
-        "total_votes": 12661,
+        "other_votes": 509,
+        "total_votes": 13170,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -1919,
-        "margin_pct": -15.1568,
+        "margin_pct": -14.571,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -551,12 +551,12 @@
       "39": {
         "dem_votes": 5513,
         "rep_votes": 9016,
-        "other_votes": 0,
-        "total_votes": 14529,
+        "other_votes": 468,
+        "total_votes": 14997,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 3503,
-        "margin_pct": 24.1104,
+        "margin_pct": 23.358,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -565,12 +565,12 @@
       "40": {
         "dem_votes": 8372,
         "rep_votes": 1815,
-        "other_votes": 0,
-        "total_votes": 10187,
+        "other_votes": 329,
+        "total_votes": 10516,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -6557,
-        "margin_pct": -64.3663,
+        "margin_pct": -62.3526,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -579,12 +579,12 @@
       "41": {
         "dem_votes": 15109,
         "rep_votes": 6100,
-        "other_votes": 0,
-        "total_votes": 21209,
+        "other_votes": 799,
+        "total_votes": 22008,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -9009,
-        "margin_pct": -42.4773,
+        "margin_pct": -40.9351,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -593,12 +593,12 @@
       "42": {
         "dem_votes": 10785,
         "rep_votes": 1344,
-        "other_votes": 0,
-        "total_votes": 12129,
+        "other_votes": 380,
+        "total_votes": 12509,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -9441,
-        "margin_pct": -77.8382,
+        "margin_pct": -75.4737,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -607,12 +607,12 @@
       "43": {
         "dem_votes": 9969,
         "rep_votes": 1511,
-        "other_votes": 0,
-        "total_votes": 11480,
+        "other_votes": 407,
+        "total_votes": 11887,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -8458,
-        "margin_pct": -73.676,
+        "margin_pct": -71.1534,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -621,12 +621,12 @@
       "44": {
         "dem_votes": 10268,
         "rep_votes": 2670,
-        "other_votes": 0,
-        "total_votes": 12938,
+        "other_votes": 382,
+        "total_votes": 13320,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -7598,
-        "margin_pct": -58.7262,
+        "margin_pct": -57.042,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -635,12 +635,12 @@
       "45": {
         "dem_votes": 7228,
         "rep_votes": 11950,
-        "other_votes": 0,
-        "total_votes": 19178,
+        "other_votes": 557,
+        "total_votes": 19735,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4722,
-        "margin_pct": 24.622,
+        "margin_pct": 23.927,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -649,12 +649,12 @@
       "46": {
         "dem_votes": 9085,
         "rep_votes": 6816,
-        "other_votes": 0,
-        "total_votes": 15901,
+        "other_votes": 617,
+        "total_votes": 16518,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -2269,
-        "margin_pct": -14.2695,
+        "margin_pct": -13.7365,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -663,26 +663,26 @@
       "47": {
         "dem_votes": 4236,
         "rep_votes": 9081,
-        "other_votes": 0,
-        "total_votes": 13317,
+        "other_votes": 358,
+        "total_votes": 13675,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4845,
-        "margin_pct": 36.3821,
+        "margin_pct": 35.4296,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "48": {
-        "dem_votes": 7562,
-        "rep_votes": 9070,
-        "other_votes": 0,
-        "total_votes": 16632,
+        "dem_votes": 8665,
+        "rep_votes": 10836,
+        "other_votes": 640,
+        "total_votes": 20141,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 1508,
-        "margin_pct": 9.0669,
+        "margin": 2171,
+        "margin_pct": 10.779,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -691,12 +691,12 @@
       "49": {
         "dem_votes": 4313,
         "rep_votes": 8841,
-        "other_votes": 0,
-        "total_votes": 13154,
+        "other_votes": 598,
+        "total_votes": 13752,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4528,
-        "margin_pct": 34.423,
+        "margin_pct": 32.9261,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -705,26 +705,26 @@
       "50": {
         "dem_votes": 5590,
         "rep_votes": 8110,
-        "other_votes": 0,
-        "total_votes": 13700,
+        "other_votes": 513,
+        "total_votes": 14213,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2520,
-        "margin_pct": 18.3942,
+        "margin_pct": 17.7302,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "51": {
-        "dem_votes": 2357,
-        "rep_votes": 3058,
-        "other_votes": 0,
-        "total_votes": 5415,
+        "dem_votes": 4491,
+        "rep_votes": 8554,
+        "other_votes": 382,
+        "total_votes": 13427,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 701,
-        "margin_pct": 12.9455,
+        "margin": 4063,
+        "margin_pct": 30.2599,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -733,12 +733,26 @@
       "52": {
         "dem_votes": 2411,
         "rep_votes": 10028,
-        "other_votes": 0,
-        "total_votes": 12439,
+        "other_votes": 250,
+        "total_votes": 12689,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 7617,
-        "margin_pct": 61.2348,
+        "margin_pct": 60.0284,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 4218,
+        "rep_votes": 11475,
+        "other_votes": 483,
+        "total_votes": 16176,
+        "dem_candidate": "Robert Haley Conway",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 7257,
+        "margin_pct": 44.8628,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -747,40 +761,54 @@
       "54": {
         "dem_votes": 3890,
         "rep_votes": 10037,
-        "other_votes": 0,
-        "total_votes": 13927,
+        "other_votes": 362,
+        "total_votes": 14289,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 6147,
-        "margin_pct": 44.1373,
+        "margin_pct": 43.0191,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "55": {
-        "dem_votes": 2151,
-        "rep_votes": 4818,
-        "other_votes": 0,
-        "total_votes": 6969,
+        "dem_votes": 4411,
+        "rep_votes": 10259,
+        "other_votes": 368,
+        "total_votes": 15038,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 2667,
-        "margin_pct": 38.2695,
+        "margin": 5848,
+        "margin_pct": 38.8882,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "56": {
-        "dem_votes": 4589,
-        "rep_votes": 9071,
-        "other_votes": 0,
-        "total_votes": 13660,
+        "dem_votes": 5715,
+        "rep_votes": 11304,
+        "other_votes": 482,
+        "total_votes": 17501,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 4482,
-        "margin_pct": 32.8111,
+        "margin": 5589,
+        "margin_pct": 31.9353,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 2333,
+        "rep_votes": 4414,
+        "other_votes": 158,
+        "total_votes": 6905,
+        "dem_candidate": "Robert Haley Conway",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 2081,
+        "margin_pct": 30.1376,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -789,12 +817,26 @@
       "58": {
         "dem_votes": 4758,
         "rep_votes": 9760,
-        "other_votes": 0,
-        "total_votes": 14518,
+        "other_votes": 466,
+        "total_votes": 14984,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 5002,
-        "margin_pct": 34.4538,
+        "margin_pct": 33.3823,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 5503,
+        "rep_votes": 10260,
+        "other_votes": 693,
+        "total_votes": 16456,
+        "dem_candidate": "Robert Haley Conway",
+        "rep_candidate": "Ryan F. Quarles",
+        "margin": 4757,
+        "margin_pct": 28.9074,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -803,12 +845,12 @@
       "60": {
         "dem_votes": 4164,
         "rep_votes": 8866,
-        "other_votes": 0,
-        "total_votes": 13030,
+        "other_votes": 647,
+        "total_votes": 13677,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4702,
-        "margin_pct": 36.086,
+        "margin_pct": 34.3789,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -817,12 +859,12 @@
       "61": {
         "dem_votes": 3103,
         "rep_votes": 8178,
-        "other_votes": 0,
-        "total_votes": 11281,
+        "other_votes": 379,
+        "total_votes": 11660,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 5075,
-        "margin_pct": 44.9871,
+        "margin_pct": 43.5249,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -831,12 +873,12 @@
       "62": {
         "dem_votes": 4313,
         "rep_votes": 10455,
-        "other_votes": 0,
-        "total_votes": 14768,
+        "other_votes": 299,
+        "total_votes": 15067,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 6142,
-        "margin_pct": 41.5899,
+        "margin_pct": 40.7646,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -845,12 +887,12 @@
       "63": {
         "dem_votes": 4701,
         "rep_votes": 7353,
-        "other_votes": 0,
-        "total_votes": 12054,
+        "other_votes": 693,
+        "total_votes": 12747,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2652,
-        "margin_pct": 22.001,
+        "margin_pct": 20.8049,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -859,12 +901,12 @@
       "64": {
         "dem_votes": 4742,
         "rep_votes": 7438,
-        "other_votes": 0,
-        "total_votes": 12180,
+        "other_votes": 735,
+        "total_votes": 12915,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2696,
-        "margin_pct": 22.1346,
+        "margin_pct": 20.875,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -873,12 +915,12 @@
       "65": {
         "dem_votes": 5566,
         "rep_votes": 6131,
-        "other_votes": 0,
-        "total_votes": 11697,
+        "other_votes": 704,
+        "total_votes": 12401,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 565,
-        "margin_pct": 4.8303,
+        "margin_pct": 4.5561,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -887,12 +929,12 @@
       "66": {
         "dem_votes": 3971,
         "rep_votes": 8921,
-        "other_votes": 0,
-        "total_votes": 12892,
+        "other_votes": 763,
+        "total_votes": 13655,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4950,
-        "margin_pct": 38.3959,
+        "margin_pct": 36.2505,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -901,12 +943,12 @@
       "67": {
         "dem_votes": 5808,
         "rep_votes": 5200,
-        "other_votes": 0,
-        "total_votes": 11008,
+        "other_votes": 664,
+        "total_votes": 11672,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -608,
-        "margin_pct": -5.5233,
+        "margin_pct": -5.209,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -915,12 +957,12 @@
       "68": {
         "dem_votes": 5506,
         "rep_votes": 9028,
-        "other_votes": 0,
-        "total_votes": 14534,
+        "other_votes": 756,
+        "total_votes": 15290,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 3522,
-        "margin_pct": 24.2328,
+        "margin_pct": 23.0347,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -929,26 +971,26 @@
       "69": {
         "dem_votes": 4316,
         "rep_votes": 5953,
-        "other_votes": 0,
-        "total_votes": 10269,
+        "other_votes": 644,
+        "total_votes": 10913,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 1637,
-        "margin_pct": 15.9412,
+        "margin_pct": 15.0005,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "70": {
-        "dem_votes": 242,
-        "rep_votes": 459,
-        "other_votes": 0,
-        "total_votes": 701,
+        "dem_votes": 4243,
+        "rep_votes": 8823,
+        "other_votes": 270,
+        "total_votes": 13336,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 217,
-        "margin_pct": 30.9558,
+        "margin": 4580,
+        "margin_pct": 34.3431,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -957,26 +999,26 @@
       "71": {
         "dem_votes": 3376,
         "rep_votes": 9398,
-        "other_votes": 0,
-        "total_votes": 12774,
+        "other_votes": 340,
+        "total_votes": 13114,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 6022,
-        "margin_pct": 47.1426,
+        "margin_pct": 45.9204,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "72": {
-        "dem_votes": 3294,
-        "rep_votes": 7382,
-        "other_votes": 0,
-        "total_votes": 10676,
+        "dem_votes": 3975,
+        "rep_votes": 8757,
+        "other_votes": 214,
+        "total_votes": 12946,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 4088,
-        "margin_pct": 38.2915,
+        "margin": 4782,
+        "margin_pct": 36.9381,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -985,12 +1027,12 @@
       "73": {
         "dem_votes": 4757,
         "rep_votes": 9677,
-        "other_votes": 0,
-        "total_votes": 14434,
+        "other_votes": 430,
+        "total_votes": 14864,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4920,
-        "margin_pct": 34.0862,
+        "margin_pct": 33.1001,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -999,12 +1041,12 @@
       "74": {
         "dem_votes": 4741,
         "rep_votes": 8405,
-        "other_votes": 0,
-        "total_votes": 13146,
+        "other_votes": 292,
+        "total_votes": 13438,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 3664,
-        "margin_pct": 27.8716,
+        "margin_pct": 27.266,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1013,12 +1055,12 @@
       "75": {
         "dem_votes": 6884,
         "rep_votes": 5040,
-        "other_votes": 0,
-        "total_votes": 11924,
+        "other_votes": 437,
+        "total_votes": 12361,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -1844,
-        "margin_pct": -15.4646,
+        "margin_pct": -14.9179,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1027,12 +1069,12 @@
       "76": {
         "dem_votes": 8556,
         "rep_votes": 6436,
-        "other_votes": 0,
-        "total_votes": 14992,
+        "other_votes": 457,
+        "total_votes": 15449,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -2120,
-        "margin_pct": -14.1409,
+        "margin_pct": -13.7226,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1041,12 +1083,12 @@
       "77": {
         "dem_votes": 8460,
         "rep_votes": 3454,
-        "other_votes": 0,
-        "total_votes": 11914,
+        "other_votes": 365,
+        "total_votes": 12279,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -5006,
-        "margin_pct": -42.0178,
+        "margin_pct": -40.7688,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1055,12 +1097,12 @@
       "78": {
         "dem_votes": 3273,
         "rep_votes": 8888,
-        "other_votes": 0,
-        "total_votes": 12161,
+        "other_votes": 466,
+        "total_votes": 12627,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 5615,
-        "margin_pct": 46.1722,
+        "margin_pct": 44.4682,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1069,12 +1111,12 @@
       "79": {
         "dem_votes": 7428,
         "rep_votes": 5918,
-        "other_votes": 0,
-        "total_votes": 13346,
+        "other_votes": 441,
+        "total_votes": 13787,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -1510,
-        "margin_pct": -11.3143,
+        "margin_pct": -10.9523,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1083,12 +1125,12 @@
       "80": {
         "dem_votes": 2916,
         "rep_votes": 9377,
-        "other_votes": 0,
-        "total_votes": 12293,
+        "other_votes": 282,
+        "total_votes": 12575,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 6461,
-        "margin_pct": 52.5584,
+        "margin_pct": 51.3797,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1097,12 +1139,12 @@
       "81": {
         "dem_votes": 5028,
         "rep_votes": 9710,
-        "other_votes": 0,
-        "total_votes": 14738,
+        "other_votes": 523,
+        "total_votes": 15261,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 4682,
-        "margin_pct": 31.7682,
+        "margin_pct": 30.6795,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1111,26 +1153,26 @@
       "82": {
         "dem_votes": 1928,
         "rep_votes": 8783,
-        "other_votes": 0,
-        "total_votes": 10711,
+        "other_votes": 262,
+        "total_votes": 10973,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 6855,
-        "margin_pct": 63.9996,
+        "margin_pct": 62.4715,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "83": {
-        "dem_votes": 1076,
-        "rep_votes": 6338,
-        "other_votes": 0,
-        "total_votes": 7414,
+        "dem_votes": 1955,
+        "rep_votes": 10923,
+        "other_votes": 214,
+        "total_votes": 13092,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 5262,
-        "margin_pct": 70.9738,
+        "margin": 8968,
+        "margin_pct": 68.4998,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1139,12 +1181,12 @@
       "84": {
         "dem_votes": 3916,
         "rep_votes": 5968,
-        "other_votes": 0,
-        "total_votes": 9884,
+        "other_votes": 232,
+        "total_votes": 10116,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2052,
-        "margin_pct": 20.7608,
+        "margin_pct": 20.2847,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1153,12 +1195,12 @@
       "85": {
         "dem_votes": 2485,
         "rep_votes": 10863,
-        "other_votes": 0,
-        "total_votes": 13348,
+        "other_votes": 380,
+        "total_votes": 13728,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 8378,
-        "margin_pct": 62.766,
+        "margin_pct": 61.0286,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1167,12 +1209,12 @@
       "86": {
         "dem_votes": 2057,
         "rep_votes": 8237,
-        "other_votes": 0,
-        "total_votes": 10294,
+        "other_votes": 253,
+        "total_votes": 10547,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 6180,
-        "margin_pct": 60.035,
+        "margin_pct": 58.5949,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1181,12 +1223,12 @@
       "87": {
         "dem_votes": 1024,
         "rep_votes": 2962,
-        "other_votes": 0,
-        "total_votes": 3986,
+        "other_votes": 100,
+        "total_votes": 4086,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 1938,
-        "margin_pct": 48.6202,
+        "margin_pct": 47.4302,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1195,12 +1237,12 @@
       "88": {
         "dem_votes": 6105,
         "rep_votes": 9023,
-        "other_votes": 0,
-        "total_votes": 15128,
+        "other_votes": 413,
+        "total_votes": 15541,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2918,
-        "margin_pct": 19.2887,
+        "margin_pct": 18.7761,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1209,12 +1251,12 @@
       "89": {
         "dem_votes": 1881,
         "rep_votes": 7850,
-        "other_votes": 0,
-        "total_votes": 9731,
+        "other_votes": 235,
+        "total_votes": 9966,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 5969,
-        "margin_pct": 61.34,
+        "margin_pct": 59.8936,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1223,12 +1265,12 @@
       "90": {
         "dem_votes": 1787,
         "rep_votes": 9601,
-        "other_votes": 0,
-        "total_votes": 11388,
+        "other_votes": 220,
+        "total_votes": 11608,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 7814,
-        "margin_pct": 68.6161,
+        "margin_pct": 67.3156,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1237,12 +1279,12 @@
       "91": {
         "dem_votes": 4670,
         "rep_votes": 7750,
-        "other_votes": 0,
-        "total_votes": 12420,
+        "other_votes": 413,
+        "total_votes": 12833,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 3080,
-        "margin_pct": 24.7987,
+        "margin_pct": 24.0006,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1251,12 +1293,12 @@
       "92": {
         "dem_votes": 4788,
         "rep_votes": 7348,
-        "other_votes": 0,
-        "total_votes": 12136,
+        "other_votes": 308,
+        "total_votes": 12444,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2560,
-        "margin_pct": 21.0943,
+        "margin_pct": 20.5722,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1265,12 +1307,12 @@
       "93": {
         "dem_votes": 7185,
         "rep_votes": 7035,
-        "other_votes": 0,
-        "total_votes": 14220,
+        "other_votes": 488,
+        "total_votes": 14708,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -150,
-        "margin_pct": -1.0549,
+        "margin_pct": -1.0199,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1279,12 +1321,12 @@
       "94": {
         "dem_votes": 4140,
         "rep_votes": 7468,
-        "other_votes": 0,
-        "total_votes": 11608,
+        "other_votes": 285,
+        "total_votes": 11893,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 3328,
-        "margin_pct": 28.6699,
+        "margin_pct": 27.9828,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1293,26 +1335,26 @@
       "95": {
         "dem_votes": 5639,
         "rep_votes": 7036,
-        "other_votes": 0,
-        "total_votes": 12675,
+        "other_votes": 375,
+        "total_votes": 13050,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 1397,
-        "margin_pct": 11.0217,
+        "margin_pct": 10.705,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "96": {
-        "dem_votes": 713,
-        "rep_votes": 1013,
-        "other_votes": 0,
-        "total_votes": 1726,
+        "dem_votes": 3427,
+        "rep_votes": 4913,
+        "other_votes": 283,
+        "total_votes": 8623,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
-        "margin": 300,
-        "margin_pct": 17.3812,
+        "margin": 1486,
+        "margin_pct": 17.233,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1321,12 +1363,12 @@
       "97": {
         "dem_votes": 2729,
         "rep_votes": 7907,
-        "other_votes": 0,
-        "total_votes": 10636,
+        "other_votes": 253,
+        "total_votes": 10889,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 5178,
-        "margin_pct": 48.6837,
+        "margin_pct": 47.5526,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1335,12 +1377,12 @@
       "98": {
         "dem_votes": 4941,
         "rep_votes": 7133,
-        "other_votes": 0,
-        "total_votes": 12074,
+        "other_votes": 410,
+        "total_votes": 12484,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 2192,
-        "margin_pct": 18.1547,
+        "margin_pct": 17.5585,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1349,12 +1391,12 @@
       "99": {
         "dem_votes": 875,
         "rep_votes": 757,
-        "other_votes": 0,
-        "total_votes": 1632,
+        "other_votes": 44,
+        "total_votes": 1676,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": -118,
-        "margin_pct": -7.2304,
+        "margin_pct": -7.0406,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1363,12 +1405,12 @@
       "100": {
         "dem_votes": 4307,
         "rep_votes": 6244,
-        "other_votes": 0,
-        "total_votes": 10551,
+        "other_votes": 379,
+        "total_votes": 10930,
         "dem_candidate": "Robert Haley Conway",
         "rep_candidate": "Ryan F. Quarles",
         "margin": 1937,
-        "margin_pct": 18.3584,
+        "margin_pct": 17.7219,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"

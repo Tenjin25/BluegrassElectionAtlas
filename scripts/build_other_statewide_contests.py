@@ -1,6 +1,7 @@
 """Publish Kentucky's five other statewide offices from 2011 through 2023."""
 
 import csv
+from decimal import Decimal, InvalidOperation
 import json
 import re
 from collections import Counter, defaultdict
@@ -69,7 +70,7 @@ def source_rows(year):
             yield from csv.DictReader(handle)
 
 
-def main():
+def main(years=(2011, 2015, 2019, 2023)):
     vtds = {
         f"{feature['properties']['county'].upper()} - {feature['properties']['precinct'].upper()}": feature['properties']['geoid']
         for feature in read(DATA / "atlas/vtds.geojson")["features"]
@@ -79,23 +80,36 @@ def main():
     with (DATA / "crosswalks/vtd_to_district_2022.csv").open(encoding="utf-8", newline="") as handle:
         for row in csv.DictReader(handle):
             crosswalk[row["layer"]][row["vtd_geoid"]].append((str(int(row["district_num"])), float(row["weight"])))
-    official = certified_2023(counties)
+    official = certified_2023(counties) if 2023 in years else {}
     contest_manifest = read(CONTESTS / "manifest.json")["files"]
     district_manifest = read(DISTRICTS / "manifest.json")["files"]
-    for year in (2011, 2015, 2019, 2023):
+    for year in years:
+        offices = dict(OFFICES)
+        if year == 2019:
+            offices["Governor"] = "governor"
         precinct_votes = defaultdict(lambda: defaultdict(lambda: defaultdict(lambda: defaultdict(int))))
         candidate_votes = defaultdict(lambda: defaultdict(Counter))
         for row in source_rows(year):
-            contest = OFFICES.get(row.get("office", ""))
+            office_name = row.get("office", "")
+            if year == 2019 and office_name == "Governor and Lieutenant Governor":
+                office_name = "Governor"
+            contest = offices.get(office_name)
             party = row.get("party", "").strip().upper()
-            if contest is None or party not in ("DEM", "REP"):
+            if contest is None or party not in ("DEM", "REP", "LIB"):
+                continue
+            if party == "LIB":
+                party = "OTHER"
+            if not row.get("candidate", "").strip():
                 continue
             precinct = row.get("precinct", "").strip().upper()
             if precinct in ("TOTAL", "TOTALS"):
                 continue
             try:
-                votes = int(row["votes"].replace(",", ""))
-            except (ValueError, KeyError, AttributeError):
+                number = Decimal(row["votes"].replace(",", ""))
+                if not number.is_finite() or number != number.to_integral_value():
+                    raise ValueError("Non-integral vote count")
+                votes = int(number)
+            except (ValueError, KeyError, AttributeError, InvalidOperation):
                 continue
             if votes < 0:
                 continue
@@ -104,17 +118,21 @@ def main():
                 continue
             precinct_votes[contest][county][precinct][party] += votes
             candidate_votes[contest][party][row["candidate"].strip().title()] += votes
-        for office, contest in OFFICES.items():
+        for office, contest in offices.items():
             by_county = precinct_votes[contest]
             if year == 2023:
                 county_totals_raw = official[contest]
                 names = CERT_CANDIDATES[contest]
             else:
                 county_totals_raw = {
-                    county: {party: sum(v.get(party, 0) for v in precincts.values()) for party in ("DEM", "REP")}
+                    county: {party: sum(v.get(party, 0) for v in precincts.values()) for party in ("DEM", "REP", "OTHER")}
                     for county, precincts in by_county.items()
                 }
                 names = {party: candidate_votes[contest][party].most_common(1)[0][0] for party in ("DEM", "REP")}
+            if year == 2019 and contest == "governor":
+                names = {"DEM": "Andy Beshear", "REP": "Matt Bevin"}
+            if year == 2019 and set(county_totals_raw) != counties:
+                raise ValueError(f"Incomplete 2019 {contest}: {sorted(counties - set(county_totals_raw))}")
             county_totals = {county: decorate(votes, names) for county, votes in sorted(county_totals_raw.items())}
             rows = []
             district_float = {scope: defaultdict(lambda: defaultdict(float)) for scope in SCOPES}
@@ -138,7 +156,7 @@ def main():
                     matched_votes += n
                     for scope, layer in SCOPES.items():
                         for district, weight in crosswalk[layer][geoid]:
-                            for party in ("DEM", "REP"):
+                            for party in ("DEM", "REP", "OTHER"):
                                 district_float[scope][district][party] += votes.get(party, 0) * weight
             meta = {
                 "source": "data/openelections-data-ky" if year != 2023 else "data/openelections-data-ky/2023/General",
@@ -163,7 +181,7 @@ def main():
             contest_manifest.append({"year": year, "contest_type": contest, "file": contest_filename, "rows": len(rows)})
             for scope in SCOPES:
                 allocated = {district: {} for district in district_float[scope]}
-                for party in ("DEM", "REP"):
+                for party in ("DEM", "REP", "OTHER"):
                     rounded = rounded_parts({district: votes.get(party, 0) for district, votes in district_float[scope].items()})
                     for district, value in rounded.items():
                         allocated[district][party] = value

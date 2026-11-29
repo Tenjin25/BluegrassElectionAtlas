@@ -1,0 +1,190 @@
+{
+  "year": 2022,
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "data/2022-general/2022-ky-local-precinct-general.zip#ky22_cleaned.csv",
+    "source_status": "partial district estimates",
+    "office": "U.S. Senate",
+    "county_totals_source": "data/2022-general/certified_senate_counties.csv",
+    "official_totals_source": "https://elect.ky.gov/results/2020-2029/Documents/1.17.2023%20Certified%20General%20Election%20Results.pdf",
+    "target_precincts": "2020 VTDs",
+    "district_lines_year": 2022,
+    "source_two_party_votes": 1477637,
+    "matched_two_party_votes": 1477552,
+    "match_coverage_pct": 99.99,
+    "unmatched_precinct_keys": 410,
+    "county_source_discrepancies": {
+      "BOURBON": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 8
+      },
+      "CARLISLE": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 1
+      },
+      "FAYETTE": {
+        "DEM": 2,
+        "REP": 0,
+        "OTHER": 0
+      },
+      "FLOYD": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 1
+      },
+      "GARRARD": {
+        "DEM": 1,
+        "REP": 0,
+        "OTHER": 0
+      },
+      "GRAYSON": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 1
+      },
+      "HOPKINS": {
+        "DEM": -1,
+        "REP": 0,
+        "OTHER": 0
+      },
+      "JEFFERSON": {
+        "DEM": 66,
+        "REP": 19,
+        "OTHER": 31
+      },
+      "KENTON": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 5
+      },
+      "KNOX": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 4
+      },
+      "LAUREL": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 1
+      },
+      "LESLIE": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 1
+      },
+      "MADISON": {
+        "DEM": 0,
+        "REP": 1,
+        "OTHER": 6
+      },
+      "RUSSELL": {
+        "DEM": 12,
+        "REP": 49,
+        "OTHER": 0
+      }
+    },
+    "note": "County totals are certified. Precinct rows are source reporting units; unmatched units are not drawn on 2020 VTDs. District estimates use reported district IDs when unique, otherwise 2020 VTD weights, and whole-county transfer for single-district counties. Unresolved split-county votes are omitted, not imputed.",
+    "district_lines_label": "2022 lines",
+    "aggregation_methods_votes": {
+      "whole_county": 1152654,
+      "reported_district": 325060
+    },
+    "unresolved_source_votes": {},
+    "difference_from_certified": {
+      "DEM": 66,
+      "REP": 19,
+      "OTHER": 31
+    }
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 71830,
+        "rep_votes": 175969,
+        "other_votes": 20,
+        "total_votes": 247819,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 104139,
+        "margin_pct": 42.0222,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 76844,
+        "rep_votes": 162095,
+        "other_votes": 27,
+        "total_votes": 238966,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 85251,
+        "margin_pct": 35.6749,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 157696,
+        "rep_votes": 103338,
+        "other_votes": 0,
+        "total_votes": 261034,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -54358,
+        "margin_pct": -20.8241,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 89136,
+        "rep_votes": 169769,
+        "other_votes": 40,
+        "total_votes": 258945,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 80633,
+        "margin_pct": 31.139,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 53547,
+        "rep_votes": 164424,
+        "other_votes": 12,
+        "total_votes": 217983,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 110877,
+        "margin_pct": 50.865,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 115192,
+        "rep_votes": 137712,
+        "other_votes": 63,
+        "total_votes": 252967,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 22520,
+        "margin_pct": 8.9023,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

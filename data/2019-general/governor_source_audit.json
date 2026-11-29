@@ -1,0 +1,24 @@
+{
+  "contest": "governor_2019",
+  "source": "data/openelections-data-ky/2019",
+  "source_counties": 120,
+  "certification": "data/2019-general/2019_general_certified_results.pdf",
+  "certification_url": "https://elect.ky.gov/results/2010-2019/Documents/2019%20General%20Certified%20Results.pdf",
+  "compiled_votes": {
+    "DEM": 709508,
+    "REP": 704289,
+    "OTHER": 28424
+  },
+  "certified_votes": {
+    "DEM": 709890,
+    "REP": 704754,
+    "OTHER": 28433,
+    "WRITE_IN": 46
+  },
+  "missing_from_compilation": {
+    "DEM": 382,
+    "REP": 465,
+    "OTHER": 9
+  },
+  "note": "OpenElections covers all 120 counties but does not sum to the certified statewide vote. Write-ins are not in the compiled contest."
+}

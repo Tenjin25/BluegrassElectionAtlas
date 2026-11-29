@@ -1,0 +1,1509 @@
+{
+  "year": 2022,
+  "scope": "state_house",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "data/2022-general/2022-ky-local-precinct-general.zip#ky22_cleaned.csv",
+    "source_status": "partial district estimates",
+    "office": "U.S. Senate",
+    "county_totals_source": "data/2022-general/certified_senate_counties.csv",
+    "official_totals_source": "https://elect.ky.gov/results/2020-2029/Documents/1.17.2023%20Certified%20General%20Election%20Results.pdf",
+    "target_precincts": "2020 VTDs",
+    "district_lines_year": 2022,
+    "source_two_party_votes": 1477637,
+    "matched_two_party_votes": 1472022,
+    "match_coverage_pct": 99.62,
+    "unmatched_precinct_keys": 410,
+    "county_source_discrepancies": {
+      "BOURBON": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 8
+      },
+      "CARLISLE": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 1
+      },
+      "FAYETTE": {
+        "DEM": 2,
+        "REP": 0,
+        "OTHER": 0
+      },
+      "FLOYD": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 1
+      },
+      "GARRARD": {
+        "DEM": 1,
+        "REP": 0,
+        "OTHER": 0
+      },
+      "GRAYSON": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 1
+      },
+      "HOPKINS": {
+        "DEM": -1,
+        "REP": 0,
+        "OTHER": 0
+      },
+      "JEFFERSON": {
+        "DEM": 66,
+        "REP": 19,
+        "OTHER": 31
+      },
+      "KENTON": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 5
+      },
+      "KNOX": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 4
+      },
+      "LAUREL": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 1
+      },
+      "LESLIE": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 1
+      },
+      "MADISON": {
+        "DEM": 0,
+        "REP": 1,
+        "OTHER": 6
+      },
+      "RUSSELL": {
+        "DEM": 12,
+        "REP": 49,
+        "OTHER": 0
+      }
+    },
+    "note": "County totals are certified. Precinct rows are source reporting units; unmatched units are not drawn on 2020 VTDs. District estimates use reported district IDs when unique, otherwise 2020 VTD weights, and whole-county transfer for single-district counties. Unresolved split-county votes are omitted, not imputed.",
+    "district_lines_label": "2022 lines",
+    "aggregation_methods_votes": {
+      "whole_county": 582119,
+      "reported_district": 890053
+    },
+    "unresolved_source_votes": {
+      "DEM": 2806,
+      "REP": 2721
+    },
+    "difference_from_certified": {
+      "DEM": 2874,
+      "REP": 2741,
+      "OTHER": 43
+    }
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3935,
+        "rep_votes": 11792,
+        "other_votes": 1,
+        "total_votes": 15728,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 7857,
+        "margin_pct": 49.9555,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 3351,
+        "rep_votes": 11995,
+        "other_votes": 4,
+        "total_votes": 15350,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 8644,
+        "margin_pct": 56.3127,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 4820,
+        "rep_votes": 9230,
+        "other_votes": 3,
+        "total_votes": 14053,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 4410,
+        "margin_pct": 31.3812,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 4204,
+        "rep_votes": 10592,
+        "other_votes": 0,
+        "total_votes": 14796,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6388,
+        "margin_pct": 43.1738,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 4558,
+        "rep_votes": 10029,
+        "other_votes": 3,
+        "total_votes": 14590,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 5471,
+        "margin_pct": 37.4983,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 4213,
+        "rep_votes": 13220,
+        "other_votes": 1,
+        "total_votes": 17434,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 9007,
+        "margin_pct": 51.6634,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 5603,
+        "rep_votes": 9577,
+        "other_votes": 2,
+        "total_votes": 15182,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 3974,
+        "margin_pct": 26.1757,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 4321,
+        "rep_votes": 9762,
+        "other_votes": 0,
+        "total_votes": 14083,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 5441,
+        "margin_pct": 38.6352,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 2559,
+        "rep_votes": 4920,
+        "other_votes": 0,
+        "total_votes": 7479,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 2361,
+        "margin_pct": 31.5684,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 4570,
+        "rep_votes": 10714,
+        "other_votes": 1,
+        "total_votes": 15285,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6144,
+        "margin_pct": 40.1963,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 5233,
+        "rep_votes": 8765,
+        "other_votes": 0,
+        "total_votes": 13998,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 3532,
+        "margin_pct": 25.2322,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 3655,
+        "rep_votes": 12146,
+        "other_votes": 0,
+        "total_votes": 15801,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 8491,
+        "margin_pct": 53.7371,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 5154,
+        "rep_votes": 8204,
+        "other_votes": 0,
+        "total_votes": 13358,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 3050,
+        "margin_pct": 22.8328,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "14": {
+        "dem_votes": 3843,
+        "rep_votes": 11057,
+        "other_votes": 1,
+        "total_votes": 14901,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 7214,
+        "margin_pct": 48.4129,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 3903,
+        "rep_votes": 10491,
+        "other_votes": 1,
+        "total_votes": 14395,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6588,
+        "margin_pct": 45.7659,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "16": {
+        "dem_votes": 3288,
+        "rep_votes": 10008,
+        "other_votes": 0,
+        "total_votes": 13296,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6720,
+        "margin_pct": 50.5415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "17": {
+        "dem_votes": 4962,
+        "rep_votes": 7379,
+        "other_votes": 3,
+        "total_votes": 12344,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 2417,
+        "margin_pct": 19.5804,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 3350,
+        "rep_votes": 10629,
+        "other_votes": 2,
+        "total_votes": 13981,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 7279,
+        "margin_pct": 52.0635,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 4844,
+        "rep_votes": 10469,
+        "other_votes": 1,
+        "total_votes": 15314,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 5625,
+        "margin_pct": 36.7311,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 5742,
+        "rep_votes": 6631,
+        "other_votes": 0,
+        "total_votes": 12373,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 889,
+        "margin_pct": 7.185,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 2833,
+        "rep_votes": 13775,
+        "other_votes": 0,
+        "total_votes": 16608,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 10942,
+        "margin_pct": 65.8839,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 3746,
+        "rep_votes": 10687,
+        "other_votes": 0,
+        "total_votes": 14433,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6941,
+        "margin_pct": 48.0912,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 3845,
+        "rep_votes": 10298,
+        "other_votes": 0,
+        "total_votes": 14143,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6453,
+        "margin_pct": 45.6268,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 3507,
+        "rep_votes": 12237,
+        "other_votes": 0,
+        "total_votes": 15744,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 8730,
+        "margin_pct": 55.4497,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 4913,
+        "rep_votes": 7373,
+        "other_votes": 8,
+        "total_votes": 12294,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 2460,
+        "margin_pct": 20.0098,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 3359,
+        "rep_votes": 7978,
+        "other_votes": 0,
+        "total_votes": 11337,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 4619,
+        "margin_pct": 40.7427,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "27": {
+        "dem_votes": 4208,
+        "rep_votes": 8320,
+        "other_votes": 6,
+        "total_votes": 12534,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 4112,
+        "margin_pct": 32.8068,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "28": {
+        "dem_votes": 6514,
+        "rep_votes": 8070,
+        "other_votes": 0,
+        "total_votes": 14584,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 1556,
+        "margin_pct": 10.6692,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "29": {
+        "dem_votes": 8351,
+        "rep_votes": 10536,
+        "other_votes": 0,
+        "total_votes": 18887,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 2185,
+        "margin_pct": 11.5688,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "30": {
+        "dem_votes": 7562,
+        "rep_votes": 2646,
+        "other_votes": 0,
+        "total_votes": 10208,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -4916,
+        "margin_pct": -48.1583,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "31": {
+        "dem_votes": 10033,
+        "rep_votes": 9816,
+        "other_votes": 0,
+        "total_votes": 19849,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -217,
+        "margin_pct": -1.0933,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "32": {
+        "dem_votes": 12052,
+        "rep_votes": 7833,
+        "other_votes": 0,
+        "total_votes": 19885,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -4219,
+        "margin_pct": -21.217,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "33": {
+        "dem_votes": 9058,
+        "rep_votes": 10808,
+        "other_votes": 2,
+        "total_votes": 19868,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 1750,
+        "margin_pct": 8.8081,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "34": {
+        "dem_votes": 15720,
+        "rep_votes": 7870,
+        "other_votes": 0,
+        "total_votes": 23590,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -7850,
+        "margin_pct": -33.2768,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "35": {
+        "dem_votes": 5445,
+        "rep_votes": 4491,
+        "other_votes": 0,
+        "total_votes": 9936,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -954,
+        "margin_pct": -9.6014,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "36": {
+        "dem_votes": 9295,
+        "rep_votes": 12055,
+        "other_votes": 0,
+        "total_votes": 21350,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 2760,
+        "margin_pct": 12.9274,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "37": {
+        "dem_votes": 5755,
+        "rep_votes": 7340,
+        "other_votes": 0,
+        "total_votes": 13095,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 1585,
+        "margin_pct": 12.1039,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "38": {
+        "dem_votes": 6563,
+        "rep_votes": 6314,
+        "other_votes": 0,
+        "total_votes": 12877,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -249,
+        "margin_pct": -1.9337,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "39": {
+        "dem_votes": 6170,
+        "rep_votes": 8132,
+        "other_votes": 1,
+        "total_votes": 14303,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 1962,
+        "margin_pct": 13.7174,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "40": {
+        "dem_votes": 7045,
+        "rep_votes": 1963,
+        "other_votes": 0,
+        "total_votes": 9008,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -5082,
+        "margin_pct": -56.4165,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 16669,
+        "rep_votes": 5643,
+        "other_votes": 0,
+        "total_votes": 22312,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -11026,
+        "margin_pct": -49.4174,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "42": {
+        "dem_votes": 9654,
+        "rep_votes": 1268,
+        "other_votes": 0,
+        "total_votes": 10922,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -8386,
+        "margin_pct": -76.7808,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "43": {
+        "dem_votes": 8975,
+        "rep_votes": 1464,
+        "other_votes": 0,
+        "total_votes": 10439,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -7511,
+        "margin_pct": -71.9513,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "44": {
+        "dem_votes": 8528,
+        "rep_votes": 3198,
+        "other_votes": 0,
+        "total_votes": 11726,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -5330,
+        "margin_pct": -45.4545,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 9884,
+        "rep_votes": 10615,
+        "other_votes": 7,
+        "total_votes": 20506,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 731,
+        "margin_pct": 3.5648,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 9173,
+        "rep_votes": 7296,
+        "other_votes": 0,
+        "total_votes": 16469,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -1877,
+        "margin_pct": -11.3972,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "47": {
+        "dem_votes": 4449,
+        "rep_votes": 11551,
+        "other_votes": 2,
+        "total_votes": 16002,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 7102,
+        "margin_pct": 44.382,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "48": {
+        "dem_votes": 11502,
+        "rep_votes": 11534,
+        "other_votes": 0,
+        "total_votes": 23036,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 32,
+        "margin_pct": 0.1389,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 3725,
+        "rep_votes": 9881,
+        "other_votes": 2,
+        "total_votes": 13608,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6156,
+        "margin_pct": 45.2381,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 5787,
+        "rep_votes": 11205,
+        "other_votes": 1,
+        "total_votes": 16993,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 5418,
+        "margin_pct": 31.8837,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 4356,
+        "rep_votes": 10533,
+        "other_votes": 3,
+        "total_votes": 14892,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6177,
+        "margin_pct": 41.4786,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "52": {
+        "dem_votes": 2727,
+        "rep_votes": 11712,
+        "other_votes": 0,
+        "total_votes": 14439,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 8985,
+        "margin_pct": 62.2273,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 4580,
+        "rep_votes": 12531,
+        "other_votes": 1,
+        "total_votes": 17112,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 7951,
+        "margin_pct": 46.4645,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "54": {
+        "dem_votes": 4772,
+        "rep_votes": 10700,
+        "other_votes": 2,
+        "total_votes": 15474,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 5928,
+        "margin_pct": 38.3094,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "55": {
+        "dem_votes": 4676,
+        "rep_votes": 11451,
+        "other_votes": 0,
+        "total_votes": 16127,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6775,
+        "margin_pct": 42.0103,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "56": {
+        "dem_votes": 7866,
+        "rep_votes": 10680,
+        "other_votes": 1,
+        "total_votes": 18547,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 2814,
+        "margin_pct": 15.1723,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 8779,
+        "rep_votes": 7394,
+        "other_votes": 3,
+        "total_votes": 16176,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -1385,
+        "margin_pct": -8.5621,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "58": {
+        "dem_votes": 5927,
+        "rep_votes": 10845,
+        "other_votes": 6,
+        "total_votes": 16778,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 4918,
+        "margin_pct": 29.3122,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 7044,
+        "rep_votes": 10970,
+        "other_votes": 2,
+        "total_votes": 18016,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 3926,
+        "margin_pct": 21.7917,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "60": {
+        "dem_votes": 5632,
+        "rep_votes": 11088,
+        "other_votes": 2,
+        "total_votes": 16722,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 5456,
+        "margin_pct": 32.6277,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "61": {
+        "dem_votes": 3450,
+        "rep_votes": 11535,
+        "other_votes": 5,
+        "total_votes": 14990,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 8085,
+        "margin_pct": 53.936,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "62": {
+        "dem_votes": 6292,
+        "rep_votes": 9901,
+        "other_votes": 3,
+        "total_votes": 16196,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 3609,
+        "margin_pct": 22.2833,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "63": {
+        "dem_votes": 5219,
+        "rep_votes": 7626,
+        "other_votes": 0,
+        "total_votes": 12845,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 2407,
+        "margin_pct": 18.7388,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "64": {
+        "dem_votes": 5083,
+        "rep_votes": 8447,
+        "other_votes": 0,
+        "total_votes": 13530,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 3364,
+        "margin_pct": 24.8633,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "65": {
+        "dem_votes": 6141,
+        "rep_votes": 6571,
+        "other_votes": 0,
+        "total_votes": 12712,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 430,
+        "margin_pct": 3.3826,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "66": {
+        "dem_votes": 4942,
+        "rep_votes": 11163,
+        "other_votes": 6,
+        "total_votes": 16111,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6221,
+        "margin_pct": 38.6134,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "67": {
+        "dem_votes": 7080,
+        "rep_votes": 6772,
+        "other_votes": 2,
+        "total_votes": 13854,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -308,
+        "margin_pct": -2.2232,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "68": {
+        "dem_votes": 7037,
+        "rep_votes": 12019,
+        "other_votes": 1,
+        "total_votes": 19057,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 4982,
+        "margin_pct": 26.1426,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "69": {
+        "dem_votes": 4125,
+        "rep_votes": 6223,
+        "other_votes": 0,
+        "total_votes": 10348,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 2098,
+        "margin_pct": 20.2744,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "70": {
+        "dem_votes": 5008,
+        "rep_votes": 11665,
+        "other_votes": 5,
+        "total_votes": 16678,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6657,
+        "margin_pct": 39.9149,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "71": {
+        "dem_votes": 3205,
+        "rep_votes": 9383,
+        "other_votes": 0,
+        "total_votes": 12588,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6178,
+        "margin_pct": 49.0785,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "72": {
+        "dem_votes": 4507,
+        "rep_votes": 9833,
+        "other_votes": 8,
+        "total_votes": 14348,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 5326,
+        "margin_pct": 37.1202,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "73": {
+        "dem_votes": 5940,
+        "rep_votes": 9773,
+        "other_votes": 4,
+        "total_votes": 15717,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 3833,
+        "margin_pct": 24.3876,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "74": {
+        "dem_votes": 4917,
+        "rep_votes": 10565,
+        "other_votes": 2,
+        "total_votes": 15484,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 5648,
+        "margin_pct": 36.4764,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "75": {
+        "dem_votes": 8131,
+        "rep_votes": 3989,
+        "other_votes": 3,
+        "total_votes": 12123,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -4142,
+        "margin_pct": -34.1665,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "76": {
+        "dem_votes": 9972,
+        "rep_votes": 5341,
+        "other_votes": 3,
+        "total_votes": 15316,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -4631,
+        "margin_pct": -30.2364,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "77": {
+        "dem_votes": 9225,
+        "rep_votes": 2863,
+        "other_votes": 10,
+        "total_votes": 12098,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -6362,
+        "margin_pct": -52.5872,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "78": {
+        "dem_votes": 3613,
+        "rep_votes": 11086,
+        "other_votes": 0,
+        "total_votes": 14699,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 7473,
+        "margin_pct": 50.8402,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 8711,
+        "rep_votes": 4767,
+        "other_votes": 4,
+        "total_votes": 13482,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -3944,
+        "margin_pct": -29.2538,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "80": {
+        "dem_votes": 3137,
+        "rep_votes": 10712,
+        "other_votes": 1,
+        "total_votes": 13850,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 7575,
+        "margin_pct": 54.6931,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "81": {
+        "dem_votes": 4907,
+        "rep_votes": 9295,
+        "other_votes": 0,
+        "total_votes": 14202,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 4388,
+        "margin_pct": 30.8971,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "82": {
+        "dem_votes": 2086,
+        "rep_votes": 9598,
+        "other_votes": 0,
+        "total_votes": 11684,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 7512,
+        "margin_pct": 64.2931,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "83": {
+        "dem_votes": 2328,
+        "rep_votes": 12930,
+        "other_votes": 0,
+        "total_votes": 15258,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 10602,
+        "margin_pct": 69.4849,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "84": {
+        "dem_votes": 3809,
+        "rep_votes": 8964,
+        "other_votes": 0,
+        "total_votes": 12773,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 5155,
+        "margin_pct": 40.3586,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "85": {
+        "dem_votes": 2946,
+        "rep_votes": 11385,
+        "other_votes": 0,
+        "total_votes": 14331,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 8439,
+        "margin_pct": 58.8863,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "86": {
+        "dem_votes": 1991,
+        "rep_votes": 8808,
+        "other_votes": 4,
+        "total_votes": 10803,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6817,
+        "margin_pct": 63.1028,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "87": {
+        "dem_votes": 2338,
+        "rep_votes": 9783,
+        "other_votes": 0,
+        "total_votes": 12121,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 7445,
+        "margin_pct": 61.4223,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "88": {
+        "dem_votes": 8227,
+        "rep_votes": 8413,
+        "other_votes": 8,
+        "total_votes": 16648,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 186,
+        "margin_pct": 1.1173,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "89": {
+        "dem_votes": 3151,
+        "rep_votes": 10865,
+        "other_votes": 0,
+        "total_votes": 14016,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 7714,
+        "margin_pct": 55.0371,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "90": {
+        "dem_votes": 1893,
+        "rep_votes": 10435,
+        "other_votes": 1,
+        "total_votes": 12329,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 8542,
+        "margin_pct": 69.2838,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 4354,
+        "rep_votes": 8642,
+        "other_votes": 0,
+        "total_votes": 12996,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 4288,
+        "margin_pct": 32.9948,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "92": {
+        "dem_votes": 4347,
+        "rep_votes": 10789,
+        "other_votes": 0,
+        "total_votes": 15136,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6442,
+        "margin_pct": 42.5608,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "93": {
+        "dem_votes": 8439,
+        "rep_votes": 6132,
+        "other_votes": 4,
+        "total_votes": 14575,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": -2307,
+        "margin_pct": -15.8285,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "94": {
+        "dem_votes": 3420,
+        "rep_votes": 9345,
+        "other_votes": 0,
+        "total_votes": 12765,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 5925,
+        "margin_pct": 46.416,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "95": {
+        "dem_votes": 4884,
+        "rep_votes": 9512,
+        "other_votes": 2,
+        "total_votes": 14398,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 4628,
+        "margin_pct": 32.1434,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "96": {
+        "dem_votes": 3523,
+        "rep_votes": 10433,
+        "other_votes": 1,
+        "total_votes": 13957,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6910,
+        "margin_pct": 49.5092,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "97": {
+        "dem_votes": 2094,
+        "rep_votes": 9009,
+        "other_votes": 0,
+        "total_votes": 11103,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6915,
+        "margin_pct": 62.2805,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "98": {
+        "dem_votes": 4806,
+        "rep_votes": 10861,
+        "other_votes": 0,
+        "total_votes": 15667,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 6055,
+        "margin_pct": 38.6481,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "99": {
+        "dem_votes": 4965,
+        "rep_votes": 8535,
+        "other_votes": 1,
+        "total_votes": 13501,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 3570,
+        "margin_pct": 26.4425,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "100": {
+        "dem_votes": 4407,
+        "rep_votes": 8906,
+        "other_votes": 0,
+        "total_votes": 13313,
+        "dem_candidate": "Charles Booker",
+        "rep_candidate": "Rand Paul",
+        "margin": 4499,
+        "margin_pct": 33.794,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

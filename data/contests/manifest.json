@@ -214,37 +214,37 @@
       "year": 2019,
       "contest_type": "agriculture_commissioner",
       "file": "agriculture_commissioner_2019.json",
-      "rows": 3514
+      "rows": 3807
     },
     {
       "year": 2019,
       "contest_type": "attorney_general",
       "file": "attorney_general_2019.json",
-      "rows": 3514
+      "rows": 3807
     },
     {
       "year": 2019,
       "contest_type": "auditor",
       "file": "auditor_2019.json",
-      "rows": 3514
+      "rows": 3807
     },
     {
       "year": 2019,
       "contest_type": "governor",
       "file": "governor_2019.json",
-      "rows": 3514
+      "rows": 3807
     },
     {
       "year": 2019,
       "contest_type": "secretary_of_state",
       "file": "secretary_of_state_2019.json",
-      "rows": 3514
+      "rows": 3807
     },
     {
       "year": 2019,
       "contest_type": "treasurer",
       "file": "treasurer_2019.json",
-      "rows": 3514
+      "rows": 3807
     },
     {
       "year": 2020,
@@ -257,6 +257,12 @@
       "contest_type": "us_senate",
       "file": "us_senate_2020.json",
       "rows": 3693
+    },
+    {
+      "year": 2022,
+      "contest_type": "us_senate",
+      "file": "us_senate_2022.json",
+      "rows": 3683
     },
     {
       "year": 2023,

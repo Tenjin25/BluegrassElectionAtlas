@@ -3,23 +3,28 @@
   "scope": "state_house",
   "contest_type": "governor",
   "meta": {
-    "source": "data/atlas/mapped_results.json",
+    "source": "data/openelections-data-ky",
+    "source_status": "OpenElections precinct compilation",
     "office": "Governor",
-    "match_coverage_pct": 92.61,
     "district_lines_year": 2022,
+    "match_coverage_pct": 92.21,
+    "matched_two_party_votes": 1303657,
+    "source_two_party_votes": 1413797,
+    "unmatched_precinct_keys": 380,
+    "counties_with_precinct_results": 120,
     "district_lines_label": "2022 lines"
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 4207,
-        "rep_votes": 7951,
-        "other_votes": 0,
-        "total_votes": 12158,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": 3744,
-        "margin_pct": 30.7945,
+        "dem_votes": 4697,
+        "rep_votes": 9232,
+        "other_votes": 216,
+        "total_votes": 14145,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 4535,
+        "margin_pct": 32.0608,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -28,12 +33,12 @@
       "2": {
         "dem_votes": 5032,
         "rep_votes": 9912,
-        "other_votes": 0,
-        "total_votes": 14944,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 358,
+        "total_votes": 15302,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 4880,
-        "margin_pct": 32.6552,
+        "margin_pct": 31.8913,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -42,12 +47,12 @@
       "3": {
         "dem_votes": 3419,
         "rep_votes": 5715,
-        "other_votes": 0,
-        "total_votes": 9134,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 134,
+        "total_votes": 9268,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 2296,
-        "margin_pct": 25.1369,
+        "margin_pct": 24.7734,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -56,12 +61,12 @@
       "4": {
         "dem_votes": 5152,
         "rep_votes": 7756,
-        "other_votes": 0,
-        "total_votes": 12908,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 298,
+        "total_votes": 13206,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 2604,
-        "margin_pct": 20.1735,
+        "margin_pct": 19.7183,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -70,12 +75,12 @@
       "5": {
         "dem_votes": 5630,
         "rep_votes": 7531,
-        "other_votes": 0,
-        "total_votes": 13161,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 275,
+        "total_votes": 13436,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 1901,
-        "margin_pct": 14.4442,
+        "margin_pct": 14.1486,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -84,12 +89,12 @@
       "6": {
         "dem_votes": 6265,
         "rep_votes": 9738,
-        "other_votes": 0,
-        "total_votes": 16003,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 334,
+        "total_votes": 16337,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 3473,
-        "margin_pct": 21.7022,
+        "margin_pct": 21.2585,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -98,12 +103,12 @@
       "7": {
         "dem_votes": 7307,
         "rep_votes": 7357,
-        "other_votes": 0,
-        "total_votes": 14664,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 336,
+        "total_votes": 15000,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 50,
-        "margin_pct": 0.341,
+        "margin_pct": 0.3333,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -112,12 +117,12 @@
       "8": {
         "dem_votes": 5062,
         "rep_votes": 7271,
-        "other_votes": 0,
-        "total_votes": 12333,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 239,
+        "total_votes": 12572,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 2209,
-        "margin_pct": 17.9113,
+        "margin_pct": 17.5708,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -126,12 +131,12 @@
       "9": {
         "dem_votes": 2719,
         "rep_votes": 3586,
-        "other_votes": 0,
-        "total_votes": 6305,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 135,
+        "total_votes": 6440,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 867,
-        "margin_pct": 13.751,
+        "margin_pct": 13.4627,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -140,12 +145,12 @@
       "10": {
         "dem_votes": 5952,
         "rep_votes": 8054,
-        "other_votes": 0,
-        "total_votes": 14006,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 348,
+        "total_votes": 14354,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 2102,
-        "margin_pct": 15.0079,
+        "margin_pct": 14.644,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -154,26 +159,26 @@
       "11": {
         "dem_votes": 1255,
         "rep_votes": 1747,
-        "other_votes": 0,
-        "total_votes": 3002,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 68,
+        "total_votes": 3070,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 492,
-        "margin_pct": 16.3891,
+        "margin_pct": 16.0261,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "12": {
-        "dem_votes": 3601,
-        "rep_votes": 6126,
-        "other_votes": 0,
-        "total_votes": 9727,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": 2525,
-        "margin_pct": 25.9587,
+        "dem_votes": 5314,
+        "rep_votes": 8503,
+        "other_votes": 337,
+        "total_votes": 14154,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 3189,
+        "margin_pct": 22.5307,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -182,12 +187,12 @@
       "13": {
         "dem_votes": 6477,
         "rep_votes": 6804,
-        "other_votes": 0,
-        "total_votes": 13281,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 343,
+        "total_votes": 13624,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 327,
-        "margin_pct": 2.4622,
+        "margin_pct": 2.4002,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -196,12 +201,12 @@
       "14": {
         "dem_votes": 6144,
         "rep_votes": 7894,
-        "other_votes": 0,
-        "total_votes": 14038,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 440,
+        "total_votes": 14478,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 1750,
-        "margin_pct": 12.4662,
+        "margin_pct": 12.0873,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -210,12 +215,12 @@
       "15": {
         "dem_votes": 4809,
         "rep_votes": 6795,
-        "other_votes": 0,
-        "total_votes": 11604,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 224,
+        "total_votes": 11828,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 1986,
-        "margin_pct": 17.1148,
+        "margin_pct": 16.7907,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -224,12 +229,12 @@
       "16": {
         "dem_votes": 4119,
         "rep_votes": 6868,
-        "other_votes": 0,
-        "total_votes": 10987,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 278,
+        "total_votes": 11265,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 2749,
-        "margin_pct": 25.0205,
+        "margin_pct": 24.403,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -238,12 +243,12 @@
       "17": {
         "dem_votes": 3138,
         "rep_votes": 3705,
-        "other_votes": 0,
-        "total_votes": 6843,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 110,
+        "total_votes": 6953,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 567,
-        "margin_pct": 8.2858,
+        "margin_pct": 8.1548,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -252,26 +257,26 @@
       "18": {
         "dem_votes": 4685,
         "rep_votes": 8420,
-        "other_votes": 0,
-        "total_votes": 13105,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 345,
+        "total_votes": 13450,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 3735,
-        "margin_pct": 28.5006,
+        "margin_pct": 27.7695,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "19": {
-        "dem_votes": 2984,
-        "rep_votes": 3854,
-        "other_votes": 0,
-        "total_votes": 6838,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": 870,
-        "margin_pct": 12.723,
+        "dem_votes": 4294,
+        "rep_votes": 6022,
+        "other_votes": 177,
+        "total_votes": 10493,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 1728,
+        "margin_pct": 16.4681,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -280,26 +285,26 @@
       "20": {
         "dem_votes": 1969,
         "rep_votes": 2228,
-        "other_votes": 0,
-        "total_votes": 4197,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 55,
+        "total_votes": 4252,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 259,
-        "margin_pct": 6.1711,
+        "margin_pct": 6.0913,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "21": {
-        "dem_votes": 2801,
-        "rep_votes": 7559,
-        "other_votes": 0,
-        "total_votes": 10360,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": 4758,
-        "margin_pct": 45.9266,
+        "dem_votes": 4214,
+        "rep_votes": 9744,
+        "other_votes": 284,
+        "total_votes": 14242,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 5530,
+        "margin_pct": 38.8288,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -308,12 +313,12 @@
       "22": {
         "dem_votes": 4614,
         "rep_votes": 7101,
-        "other_votes": 0,
-        "total_votes": 11715,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 216,
+        "total_votes": 11931,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 2487,
-        "margin_pct": 21.2292,
+        "margin_pct": 20.8449,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -322,12 +327,12 @@
       "23": {
         "dem_votes": 5080,
         "rep_votes": 7430,
-        "other_votes": 0,
-        "total_votes": 12510,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 246,
+        "total_votes": 12756,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 2350,
-        "margin_pct": 18.785,
+        "margin_pct": 18.4227,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -336,12 +341,12 @@
       "24": {
         "dem_votes": 4490,
         "rep_votes": 8253,
-        "other_votes": 0,
-        "total_votes": 12743,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 290,
+        "total_votes": 13033,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 3763,
-        "margin_pct": 29.5299,
+        "margin_pct": 28.8729,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -350,12 +355,12 @@
       "25": {
         "dem_votes": 6189,
         "rep_votes": 5989,
-        "other_votes": 0,
-        "total_votes": 12178,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 260,
+        "total_votes": 12438,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -200,
-        "margin_pct": -1.6423,
+        "margin_pct": -1.608,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -364,12 +369,12 @@
       "26": {
         "dem_votes": 4938,
         "rep_votes": 6200,
-        "other_votes": 0,
-        "total_votes": 11138,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 299,
+        "total_votes": 11437,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 1262,
-        "margin_pct": 11.3306,
+        "margin_pct": 11.0344,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -378,12 +383,12 @@
       "27": {
         "dem_votes": 5603,
         "rep_votes": 5883,
-        "other_votes": 0,
-        "total_votes": 11486,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 312,
+        "total_votes": 11798,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 280,
-        "margin_pct": 2.4378,
+        "margin_pct": 2.3733,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -392,12 +397,12 @@
       "28": {
         "dem_votes": 8908,
         "rep_votes": 5798,
-        "other_votes": 0,
-        "total_votes": 14706,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 337,
+        "total_votes": 15043,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -3110,
-        "margin_pct": -21.1478,
+        "margin_pct": -20.6741,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -406,12 +411,12 @@
       "29": {
         "dem_votes": 9048,
         "rep_votes": 7621,
-        "other_votes": 0,
-        "total_votes": 16669,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 279,
+        "total_votes": 16948,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -1427,
-        "margin_pct": -8.5608,
+        "margin_pct": -8.4199,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -420,12 +425,12 @@
       "30": {
         "dem_votes": 9667,
         "rep_votes": 2145,
-        "other_votes": 0,
-        "total_votes": 11812,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 149,
+        "total_votes": 11961,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -7522,
-        "margin_pct": -63.681,
+        "margin_pct": -62.8877,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -434,12 +439,12 @@
       "31": {
         "dem_votes": 10750,
         "rep_votes": 7720,
-        "other_votes": 0,
-        "total_votes": 18470,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 298,
+        "total_votes": 18768,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -3030,
-        "margin_pct": -16.405,
+        "margin_pct": -16.1445,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -448,26 +453,26 @@
       "32": {
         "dem_votes": 12871,
         "rep_votes": 6217,
-        "other_votes": 0,
-        "total_votes": 19088,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 305,
+        "total_votes": 19393,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -6654,
-        "margin_pct": -34.8596,
+        "margin_pct": -34.3113,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
         }
       },
       "33": {
-        "dem_votes": 7384,
-        "rep_votes": 6152,
-        "other_votes": 0,
-        "total_votes": 13536,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": -1232,
-        "margin_pct": -9.1017,
+        "dem_votes": 9683,
+        "rep_votes": 8846,
+        "other_votes": 278,
+        "total_votes": 18807,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": -837,
+        "margin_pct": -4.4505,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -476,12 +481,12 @@
       "34": {
         "dem_votes": 16301,
         "rep_votes": 6443,
-        "other_votes": 0,
-        "total_votes": 22744,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 281,
+        "total_votes": 23025,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -9858,
-        "margin_pct": -43.3433,
+        "margin_pct": -42.8143,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -490,12 +495,12 @@
       "35": {
         "dem_votes": 6976,
         "rep_votes": 3445,
-        "other_votes": 0,
-        "total_votes": 10421,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 192,
+        "total_votes": 10613,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -3531,
-        "margin_pct": -33.8835,
+        "margin_pct": -33.2705,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -504,12 +509,12 @@
       "36": {
         "dem_votes": 8868,
         "rep_votes": 9089,
-        "other_votes": 0,
-        "total_votes": 17957,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 262,
+        "total_votes": 18219,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 221,
-        "margin_pct": 1.2307,
+        "margin_pct": 1.213,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -518,12 +523,12 @@
       "37": {
         "dem_votes": 7557,
         "rep_votes": 5345,
-        "other_votes": 0,
-        "total_votes": 12902,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 329,
+        "total_votes": 13231,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -2212,
-        "margin_pct": -17.1446,
+        "margin_pct": -16.7183,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -532,12 +537,12 @@
       "38": {
         "dem_votes": 8484,
         "rep_votes": 4749,
-        "other_votes": 0,
-        "total_votes": 13233,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 245,
+        "total_votes": 13478,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -3735,
-        "margin_pct": -28.2249,
+        "margin_pct": -27.7118,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -546,12 +551,12 @@
       "39": {
         "dem_votes": 7956,
         "rep_votes": 7027,
-        "other_votes": 0,
-        "total_votes": 14983,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 264,
+        "total_votes": 15247,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -929,
-        "margin_pct": -6.2004,
+        "margin_pct": -6.093,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -560,12 +565,12 @@
       "40": {
         "dem_votes": 8974,
         "rep_votes": 1491,
-        "other_votes": 0,
-        "total_votes": 10465,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 184,
+        "total_votes": 10649,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -7483,
-        "margin_pct": -71.505,
+        "margin_pct": -70.2695,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -574,12 +579,12 @@
       "41": {
         "dem_votes": 17670,
         "rep_votes": 4616,
-        "other_votes": 0,
-        "total_votes": 22286,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 287,
+        "total_votes": 22573,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -13054,
-        "margin_pct": -58.5749,
+        "margin_pct": -57.8302,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -588,12 +593,12 @@
       "42": {
         "dem_votes": 11600,
         "rep_votes": 966,
-        "other_votes": 0,
-        "total_votes": 12566,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 124,
+        "total_votes": 12690,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -10634,
-        "margin_pct": -84.6252,
+        "margin_pct": -83.7983,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -602,12 +607,12 @@
       "43": {
         "dem_votes": 10756,
         "rep_votes": 1208,
-        "other_votes": 0,
-        "total_votes": 11964,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 120,
+        "total_votes": 12084,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -9548,
-        "margin_pct": -79.8061,
+        "margin_pct": -79.0136,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -616,12 +621,12 @@
       "44": {
         "dem_votes": 11060,
         "rep_votes": 2267,
-        "other_votes": 0,
-        "total_votes": 13327,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 177,
+        "total_votes": 13504,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -8793,
-        "margin_pct": -65.9788,
+        "margin_pct": -65.114,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -630,12 +635,12 @@
       "45": {
         "dem_votes": 10691,
         "rep_votes": 9105,
-        "other_votes": 0,
-        "total_votes": 19796,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 301,
+        "total_votes": 20097,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -1586,
-        "margin_pct": -8.0117,
+        "margin_pct": -7.8917,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -644,12 +649,12 @@
       "46": {
         "dem_votes": 10778,
         "rep_votes": 5815,
-        "other_votes": 0,
-        "total_votes": 16593,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 312,
+        "total_votes": 16905,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -4963,
-        "margin_pct": -29.9102,
+        "margin_pct": -29.3582,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -658,26 +663,26 @@
       "47": {
         "dem_votes": 5703,
         "rep_votes": 7865,
-        "other_votes": 0,
-        "total_votes": 13568,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 304,
+        "total_votes": 13872,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 2162,
-        "margin_pct": 15.9346,
+        "margin_pct": 15.5854,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "48": {
-        "dem_votes": 9635,
-        "rep_votes": 7790,
-        "other_votes": 0,
-        "total_votes": 17425,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": -1845,
-        "margin_pct": -10.5882,
+        "dem_votes": 11188,
+        "rep_votes": 9270,
+        "other_votes": 242,
+        "total_votes": 20700,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": -1918,
+        "margin_pct": -9.2657,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -686,12 +691,12 @@
       "49": {
         "dem_votes": 6021,
         "rep_votes": 7759,
-        "other_votes": 0,
-        "total_votes": 13780,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 376,
+        "total_votes": 14156,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 1738,
-        "margin_pct": 12.6125,
+        "margin_pct": 12.2775,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -700,40 +705,54 @@
       "50": {
         "dem_votes": 7081,
         "rep_votes": 7219,
-        "other_votes": 0,
-        "total_votes": 14300,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 321,
+        "total_votes": 14621,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 138,
-        "margin_pct": 0.965,
+        "margin_pct": 0.9438,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "51": {
-        "dem_votes": 2985,
-        "rep_votes": 2700,
-        "other_votes": 0,
-        "total_votes": 5685,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": -285,
-        "margin_pct": -5.0132,
-        "winner": "DEM",
+        "dem_votes": 5936,
+        "rep_votes": 7604,
+        "other_votes": 263,
+        "total_votes": 13803,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 1668,
+        "margin_pct": 12.0843,
+        "winner": "REP",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#cb181d"
         }
       },
       "52": {
         "dem_votes": 4129,
         "rep_votes": 8642,
-        "other_votes": 0,
-        "total_votes": 12771,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 273,
+        "total_votes": 13044,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 4513,
-        "margin_pct": 35.3379,
+        "margin_pct": 34.5983,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 6398,
+        "rep_votes": 9662,
+        "other_votes": 377,
+        "total_votes": 16437,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 3264,
+        "margin_pct": 19.8576,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -742,40 +761,54 @@
       "54": {
         "dem_votes": 5980,
         "rep_votes": 8233,
-        "other_votes": 0,
-        "total_votes": 14213,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 255,
+        "total_votes": 14468,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 2253,
-        "margin_pct": 15.8517,
+        "margin_pct": 15.5723,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "55": {
-        "dem_votes": 3092,
-        "rep_votes": 4058,
-        "other_votes": 0,
-        "total_votes": 7150,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": 966,
-        "margin_pct": 13.5105,
+        "dem_votes": 6484,
+        "rep_votes": 8548,
+        "other_votes": 296,
+        "total_votes": 15328,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 2064,
+        "margin_pct": 13.4656,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "56": {
-        "dem_votes": 7050,
-        "rep_votes": 6949,
-        "other_votes": 0,
-        "total_votes": 13999,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": -101,
-        "margin_pct": -0.7215,
+        "dem_votes": 8926,
+        "rep_votes": 8465,
+        "other_votes": 347,
+        "total_votes": 17738,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": -461,
+        "margin_pct": -2.5989,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "57": {
+        "dem_votes": 3893,
+        "rep_votes": 2925,
+        "other_votes": 162,
+        "total_votes": 6980,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": -968,
+        "margin_pct": -13.8682,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -784,12 +817,26 @@
       "58": {
         "dem_votes": 6823,
         "rep_votes": 8115,
-        "other_votes": 0,
-        "total_votes": 14938,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 327,
+        "total_votes": 15265,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 1292,
-        "margin_pct": 8.6491,
+        "margin_pct": 8.4638,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 7703,
+        "rep_votes": 8755,
+        "other_votes": 355,
+        "total_votes": 16813,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 1052,
+        "margin_pct": 6.2571,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -798,12 +845,12 @@
       "60": {
         "dem_votes": 6005,
         "rep_votes": 7808,
-        "other_votes": 0,
-        "total_votes": 13813,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 290,
+        "total_votes": 14103,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 1803,
-        "margin_pct": 13.0529,
+        "margin_pct": 12.7845,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -812,12 +859,12 @@
       "61": {
         "dem_votes": 4266,
         "rep_votes": 7342,
-        "other_votes": 0,
-        "total_votes": 11608,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 291,
+        "total_votes": 11899,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 3076,
-        "margin_pct": 26.499,
+        "margin_pct": 25.8509,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -826,12 +873,12 @@
       "62": {
         "dem_votes": 7255,
         "rep_votes": 7520,
-        "other_votes": 0,
-        "total_votes": 14775,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 362,
+        "total_votes": 15137,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 265,
-        "margin_pct": 1.7936,
+        "margin_pct": 1.7507,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -840,12 +887,12 @@
       "63": {
         "dem_votes": 6257,
         "rep_votes": 6674,
-        "other_votes": 0,
-        "total_votes": 12931,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 263,
+        "total_votes": 13194,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 417,
-        "margin_pct": 3.2248,
+        "margin_pct": 3.1605,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -854,12 +901,12 @@
       "64": {
         "dem_votes": 6495,
         "rep_votes": 6481,
-        "other_votes": 0,
-        "total_votes": 12976,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 314,
+        "total_votes": 13290,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -14,
-        "margin_pct": -0.1079,
+        "margin_pct": -0.1053,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -868,12 +915,12 @@
       "65": {
         "dem_votes": 7010,
         "rep_votes": 5562,
-        "other_votes": 0,
-        "total_votes": 12572,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 244,
+        "total_votes": 12816,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -1448,
-        "margin_pct": -11.5177,
+        "margin_pct": -11.2984,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -882,12 +929,12 @@
       "66": {
         "dem_votes": 5737,
         "rep_votes": 8028,
-        "other_votes": 0,
-        "total_votes": 13765,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 350,
+        "total_votes": 14115,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 2291,
-        "margin_pct": 16.6437,
+        "margin_pct": 16.231,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -896,12 +943,12 @@
       "67": {
         "dem_votes": 7214,
         "rep_votes": 4675,
-        "other_votes": 0,
-        "total_votes": 11889,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 244,
+        "total_votes": 12133,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -2539,
-        "margin_pct": -21.3559,
+        "margin_pct": -20.9264,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -910,12 +957,12 @@
       "68": {
         "dem_votes": 7665,
         "rep_votes": 7956,
-        "other_votes": 0,
-        "total_votes": 15621,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 329,
+        "total_votes": 15950,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 291,
-        "margin_pct": 1.8629,
+        "margin_pct": 1.8245,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -924,26 +971,26 @@
       "69": {
         "dem_votes": 5579,
         "rep_votes": 5320,
-        "other_votes": 0,
-        "total_votes": 10899,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 301,
+        "total_votes": 11200,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -259,
-        "margin_pct": -2.3764,
+        "margin_pct": -2.3125,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
         }
       },
       "70": {
-        "dem_votes": 293,
-        "rep_votes": 408,
-        "other_votes": 0,
-        "total_votes": 701,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": 115,
-        "margin_pct": 16.4051,
+        "dem_votes": 5812,
+        "rep_votes": 7391,
+        "other_votes": 336,
+        "total_votes": 13539,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 1579,
+        "margin_pct": 11.6626,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -952,26 +999,26 @@
       "71": {
         "dem_votes": 4834,
         "rep_votes": 8143,
-        "other_votes": 0,
-        "total_votes": 12977,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 290,
+        "total_votes": 13267,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 3309,
-        "margin_pct": 25.499,
+        "margin_pct": 24.9416,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "72": {
-        "dem_votes": 4839,
-        "rep_votes": 5958,
-        "other_votes": 0,
-        "total_votes": 10797,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": 1119,
-        "margin_pct": 10.364,
+        "dem_votes": 5881,
+        "rep_votes": 7016,
+        "other_votes": 235,
+        "total_votes": 13132,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 1135,
+        "margin_pct": 8.643,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -980,12 +1027,12 @@
       "73": {
         "dem_votes": 7077,
         "rep_votes": 7709,
-        "other_votes": 0,
-        "total_votes": 14786,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 272,
+        "total_votes": 15058,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 632,
-        "margin_pct": 4.2743,
+        "margin_pct": 4.1971,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -994,12 +1041,12 @@
       "74": {
         "dem_votes": 6293,
         "rep_votes": 7141,
-        "other_votes": 0,
-        "total_votes": 13434,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 251,
+        "total_votes": 13685,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 848,
-        "margin_pct": 6.3123,
+        "margin_pct": 6.1966,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1008,12 +1055,12 @@
       "75": {
         "dem_votes": 8884,
         "rep_votes": 3489,
-        "other_votes": 0,
-        "total_votes": 12373,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 227,
+        "total_votes": 12600,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -5395,
-        "margin_pct": -43.603,
+        "margin_pct": -42.8175,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1022,12 +1069,12 @@
       "76": {
         "dem_votes": 10868,
         "rep_votes": 4532,
-        "other_votes": 0,
-        "total_votes": 15400,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 250,
+        "total_votes": 15650,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -6336,
-        "margin_pct": -41.1429,
+        "margin_pct": -40.4856,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1036,12 +1083,12 @@
       "77": {
         "dem_votes": 9977,
         "rep_votes": 2264,
-        "other_votes": 0,
-        "total_votes": 12241,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 180,
+        "total_votes": 12421,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -7713,
-        "margin_pct": -63.0096,
+        "margin_pct": -62.0964,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1050,12 +1097,12 @@
       "78": {
         "dem_votes": 4789,
         "rep_votes": 7850,
-        "other_votes": 0,
-        "total_votes": 12639,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 306,
+        "total_votes": 12945,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 3061,
-        "margin_pct": 24.2187,
+        "margin_pct": 23.6462,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1064,12 +1111,12 @@
       "79": {
         "dem_votes": 9747,
         "rep_votes": 4120,
-        "other_votes": 0,
-        "total_votes": 13867,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 179,
+        "total_votes": 14046,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -5627,
-        "margin_pct": -40.5784,
+        "margin_pct": -40.0612,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1078,12 +1125,12 @@
       "80": {
         "dem_votes": 4409,
         "rep_votes": 8112,
-        "other_votes": 0,
-        "total_votes": 12521,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 276,
+        "total_votes": 12797,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 3703,
-        "margin_pct": 29.5743,
+        "margin_pct": 28.9365,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1092,12 +1139,12 @@
       "81": {
         "dem_votes": 7252,
         "rep_votes": 7822,
-        "other_votes": 0,
-        "total_votes": 15074,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 337,
+        "total_votes": 15411,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 570,
-        "margin_pct": 3.7813,
+        "margin_pct": 3.6987,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1106,26 +1153,26 @@
       "82": {
         "dem_votes": 3320,
         "rep_votes": 7552,
-        "other_votes": 0,
-        "total_votes": 10872,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 245,
+        "total_votes": 11117,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 4232,
-        "margin_pct": 38.9257,
+        "margin_pct": 38.0678,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "83": {
-        "dem_votes": 1894,
-        "rep_votes": 5634,
-        "other_votes": 0,
-        "total_votes": 7528,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": 3740,
-        "margin_pct": 49.6812,
+        "dem_votes": 3358,
+        "rep_votes": 9689,
+        "other_votes": 225,
+        "total_votes": 13272,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": 6331,
+        "margin_pct": 47.7019,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1134,12 +1181,12 @@
       "84": {
         "dem_votes": 4845,
         "rep_votes": 5451,
-        "other_votes": 0,
-        "total_votes": 10296,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 160,
+        "total_votes": 10456,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 606,
-        "margin_pct": 5.8858,
+        "margin_pct": 5.7957,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1148,12 +1195,12 @@
       "85": {
         "dem_votes": 3972,
         "rep_votes": 9635,
-        "other_votes": 0,
-        "total_votes": 13607,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 307,
+        "total_votes": 13914,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 5663,
-        "margin_pct": 41.6183,
+        "margin_pct": 40.7,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1162,12 +1209,12 @@
       "86": {
         "dem_votes": 3314,
         "rep_votes": 7234,
-        "other_votes": 0,
-        "total_votes": 10548,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 245,
+        "total_votes": 10793,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 3920,
-        "margin_pct": 37.1634,
+        "margin_pct": 36.3198,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1176,12 +1223,12 @@
       "87": {
         "dem_votes": 1286,
         "rep_votes": 2874,
-        "other_votes": 0,
-        "total_votes": 4160,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 86,
+        "total_votes": 4246,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 1588,
-        "margin_pct": 38.1731,
+        "margin_pct": 37.3999,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1190,12 +1237,12 @@
       "88": {
         "dem_votes": 8891,
         "rep_votes": 6567,
-        "other_votes": 0,
-        "total_votes": 15458,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 266,
+        "total_votes": 15724,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -2324,
-        "margin_pct": -15.0343,
+        "margin_pct": -14.78,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1204,12 +1251,12 @@
       "89": {
         "dem_votes": 2931,
         "rep_votes": 6945,
-        "other_votes": 0,
-        "total_votes": 9876,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 213,
+        "total_votes": 10089,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 4014,
-        "margin_pct": 40.644,
+        "margin_pct": 39.7859,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1218,12 +1265,12 @@
       "90": {
         "dem_votes": 3150,
         "rep_votes": 8470,
-        "other_votes": 0,
-        "total_votes": 11620,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 244,
+        "total_votes": 11864,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 5320,
-        "margin_pct": 45.7831,
+        "margin_pct": 44.8415,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1232,12 +1279,12 @@
       "91": {
         "dem_votes": 6243,
         "rep_votes": 6411,
-        "other_votes": 0,
-        "total_votes": 12654,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 311,
+        "total_votes": 12965,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 168,
-        "margin_pct": 1.3276,
+        "margin_pct": 1.2958,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1246,12 +1293,12 @@
       "92": {
         "dem_votes": 6017,
         "rep_votes": 6594,
-        "other_votes": 0,
-        "total_votes": 12611,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 331,
+        "total_votes": 12942,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 577,
-        "margin_pct": 4.5754,
+        "margin_pct": 4.4584,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1260,12 +1307,12 @@
       "93": {
         "dem_votes": 9410,
         "rep_votes": 5264,
-        "other_votes": 0,
-        "total_votes": 14674,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 262,
+        "total_votes": 14936,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -4146,
-        "margin_pct": -28.2541,
+        "margin_pct": -27.7584,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1274,12 +1321,12 @@
       "94": {
         "dem_votes": 5150,
         "rep_votes": 6920,
-        "other_votes": 0,
-        "total_votes": 12070,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 314,
+        "total_votes": 12384,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 1770,
-        "margin_pct": 14.6645,
+        "margin_pct": 14.2926,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1288,40 +1335,40 @@
       "95": {
         "dem_votes": 6838,
         "rep_votes": 6348,
-        "other_votes": 0,
-        "total_votes": 13186,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 350,
+        "total_votes": 13536,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -490,
-        "margin_pct": -3.7161,
+        "margin_pct": -3.62,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
         }
       },
       "96": {
-        "dem_votes": 850,
-        "rep_votes": 932,
-        "other_votes": 0,
-        "total_votes": 1782,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
-        "margin": 82,
-        "margin_pct": 4.6016,
-        "winner": "REP",
+        "dem_votes": 4364,
+        "rep_votes": 4193,
+        "other_votes": 270,
+        "total_votes": 8827,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
+        "margin": -171,
+        "margin_pct": -1.9372,
+        "winner": "DEM",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#6baed6"
         }
       },
       "97": {
         "dem_votes": 3840,
         "rep_votes": 6908,
-        "other_votes": 0,
-        "total_votes": 10748,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 319,
+        "total_votes": 11067,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 3068,
-        "margin_pct": 28.5448,
+        "margin_pct": 27.7221,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1330,12 +1377,12 @@
       "98": {
         "dem_votes": 5954,
         "rep_votes": 6578,
-        "other_votes": 0,
-        "total_votes": 12532,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 318,
+        "total_votes": 12850,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 624,
-        "margin_pct": 4.9793,
+        "margin_pct": 4.856,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1344,12 +1391,12 @@
       "99": {
         "dem_votes": 1039,
         "rep_votes": 706,
-        "other_votes": 0,
-        "total_votes": 1745,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 40,
+        "total_votes": 1785,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": -333,
-        "margin_pct": -19.0831,
+        "margin_pct": -18.6555,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
@@ -1358,12 +1405,12 @@
       "100": {
         "dem_votes": 5282,
         "rep_votes": 5710,
-        "other_votes": 0,
-        "total_votes": 10992,
-        "dem_candidate": "Multiple candidates",
-        "rep_candidate": "Multiple candidates",
+        "other_votes": 251,
+        "total_votes": 11243,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Matt Bevin",
         "margin": 428,
-        "margin_pct": 3.8937,
+        "margin_pct": 3.8068,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"

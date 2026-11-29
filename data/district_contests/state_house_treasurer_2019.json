@@ -7,24 +7,24 @@
     "source_status": "OpenElections precinct compilation",
     "office": "State Treasurer",
     "district_lines_year": 2022,
-    "match_coverage_pct": 92.64,
-    "matched_two_party_votes": 1194455,
-    "source_two_party_votes": 1289282,
-    "unmatched_precinct_keys": 336,
-    "counties_with_precinct_results": 104,
+    "match_coverage_pct": 92.24,
+    "matched_two_party_votes": 1300787,
+    "source_two_party_votes": 1410254,
+    "unmatched_precinct_keys": 380,
+    "counties_with_precinct_results": 120,
     "district_lines_label": "2022 lines"
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 3379,
-        "rep_votes": 8779,
+        "dem_votes": 3805,
+        "rep_votes": 10110,
         "other_votes": 0,
-        "total_votes": 12158,
+        "total_votes": 13915,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 5400,
-        "margin_pct": 44.4152,
+        "margin": 6305,
+        "margin_pct": 45.3108,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -171,14 +171,14 @@
         }
       },
       "12": {
-        "dem_votes": 3010,
-        "rep_votes": 6684,
+        "dem_votes": 4421,
+        "rep_votes": 9311,
         "other_votes": 0,
-        "total_votes": 9694,
+        "total_votes": 13732,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 3674,
-        "margin_pct": 37.8997,
+        "margin": 4890,
+        "margin_pct": 35.6103,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -269,14 +269,14 @@
         }
       },
       "19": {
-        "dem_votes": 2118,
-        "rep_votes": 4704,
+        "dem_votes": 2949,
+        "rep_votes": 7324,
         "other_votes": 0,
-        "total_votes": 6822,
+        "total_votes": 10273,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 2586,
-        "margin_pct": 37.9068,
+        "margin": 4375,
+        "margin_pct": 42.5874,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -297,14 +297,14 @@
         }
       },
       "21": {
-        "dem_votes": 1695,
-        "rep_votes": 8506,
+        "dem_votes": 2735,
+        "rep_votes": 10892,
         "other_votes": 0,
-        "total_votes": 10201,
+        "total_votes": 13627,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 6811,
-        "margin_pct": 66.768,
+        "margin": 8157,
+        "margin_pct": 59.8591,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -465,14 +465,14 @@
         }
       },
       "33": {
-        "dem_votes": 5802,
-        "rep_votes": 7570,
+        "dem_votes": 7462,
+        "rep_votes": 10916,
         "other_votes": 0,
-        "total_votes": 13372,
+        "total_votes": 18378,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 1768,
-        "margin_pct": 13.2217,
+        "margin": 3454,
+        "margin_pct": 18.7942,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -675,14 +675,14 @@
         }
       },
       "48": {
-        "dem_votes": 7531,
-        "rep_votes": 9692,
+        "dem_votes": 8675,
+        "rep_votes": 11600,
         "other_votes": 0,
-        "total_votes": 17223,
+        "total_votes": 20275,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 2161,
-        "margin_pct": 12.5472,
+        "margin": 2925,
+        "margin_pct": 14.4266,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -717,14 +717,14 @@
         }
       },
       "51": {
-        "dem_votes": 2233,
-        "rep_votes": 3354,
+        "dem_votes": 4216,
+        "rep_votes": 9228,
         "other_votes": 0,
-        "total_votes": 5587,
+        "total_votes": 13444,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 1121,
-        "margin_pct": 20.0644,
+        "margin": 5012,
+        "margin_pct": 37.2806,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -739,6 +739,20 @@
         "rep_candidate": "Allison Ball",
         "margin": 7556,
         "margin_pct": 59.5429,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 4510,
+        "rep_votes": 11609,
+        "other_votes": 0,
+        "total_votes": 16119,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Allison Ball",
+        "margin": 7099,
+        "margin_pct": 44.0412,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -759,28 +773,42 @@
         }
       },
       "55": {
-        "dem_votes": 2248,
-        "rep_votes": 4877,
+        "dem_votes": 4566,
+        "rep_votes": 10441,
         "other_votes": 0,
-        "total_votes": 7125,
+        "total_votes": 15007,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 2629,
-        "margin_pct": 36.8982,
+        "margin": 5875,
+        "margin_pct": 39.1484,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
         }
       },
       "56": {
-        "dem_votes": 5120,
-        "rep_votes": 8912,
+        "dem_votes": 6499,
+        "rep_votes": 10919,
         "other_votes": 0,
-        "total_votes": 14032,
+        "total_votes": 17418,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 3792,
-        "margin_pct": 27.0239,
+        "margin": 4420,
+        "margin_pct": 25.376,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 2850,
+        "rep_votes": 3992,
+        "other_votes": 0,
+        "total_votes": 6842,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Allison Ball",
+        "margin": 1142,
+        "margin_pct": 16.691,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -795,6 +823,20 @@
         "rep_candidate": "Allison Ball",
         "margin": 4708,
         "margin_pct": 31.416,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 5681,
+        "rep_votes": 10838,
+        "other_votes": 0,
+        "total_votes": 16519,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Allison Ball",
+        "margin": 5157,
+        "margin_pct": 31.2186,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -941,14 +983,14 @@
         }
       },
       "70": {
-        "dem_votes": 255,
-        "rep_votes": 453,
+        "dem_votes": 4448,
+        "rep_votes": 8805,
         "other_votes": 0,
-        "total_votes": 708,
+        "total_votes": 13253,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 198,
-        "margin_pct": 27.9661,
+        "margin": 4357,
+        "margin_pct": 32.8756,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -969,14 +1011,14 @@
         }
       },
       "72": {
-        "dem_votes": 3491,
-        "rep_votes": 7322,
+        "dem_votes": 4246,
+        "rep_votes": 8632,
         "other_votes": 0,
-        "total_votes": 10813,
+        "total_votes": 12878,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 3831,
-        "margin_pct": 35.4296,
+        "margin": 4386,
+        "margin_pct": 34.0581,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1123,14 +1165,14 @@
         }
       },
       "83": {
-        "dem_votes": 1091,
-        "rep_votes": 6429,
+        "dem_votes": 2013,
+        "rep_votes": 11045,
         "other_votes": 0,
-        "total_votes": 7520,
+        "total_votes": 13058,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 5338,
-        "margin_pct": 70.984,
+        "margin": 9032,
+        "margin_pct": 69.1683,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1305,14 +1347,14 @@
         }
       },
       "96": {
-        "dem_votes": 712,
-        "rep_votes": 1087,
+        "dem_votes": 3454,
+        "rep_votes": 5194,
         "other_votes": 0,
-        "total_votes": 1799,
+        "total_votes": 8648,
         "dem_candidate": "Michael Bowman",
         "rep_candidate": "Allison Ball",
-        "margin": 375,
-        "margin_pct": 20.8449,
+        "margin": 1740,
+        "margin_pct": 20.1203,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"

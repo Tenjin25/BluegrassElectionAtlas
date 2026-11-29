@@ -591,7 +591,7 @@
     <meta name="copyright" content="© 2026 Shamar Does Elections. All Rights Reserved.">
     <!-- Watermark: SDE Creator Attribution | Created by Shamar Davis | Copyright 2026 Shamar Does Elections -->
     <meta property="og:title" content="Kentucky Election Atlas (2010-2024)">
-    <meta property="og:description" content="Interactive visualization of Kentucky election trends from 2000 to 2024, with county, precinct, and district views.">
+    <meta property="og:description" content="Interactive visualization of Kentucky election trends from 2010 to 2024, with county, precinct, and district views.">
     <meta property="og:image" content="preview.png">
     <meta name="twitter:card" content="summary_large_image">
     <link href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" rel="stylesheet">
@@ -678,7 +678,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const contestKey = contestSelect && contestSelect.value;
         if (contestKey) {
           // Palette changes must bypass the same-selection fast path so every
-          // active Mapbox paint expression is rebuilt with the new colors.
+          // active map paint expression is rebuilt with the new colors.
           applyContest(contestKey, { force: true });
         }
         try { updateFiltersActiveChip(); } catch (_) {}
@@ -1900,7 +1900,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-11-26-senate-cd-reconcile-v1';
+    const DATA_CACHE_BUSTER = '2026-11-28-ky-2019-2022-rebuild-v2';
     const APP_BUILD_ID = '2026-11-26-senate-cd-reconcile-v1';
 
     function withCacheBuster(path) {
@@ -2146,7 +2146,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     const map = new maplibregl.Map({
       container: 'map',
-      style: 'https://tiles.openfreemap.org/styles/bright',
+      style: 'https://tiles.openfreemap.org/styles/positron',
       center: CONFIG.center,
       zoom: CONFIG.zoom,
       preserveDrawingBuffer: true
@@ -13067,7 +13067,7 @@ document.addEventListener('DOMContentLoaded', function() {
          if (map.getLayer(`${type}-fill`)) {
            map.removeLayer(`${type}-fill`);
            // Reset the county paint cache when removing county-fill. The new
-           // Mapbox layer comes back with base paint, even if the cached
+           // Map layer comes back with base paint, even if the cached
            // expression object is identical to the previous one.
            if (type === "county") lastCountyFillExpr = null;
          }
@@ -19387,7 +19387,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const districtNumText = String(districtNum);
       const paddedDistrictNum = districtNumText.padStart(2, '0');
       const formattedDistrictLabel = scope === 'congressional'
-        ? `NC-${paddedDistrictNum}`
+        ? `KY-${paddedDistrictNum}`
         : `${districtLabel}-${paddedDistrictNum}`;
       const panelDistrictLabel = scope === 'state_house'
         ? 'State House District'
@@ -27769,7 +27769,7 @@ document.addEventListener('DOMContentLoaded', function() {
       // Paint counties by default; when precinct overlay is enabled, reduce county opacity
       // so precinct fills/dots remain visually primary.
       if (map.getLayer('county-fill')) {
-        // Always repaint after layer switches. Removed/re-added Mapbox layers do
+        // Always repaint after layer switches. Removed/re-added map layers do
         // not retain paint from the old layer instance, while lastCountyFillExpr
         // may still point at the same cached expression.
         try {
