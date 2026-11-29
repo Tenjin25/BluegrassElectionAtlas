@@ -12061,7 +12061,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function formatContestDropdownLabel(label) {
-      return String(label || '').replace(/^NC\s+/i, '');
+      return String(label || '').replace(/^(?:NC|Kentucky)\s+/i, '');
     }
 
     function populateContestSelectFromElectionJSON(electionData) {
