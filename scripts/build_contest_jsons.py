@@ -343,6 +343,8 @@ def main():
     build_2024_president_counties()
     from recover_2024_house_president import main as recover_2024_house_president
     recover_2024_house_president()
+    from recover_2023_house_41 import main as recover_2023_house_41
+    recover_2023_house_41()
     from build_2022_senate import main as build_2022_senate
     build_2022_senate()
     from normalize_ticket_labels import main as normalize_ticket_labels

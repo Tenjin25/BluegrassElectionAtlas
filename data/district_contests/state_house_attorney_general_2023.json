@@ -58,7 +58,16 @@
       ],
       "source_overages": {}
     },
-    "note": "Certified county residuals are assigned to districts only where the whole county lies in one 2022 district; split-county residuals remain unassigned. Precinct rows remain partial."
+    "note": "HD-41 uses complete 2023 Jefferson precinct returns that reconcile to certified county totals. Other split-county district overlays retain partial coverage.",
+    "recovered_districts": {
+      "41": {
+        "county": "JEFFERSON",
+        "precincts": 51,
+        "votes_source": "data/openelections-data-ky/2023/General/20231107__ky__general_jefferson__precinct.csv",
+        "district_source": "data/openelections-data-ky/2024/20241105__ky__general__precinct.csv",
+        "2023_registration_source_url": "https://elect.ky.gov/Resources/Documents/voterstatsprecinct-Nov%20General%202023.pdf#page=84"
+      }
+    }
   },
   "general": {
     "results": {
@@ -617,6 +626,20 @@
         "rep_candidate": "Russell Coleman",
         "margin": -2277,
         "margin_pct": -59.0968,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 15497,
+        "rep_votes": 4848,
+        "other_votes": 0,
+        "total_votes": 20345,
+        "dem_candidate": "Pamela Stevenson",
+        "rep_candidate": "Russell Coleman",
+        "margin": -10649,
+        "margin_pct": -52.3421,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"

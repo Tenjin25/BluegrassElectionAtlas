@@ -18,7 +18,7 @@
       "WOLFE"
     ],
     "county_totals_source": "data/2023-general/certified_governor_counties.csv",
-    "note": "Certified county residuals are assigned to districts only where the whole county lies in one 2022 district; split-county residuals remain unassigned. Precinct rows remain partial.",
+    "note": "HD-41 uses complete 2023 Jefferson precinct returns that reconcile to certified county totals. Other split-county district overlays retain partial coverage.",
     "district_lines_label": "2022 lines",
     "county_reconciliation": {
       "method": "certified county residual assigned only to counties wholly inside one 2022 district",
@@ -88,6 +88,15 @@
         "WARREN"
       ],
       "source_overages": {}
+    },
+    "recovered_districts": {
+      "41": {
+        "county": "JEFFERSON",
+        "precincts": 51,
+        "votes_source": "data/openelections-data-ky/2023/General/20231107__ky__general_jefferson__precinct.csv",
+        "district_source": "data/openelections-data-ky/2024/20241105__ky__general__precinct.csv",
+        "2023_registration_source_url": "https://elect.ky.gov/Resources/Documents/voterstatsprecinct-Nov%20General%202023.pdf#page=84"
+      }
     }
   },
   "general": {
@@ -647,6 +656,20 @@
         "rep_candidate": "Daniel Cameron",
         "margin": -2765,
         "margin_pct": -71.0249,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 17106,
+        "rep_votes": 3576,
+        "other_votes": 0,
+        "total_votes": 20682,
+        "dem_candidate": "Andy Beshear",
+        "rep_candidate": "Daniel Cameron",
+        "margin": -13530,
+        "margin_pct": -65.4192,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"

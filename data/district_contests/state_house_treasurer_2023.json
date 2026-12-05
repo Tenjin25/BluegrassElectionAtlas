@@ -92,7 +92,16 @@
       ],
       "source_overages": {}
     },
-    "note": "Certified county residuals are assigned to districts only where the whole county lies in one 2022 district; split-county residuals remain unassigned. Precinct rows remain partial."
+    "note": "HD-41 uses complete 2023 Jefferson precinct returns that reconcile to certified county totals. Other split-county district overlays retain partial coverage.",
+    "recovered_districts": {
+      "41": {
+        "county": "JEFFERSON",
+        "precincts": 51,
+        "votes_source": "data/openelections-data-ky/2023/General/20231107__ky__general_jefferson__precinct.csv",
+        "district_source": "data/openelections-data-ky/2024/20241105__ky__general__precinct.csv",
+        "2023_registration_source_url": "https://elect.ky.gov/Resources/Documents/voterstatsprecinct-Nov%20General%202023.pdf#page=84"
+      }
+    }
   },
   "general": {
     "results": {
@@ -651,6 +660,20 @@
         "rep_candidate": "Mark H. Metcalf",
         "margin": -2352,
         "margin_pct": -61.4741,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 15508,
+        "rep_votes": 4570,
+        "other_votes": 1,
+        "total_votes": 20079,
+        "dem_candidate": "Michael Bowman",
+        "rep_candidate": "Mark H. Metcalf",
+        "margin": -10938,
+        "margin_pct": -54.4748,
         "winner": "DEM",
         "competitiveness": {
           "color": "#6baed6"
