@@ -22,7 +22,7 @@
         "margin_pct": 18.466,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "2": {
@@ -36,7 +36,7 @@
         "margin_pct": 17.9145,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "3": {
@@ -50,7 +50,7 @@
         "margin_pct": -22.8544,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "4": {
@@ -92,7 +92,7 @@
         "margin_pct": 2.5095,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#fcae91"
         }
       }
     }

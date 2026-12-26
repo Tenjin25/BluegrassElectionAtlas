@@ -27,7 +27,7 @@
         "margin_pct": 7.65,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#f7634b"
         }
       },
       "2": {
@@ -41,7 +41,7 @@
         "margin_pct": 8.4359,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#f7634b"
         }
       },
       "3": {
@@ -55,7 +55,7 @@
         "margin_pct": 6.2745,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#f7634b"
         }
       },
       "5": {
@@ -69,7 +69,7 @@
         "margin_pct": 7.4323,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#f7634b"
         }
       },
       "6": {
@@ -83,7 +83,7 @@
         "margin_pct": 1.5867,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#fcae91"
         }
       },
       "7": {
@@ -97,7 +97,7 @@
         "margin_pct": -6.0554,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#5b9fd0"
         }
       },
       "8": {
@@ -111,7 +111,7 @@
         "margin_pct": 5.9963,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#f7634b"
         }
       },
       "9": {
@@ -125,7 +125,7 @@
         "margin_pct": 2.9861,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#fcae91"
         }
       },
       "10": {
@@ -139,7 +139,7 @@
         "margin_pct": -14.8427,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "11": {
@@ -153,7 +153,7 @@
         "margin_pct": -14.7986,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "12": {
@@ -167,7 +167,7 @@
         "margin_pct": -12.1812,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "13": {
@@ -181,7 +181,7 @@
         "margin_pct": -1.8594,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#9ecae1"
         }
       },
       "14": {
@@ -195,7 +195,7 @@
         "margin_pct": -6.1015,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#5b9fd0"
         }
       },
       "15": {
@@ -209,7 +209,7 @@
         "margin_pct": -10.8974,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "16": {
@@ -223,7 +223,7 @@
         "margin_pct": -0.6561,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#c7ddf0"
         }
       },
       "17": {
@@ -237,7 +237,7 @@
         "margin_pct": 10.4119,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "18": {
@@ -251,7 +251,7 @@
         "margin_pct": -0.2042,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#f7f7f7"
         }
       },
       "19": {
@@ -265,7 +265,7 @@
         "margin_pct": 6.4571,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#f7634b"
         }
       },
       "20": {
@@ -279,7 +279,7 @@
         "margin_pct": 13.0878,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "21": {
@@ -293,7 +293,7 @@
         "margin_pct": 18.6977,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "22": {
@@ -307,7 +307,7 @@
         "margin_pct": 8.5231,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#f7634b"
         }
       },
       "23": {
@@ -321,7 +321,7 @@
         "margin_pct": -4.8077,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#9ecae1"
         }
       },
       "24": {
@@ -335,7 +335,7 @@
         "margin_pct": -9.6237,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#5b9fd0"
         }
       },
       "26": {
@@ -349,7 +349,7 @@
         "margin_pct": -4.3198,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#9ecae1"
         }
       },
       "27": {
@@ -363,7 +363,7 @@
         "margin_pct": -19.0393,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "28": {
@@ -377,7 +377,7 @@
         "margin_pct": -23.5883,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "29": {
@@ -391,7 +391,7 @@
         "margin_pct": -5.9145,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#5b9fd0"
         }
       },
       "30": {
@@ -405,7 +405,7 @@
         "margin_pct": -58.9444,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08306b"
         }
       },
       "31": {
@@ -419,7 +419,7 @@
         "margin_pct": -13.0848,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "32": {
@@ -433,7 +433,7 @@
         "margin_pct": -23.937,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "33": {
@@ -447,7 +447,7 @@
         "margin_pct": -0.0648,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#f7f7f7"
         }
       },
       "34": {
@@ -461,7 +461,7 @@
         "margin_pct": -35.1555,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08519c"
         }
       },
       "35": {
@@ -475,7 +475,7 @@
         "margin_pct": -28.9889,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "36": {
@@ -489,7 +489,7 @@
         "margin_pct": -16.5021,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "37": {
@@ -503,7 +503,7 @@
         "margin_pct": -17.1459,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "38": {
@@ -517,7 +517,7 @@
         "margin_pct": -26.3252,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "39": {
@@ -531,7 +531,7 @@
         "margin_pct": -0.2601,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#f7f7f7"
         }
       },
       "40": {
@@ -545,7 +545,7 @@
         "margin_pct": -60.9805,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08306b"
         }
       },
       "41": {
@@ -559,7 +559,7 @@
         "margin_pct": -49.0598,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08306b"
         }
       },
       "42": {
@@ -573,7 +573,7 @@
         "margin_pct": -75.8675,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08306b"
         }
       },
       "43": {
@@ -587,7 +587,7 @@
         "margin_pct": -77.0659,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08306b"
         }
       },
       "44": {
@@ -601,7 +601,7 @@
         "margin_pct": -61.2831,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08306b"
         }
       },
       "45": {
@@ -615,7 +615,7 @@
         "margin_pct": -1.4337,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#9ecae1"
         }
       },
       "46": {
@@ -629,7 +629,7 @@
         "margin_pct": -25.123,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "47": {
@@ -643,7 +643,7 @@
         "margin_pct": -23.5256,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "48": {
@@ -657,7 +657,7 @@
         "margin_pct": -2.2927,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#9ecae1"
         }
       },
       "49": {
@@ -671,7 +671,7 @@
         "margin_pct": -5.5226,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#5b9fd0"
         }
       },
       "50": {
@@ -685,7 +685,7 @@
         "margin_pct": -25.0198,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "51": {
@@ -699,7 +699,7 @@
         "margin_pct": -28.5528,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "52": {
@@ -713,7 +713,7 @@
         "margin_pct": 16.1658,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "53": {
@@ -727,7 +727,7 @@
         "margin_pct": -9.1644,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#5b9fd0"
         }
       },
       "55": {
@@ -741,7 +741,7 @@
         "margin_pct": -10.2036,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "56": {
@@ -755,7 +755,7 @@
         "margin_pct": -10.9565,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "57": {
@@ -769,7 +769,7 @@
         "margin_pct": -40.5027,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08306b"
         }
       },
       "58": {
@@ -783,7 +783,7 @@
         "margin_pct": -6.5444,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#5b9fd0"
         }
       },
       "59": {
@@ -797,7 +797,7 @@
         "margin_pct": 10.8452,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "60": {
@@ -825,7 +825,7 @@
         "margin_pct": 10.162,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "62": {
@@ -839,7 +839,7 @@
         "margin_pct": -9.5952,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#5b9fd0"
         }
       },
       "63": {
@@ -853,7 +853,7 @@
         "margin_pct": 16.7857,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "64": {
@@ -867,7 +867,7 @@
         "margin_pct": 13.7727,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "65": {
@@ -881,7 +881,7 @@
         "margin_pct": 3.8335,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#fcae91"
         }
       },
       "66": {
@@ -895,7 +895,7 @@
         "margin_pct": 34.3154,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#a50f15"
         }
       },
       "67": {
@@ -909,7 +909,7 @@
         "margin_pct": -22.1321,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "68": {
@@ -923,7 +923,7 @@
         "margin_pct": 11.46,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "69": {
@@ -937,7 +937,7 @@
         "margin_pct": 7.7215,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#f7634b"
         }
       },
       "70": {
@@ -951,7 +951,7 @@
         "margin_pct": -16.4435,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "71": {
@@ -965,7 +965,7 @@
         "margin_pct": 3.6213,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#fcae91"
         }
       },
       "72": {
@@ -979,7 +979,7 @@
         "margin_pct": -21.2414,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "73": {
@@ -993,7 +993,7 @@
         "margin_pct": -8.2225,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#5b9fd0"
         }
       },
       "74": {
@@ -1007,7 +1007,7 @@
         "margin_pct": -26.3672,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "75": {
@@ -1021,7 +1021,7 @@
         "margin_pct": -29.158,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "76": {
@@ -1035,7 +1035,7 @@
         "margin_pct": -34.3263,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08519c"
         }
       },
       "77": {
@@ -1049,7 +1049,7 @@
         "margin_pct": -54.4171,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08306b"
         }
       },
       "78": {
@@ -1063,7 +1063,7 @@
         "margin_pct": 11.8974,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "79": {
@@ -1077,7 +1077,7 @@
         "margin_pct": -29.6306,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "80": {
@@ -1091,7 +1091,7 @@
         "margin_pct": 11.6127,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "81": {
@@ -1105,7 +1105,7 @@
         "margin_pct": -3.8036,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#9ecae1"
         }
       },
       "82": {
@@ -1119,7 +1119,7 @@
         "margin_pct": 17.3393,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#e93a2d"
         }
       },
       "83": {
@@ -1147,7 +1147,7 @@
         "margin_pct": -16.9763,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "87": {
@@ -1161,7 +1161,7 @@
         "margin_pct": -10.1672,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "88": {
@@ -1175,7 +1175,7 @@
         "margin_pct": -4.5877,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#9ecae1"
         }
       },
       "89": {
@@ -1203,7 +1203,7 @@
         "margin_pct": 37.253,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#a50f15"
         }
       },
       "91": {
@@ -1217,7 +1217,7 @@
         "margin_pct": -14.5995,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "92": {
@@ -1231,7 +1231,7 @@
         "margin_pct": -18.1527,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "93": {
@@ -1245,7 +1245,7 @@
         "margin_pct": -14.0926,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "94": {
@@ -1259,7 +1259,7 @@
         "margin_pct": -16.7131,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "95": {
@@ -1273,7 +1273,7 @@
         "margin_pct": -9.8237,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#5b9fd0"
         }
       },
       "96": {
@@ -1287,7 +1287,7 @@
         "margin_pct": -29.1552,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "97": {
@@ -1301,7 +1301,7 @@
         "margin_pct": -2.4603,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#9ecae1"
         }
       },
       "98": {
@@ -1315,7 +1315,7 @@
         "margin_pct": -23.0256,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       },
       "99": {
@@ -1329,7 +1329,7 @@
         "margin_pct": -57.7381,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#08306b"
         }
       },
       "100": {
@@ -1343,7 +1343,7 @@
         "margin_pct": -20.6301,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#2876b5"
         }
       }
     }

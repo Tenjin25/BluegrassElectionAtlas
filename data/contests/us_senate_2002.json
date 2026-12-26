@@ -21,7 +21,7 @@
       "margin": 3609,
       "margin_pct": 62.0636,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "ALLEN": {
       "dem_votes": 1089,
@@ -33,7 +33,7 @@
       "margin": 2895,
       "margin_pct": 57.0668,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "ANDERSON": {
       "dem_votes": 1983,
@@ -57,7 +57,7 @@
       "margin": 535,
       "margin_pct": 18.1294,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "BARREN": {
       "dem_votes": 2441,
@@ -69,7 +69,7 @@
       "margin": 5134,
       "margin_pct": 51.258,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "BATH": {
       "dem_votes": 1564,
@@ -81,7 +81,7 @@
       "margin": 232,
       "margin_pct": 6.9048,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#f7634b"
     },
     "BELL": {
       "dem_votes": 2683,
@@ -93,7 +93,7 @@
       "margin": 2859,
       "margin_pct": 34.7599,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "BOONE": {
       "dem_votes": 4451,
@@ -105,7 +105,7 @@
       "margin": 12535,
       "margin_pct": 58.4737,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "BOURBON": {
       "dem_votes": 1723,
@@ -129,7 +129,7 @@
       "margin": 1843,
       "margin_pct": 13.9126,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "BOYLE": {
       "dem_votes": 3102,
@@ -141,7 +141,7 @@
       "margin": 2792,
       "margin_pct": 31.036,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "BRACKEN": {
       "dem_votes": 577,
@@ -153,7 +153,7 @@
       "margin": 1055,
       "margin_pct": 47.7592,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "BREATHITT": {
       "dem_votes": 2590,
@@ -165,7 +165,7 @@
       "margin": -773,
       "margin_pct": -17.5403,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     "BRECKINRIDGE": {
       "dem_votes": 1928,
@@ -177,7 +177,7 @@
       "margin": 2884,
       "margin_pct": 42.7893,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "BULLITT": {
       "dem_votes": 5111,
@@ -189,7 +189,7 @@
       "margin": 4939,
       "margin_pct": 32.577,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "BUTLER": {
       "dem_votes": 822,
@@ -201,7 +201,7 @@
       "margin": 2298,
       "margin_pct": 58.2953,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "CALDWELL": {
       "dem_votes": 1220,
@@ -213,7 +213,7 @@
       "margin": 1537,
       "margin_pct": 38.6472,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "CALLOWAY": {
       "dem_votes": 3002,
@@ -225,7 +225,7 @@
       "margin": 2775,
       "margin_pct": 31.6095,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "CAMPBELL": {
       "dem_votes": 6034,
@@ -237,7 +237,7 @@
       "margin": 9692,
       "margin_pct": 44.5404,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "CARLISLE": {
       "dem_votes": 606,
@@ -261,7 +261,7 @@
       "margin": 376,
       "margin_pct": 17.0136,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "CARTER": {
       "dem_votes": 2872,
@@ -273,7 +273,7 @@
       "margin": 1348,
       "margin_pct": 19.0073,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "CASEY": {
       "dem_votes": 763,
@@ -285,7 +285,7 @@
       "margin": 2589,
       "margin_pct": 62.9162,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "CHRISTIAN": {
       "dem_votes": 3508,
@@ -297,7 +297,7 @@
       "margin": 4468,
       "margin_pct": 38.9063,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "CLARK": {
       "dem_votes": 3270,
@@ -321,7 +321,7 @@
       "margin": 1644,
       "margin_pct": 36.9106,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "CLINTON": {
       "dem_votes": 713,
@@ -333,7 +333,7 @@
       "margin": 2342,
       "margin_pct": 62.155,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "CRITTENDEN": {
       "dem_votes": 896,
@@ -345,7 +345,7 @@
       "margin": 1240,
       "margin_pct": 40.8971,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "CUMBERLAND": {
       "dem_votes": 402,
@@ -357,7 +357,7 @@
       "margin": 1496,
       "margin_pct": 65.0435,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "DAVIESS": {
       "dem_votes": 8936,
@@ -369,7 +369,7 @@
       "margin": 8566,
       "margin_pct": 32.4003,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "EDMONSON": {
       "dem_votes": 932,
@@ -381,7 +381,7 @@
       "margin": 2064,
       "margin_pct": 52.5458,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "ELLIOTT": {
       "dem_votes": 1035,
@@ -393,7 +393,7 @@
       "margin": -332,
       "margin_pct": -19.1024,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     "ESTILL": {
       "dem_votes": 1520,
@@ -405,7 +405,7 @@
       "margin": 1438,
       "margin_pct": 32.1126,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "FAYETTE": {
       "dem_votes": 29281,
@@ -417,7 +417,7 @@
       "margin": 13582,
       "margin_pct": 18.8262,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "FLEMING": {
       "dem_votes": 1699,
@@ -429,7 +429,7 @@
       "margin": 1549,
       "margin_pct": 31.3119,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "FLOYD": {
       "dem_votes": 7012,
@@ -441,7 +441,7 @@
       "margin": -2378,
       "margin_pct": -20.419,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#2876b5"
     },
     "FRANKLIN": {
       "dem_votes": 7612,
@@ -453,7 +453,7 @@
       "margin": 625,
       "margin_pct": 3.9435,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#fcae91"
     },
     "FULTON": {
       "dem_votes": 651,
@@ -477,7 +477,7 @@
       "margin": 325,
       "margin_pct": 18.1058,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "GARRARD": {
       "dem_votes": 1161,
@@ -489,7 +489,7 @@
       "margin": 1925,
       "margin_pct": 45.3261,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "GRANT": {
       "dem_votes": 1274,
@@ -501,7 +501,7 @@
       "margin": 1470,
       "margin_pct": 36.5854,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "GRAVES": {
       "dem_votes": 3837,
@@ -525,7 +525,7 @@
       "margin": 3839,
       "margin_pct": 51.2071,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "GREEN": {
       "dem_votes": 843,
@@ -537,7 +537,7 @@
       "margin": 2498,
       "margin_pct": 59.7036,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "GREENUP": {
       "dem_votes": 4117,
@@ -549,7 +549,7 @@
       "margin": 1003,
       "margin_pct": 10.8585,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "HANCOCK": {
       "dem_votes": 1175,
@@ -573,7 +573,7 @@
       "margin": 7912,
       "margin_pct": 38.8109,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "HARLAN": {
       "dem_votes": 3207,
@@ -609,7 +609,7 @@
       "margin": 1798,
       "margin_pct": 39.8846,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "HENDERSON": {
       "dem_votes": 4690,
@@ -633,7 +633,7 @@
       "margin": 1363,
       "margin_pct": 31.529,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "HICKMAN": {
       "dem_votes": 583,
@@ -657,7 +657,7 @@
       "margin": 3824,
       "margin_pct": 33.6028,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "JACKSON": {
       "dem_votes": 380,
@@ -669,7 +669,7 @@
       "margin": 1502,
       "margin_pct": 66.4014,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "JEFFERSON": {
       "dem_votes": 93394,
@@ -681,7 +681,7 @@
       "margin": 43110,
       "margin_pct": 18.7518,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "JESSAMINE": {
       "dem_votes": 2988,
@@ -693,7 +693,7 @@
       "margin": 4006,
       "margin_pct": 40.1322,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "JOHNSON": {
       "dem_votes": 2292,
@@ -705,7 +705,7 @@
       "margin": 2590,
       "margin_pct": 36.1026,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "KENTON": {
       "dem_votes": 9555,
@@ -717,7 +717,7 @@
       "margin": 15697,
       "margin_pct": 45.0973,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "KNOTT": {
       "dem_votes": 4115,
@@ -729,7 +729,7 @@
       "margin": -2009,
       "margin_pct": -32.2938,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#08519c"
     },
     "KNOX": {
       "dem_votes": 2289,
@@ -741,7 +741,7 @@
       "margin": 4248,
       "margin_pct": 48.1305,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "LARUE": {
       "dem_votes": 1183,
@@ -753,7 +753,7 @@
       "margin": 1390,
       "margin_pct": 37.0075,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "LAUREL": {
       "dem_votes": 2631,
@@ -765,7 +765,7 @@
       "margin": 7391,
       "margin_pct": 58.413,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "LAWRENCE": {
       "dem_votes": 2017,
@@ -789,7 +789,7 @@
       "margin": 1095,
       "margin_pct": 40.7821,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "LESLIE": {
       "dem_votes": 956,
@@ -801,7 +801,7 @@
       "margin": 2399,
       "margin_pct": 55.6483,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "LETCHER": {
       "dem_votes": 3215,
@@ -813,7 +813,7 @@
       "margin": 816,
       "margin_pct": 11.2614,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "LEWIS": {
       "dem_votes": 724,
@@ -825,7 +825,7 @@
       "margin": 1757,
       "margin_pct": 54.8206,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "LINCOLN": {
       "dem_votes": 1879,
@@ -837,7 +837,7 @@
       "margin": 1884,
       "margin_pct": 33.3924,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "LIVINGSTON": {
       "dem_votes": 1151,
@@ -849,7 +849,7 @@
       "margin": 395,
       "margin_pct": 14.6459,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "LOGAN": {
       "dem_votes": 2177,
@@ -861,7 +861,7 @@
       "margin": 2396,
       "margin_pct": 35.4963,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "LYON": {
       "dem_votes": 956,
@@ -873,7 +873,7 @@
       "margin": 430,
       "margin_pct": 18.3604,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "MCCRACKEN": {
       "dem_votes": 5828,
@@ -885,7 +885,7 @@
       "margin": 6851,
       "margin_pct": 37.0184,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "MCCREARY": {
       "dem_votes": 799,
@@ -897,7 +897,7 @@
       "margin": 2016,
       "margin_pct": 55.7831,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "MCLEAN": {
       "dem_votes": 1185,
@@ -909,7 +909,7 @@
       "margin": 1075,
       "margin_pct": 31.2046,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "MADISON": {
       "dem_votes": 6051,
@@ -933,7 +933,7 @@
       "margin": 12,
       "margin_pct": 0.2435,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#f7f7f7"
     },
     "MARION": {
       "dem_votes": 2217,
@@ -945,7 +945,7 @@
       "margin": 977,
       "margin_pct": 18.0558,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "MARSHALL": {
       "dem_votes": 3599,
@@ -957,7 +957,7 @@
       "margin": 3220,
       "margin_pct": 30.908,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "MARTIN": {
       "dem_votes": 1258,
@@ -969,7 +969,7 @@
       "margin": 2270,
       "margin_pct": 47.43,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "MASON": {
       "dem_votes": 1284,
@@ -981,7 +981,7 @@
       "margin": 1215,
       "margin_pct": 32.1174,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "MEADE": {
       "dem_votes": 2518,
@@ -1005,7 +1005,7 @@
       "margin": 383,
       "margin_pct": 19.2366,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "MERCER": {
       "dem_votes": 2075,
@@ -1017,7 +1017,7 @@
       "margin": 2380,
       "margin_pct": 36.4472,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "METCALFE": {
       "dem_votes": 808,
@@ -1029,7 +1029,7 @@
       "margin": 1475,
       "margin_pct": 47.7192,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "MONROE": {
       "dem_votes": 607,
@@ -1041,7 +1041,7 @@
       "margin": 3268,
       "margin_pct": 72.9139,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "MONTGOMERY": {
       "dem_votes": 2073,
@@ -1065,7 +1065,7 @@
       "margin": 247,
       "margin_pct": 7.76,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#f7634b"
     },
     "MUHLENBERG": {
       "dem_votes": 4202,
@@ -1077,7 +1077,7 @@
       "margin": 1627,
       "margin_pct": 16.2197,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "NELSON": {
       "dem_votes": 3140,
@@ -1101,7 +1101,7 @@
       "margin": 272,
       "margin_pct": 17.6394,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "OHIO": {
       "dem_votes": 2171,
@@ -1113,7 +1113,7 @@
       "margin": 2646,
       "margin_pct": 37.8649,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "OLDHAM": {
       "dem_votes": 3893,
@@ -1125,7 +1125,7 @@
       "margin": 8468,
       "margin_pct": 52.0979,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "OWEN": {
       "dem_votes": 1092,
@@ -1137,7 +1137,7 @@
       "margin": 1058,
       "margin_pct": 32.6342,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "OWSLEY": {
       "dem_votes": 501,
@@ -1149,7 +1149,7 @@
       "margin": 1034,
       "margin_pct": 50.7859,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "PENDLETON": {
       "dem_votes": 995,
@@ -1161,7 +1161,7 @@
       "margin": 1543,
       "margin_pct": 43.6739,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "PERRY": {
       "dem_votes": 4526,
@@ -1173,7 +1173,7 @@
       "margin": 594,
       "margin_pct": 6.158,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#f7634b"
     },
     "PIKE": {
       "dem_votes": 9346,
@@ -1185,7 +1185,7 @@
       "margin": -792,
       "margin_pct": -4.4246,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#9ecae1"
     },
     "POWELL": {
       "dem_votes": 1862,
@@ -1197,7 +1197,7 @@
       "margin": -89,
       "margin_pct": -2.4484,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#9ecae1"
     },
     "PULASKI": {
       "dem_votes": 2645,
@@ -1209,7 +1209,7 @@
       "margin": 7131,
       "margin_pct": 57.4108,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "ROBERTSON": {
       "dem_votes": 272,
@@ -1233,7 +1233,7 @@
       "margin": 2368,
       "margin_pct": 63.3494,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "ROWAN": {
       "dem_votes": 2632,
@@ -1245,7 +1245,7 @@
       "margin": 266,
       "margin_pct": 4.8101,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#fcae91"
     },
     "RUSSELL": {
       "dem_votes": 1146,
@@ -1257,7 +1257,7 @@
       "margin": 3309,
       "margin_pct": 59.0787,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "SCOTT": {
       "dem_votes": 3159,
@@ -1281,7 +1281,7 @@
       "margin": 4424,
       "margin_pct": 41.2918,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "SIMPSON": {
       "dem_votes": 1297,
@@ -1293,7 +1293,7 @@
       "margin": 1623,
       "margin_pct": 38.4871,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "SPENCER": {
       "dem_votes": 1283,
@@ -1305,7 +1305,7 @@
       "margin": 1782,
       "margin_pct": 40.9844,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "TAYLOR": {
       "dem_votes": 1792,
@@ -1317,7 +1317,7 @@
       "margin": 3840,
       "margin_pct": 51.7241,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "TODD": {
       "dem_votes": 869,
@@ -1329,7 +1329,7 @@
       "margin": 1215,
       "margin_pct": 41.1446,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "TRIGG": {
       "dem_votes": 1284,
@@ -1341,7 +1341,7 @@
       "margin": 1376,
       "margin_pct": 34.8884,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     "TRIMBLE": {
       "dem_votes": 979,
@@ -1377,7 +1377,7 @@
       "margin": 11006,
       "margin_pct": 44.9445,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "WASHINGTON": {
       "dem_votes": 948,
@@ -1389,7 +1389,7 @@
       "margin": 1277,
       "margin_pct": 40.2458,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "WAYNE": {
       "dem_votes": 1424,
@@ -1401,7 +1401,7 @@
       "margin": 2103,
       "margin_pct": 42.4763,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "WEBSTER": {
       "dem_votes": 1453,
@@ -1413,7 +1413,7 @@
       "margin": 325,
       "margin_pct": 10.0588,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     "WHITLEY": {
       "dem_votes": 2108,
@@ -1425,7 +1425,7 @@
       "margin": 3860,
       "margin_pct": 47.7959,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     "WOLFE": {
       "dem_votes": 1297,
@@ -1437,7 +1437,7 @@
       "margin": -258,
       "margin_pct": -11.0445,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     "WOODFORD": {
       "dem_votes": 2356,
@@ -1465,7 +1465,7 @@
       "margin": 3609,
       "margin_pct": 62.0636,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1479,7 +1479,7 @@
       "margin": 2895,
       "margin_pct": 57.0668,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1507,7 +1507,7 @@
       "margin": 535,
       "margin_pct": 18.1294,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -1521,7 +1521,7 @@
       "margin": 5134,
       "margin_pct": 51.258,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1535,7 +1535,7 @@
       "margin": 232,
       "margin_pct": 6.9048,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#f7634b"
     },
     {
       "year": 2002,
@@ -1549,7 +1549,7 @@
       "margin": 2859,
       "margin_pct": 34.7599,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -1563,7 +1563,7 @@
       "margin": 12535,
       "margin_pct": 58.4737,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1591,7 +1591,7 @@
       "margin": 1843,
       "margin_pct": 13.9126,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -1605,7 +1605,7 @@
       "margin": 2792,
       "margin_pct": 31.036,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -1619,7 +1619,7 @@
       "margin": 1055,
       "margin_pct": 47.7592,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1633,7 +1633,7 @@
       "margin": -773,
       "margin_pct": -17.5403,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "year": 2002,
@@ -1647,7 +1647,7 @@
       "margin": 2884,
       "margin_pct": 42.7893,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1661,7 +1661,7 @@
       "margin": 4939,
       "margin_pct": 32.577,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -1675,7 +1675,7 @@
       "margin": 2298,
       "margin_pct": 58.2953,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1689,7 +1689,7 @@
       "margin": 1537,
       "margin_pct": 38.6472,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -1703,7 +1703,7 @@
       "margin": 2775,
       "margin_pct": 31.6095,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -1717,7 +1717,7 @@
       "margin": 9692,
       "margin_pct": 44.5404,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1745,7 +1745,7 @@
       "margin": 376,
       "margin_pct": 17.0136,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -1759,7 +1759,7 @@
       "margin": 1348,
       "margin_pct": 19.0073,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -1773,7 +1773,7 @@
       "margin": 2589,
       "margin_pct": 62.9162,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1787,7 +1787,7 @@
       "margin": 4468,
       "margin_pct": 38.9063,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -1815,7 +1815,7 @@
       "margin": 1644,
       "margin_pct": 36.9106,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -1829,7 +1829,7 @@
       "margin": 2342,
       "margin_pct": 62.155,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1843,7 +1843,7 @@
       "margin": 1240,
       "margin_pct": 40.8971,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1857,7 +1857,7 @@
       "margin": 1496,
       "margin_pct": 65.0435,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1871,7 +1871,7 @@
       "margin": 8566,
       "margin_pct": 32.4003,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -1885,7 +1885,7 @@
       "margin": 2064,
       "margin_pct": 52.5458,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -1899,7 +1899,7 @@
       "margin": -332,
       "margin_pct": -19.1024,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "year": 2002,
@@ -1913,7 +1913,7 @@
       "margin": 1438,
       "margin_pct": 32.1126,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -1927,7 +1927,7 @@
       "margin": 13582,
       "margin_pct": 18.8262,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -1941,7 +1941,7 @@
       "margin": 1549,
       "margin_pct": 31.3119,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -1955,7 +1955,7 @@
       "margin": -2378,
       "margin_pct": -20.419,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#2876b5"
     },
     {
       "year": 2002,
@@ -1969,7 +1969,7 @@
       "margin": 625,
       "margin_pct": 3.9435,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#fcae91"
     },
     {
       "year": 2002,
@@ -1997,7 +1997,7 @@
       "margin": 325,
       "margin_pct": 18.1058,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -2011,7 +2011,7 @@
       "margin": 1925,
       "margin_pct": 45.3261,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2025,7 +2025,7 @@
       "margin": 1470,
       "margin_pct": 36.5854,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2053,7 +2053,7 @@
       "margin": 3839,
       "margin_pct": 51.2071,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2067,7 +2067,7 @@
       "margin": 2498,
       "margin_pct": 59.7036,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2081,7 +2081,7 @@
       "margin": 1003,
       "margin_pct": 10.8585,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -2109,7 +2109,7 @@
       "margin": 7912,
       "margin_pct": 38.8109,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2151,7 +2151,7 @@
       "margin": 1798,
       "margin_pct": 39.8846,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2179,7 +2179,7 @@
       "margin": 1363,
       "margin_pct": 31.529,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2207,7 +2207,7 @@
       "margin": 3824,
       "margin_pct": 33.6028,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2221,7 +2221,7 @@
       "margin": 1502,
       "margin_pct": 66.4014,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2235,7 +2235,7 @@
       "margin": 43110,
       "margin_pct": 18.7518,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -2249,7 +2249,7 @@
       "margin": 4006,
       "margin_pct": 40.1322,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2263,7 +2263,7 @@
       "margin": 2590,
       "margin_pct": 36.1026,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2277,7 +2277,7 @@
       "margin": 15697,
       "margin_pct": 45.0973,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2291,7 +2291,7 @@
       "margin": -2009,
       "margin_pct": -32.2938,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#08519c"
     },
     {
       "year": 2002,
@@ -2305,7 +2305,7 @@
       "margin": 4248,
       "margin_pct": 48.1305,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2319,7 +2319,7 @@
       "margin": 1390,
       "margin_pct": 37.0075,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2333,7 +2333,7 @@
       "margin": 7391,
       "margin_pct": 58.413,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2361,7 +2361,7 @@
       "margin": 1095,
       "margin_pct": 40.7821,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2375,7 +2375,7 @@
       "margin": 2399,
       "margin_pct": 55.6483,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2389,7 +2389,7 @@
       "margin": 816,
       "margin_pct": 11.2614,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -2403,7 +2403,7 @@
       "margin": 1757,
       "margin_pct": 54.8206,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2417,7 +2417,7 @@
       "margin": 1884,
       "margin_pct": 33.3924,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2431,7 +2431,7 @@
       "margin": 395,
       "margin_pct": 14.6459,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -2445,7 +2445,7 @@
       "margin": 2396,
       "margin_pct": 35.4963,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2459,7 +2459,7 @@
       "margin": 430,
       "margin_pct": 18.3604,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -2473,7 +2473,7 @@
       "margin": 6851,
       "margin_pct": 37.0184,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2487,7 +2487,7 @@
       "margin": 2016,
       "margin_pct": 55.7831,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2501,7 +2501,7 @@
       "margin": 1075,
       "margin_pct": 31.2046,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2529,7 +2529,7 @@
       "margin": 12,
       "margin_pct": 0.2435,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#f7f7f7"
     },
     {
       "year": 2002,
@@ -2543,7 +2543,7 @@
       "margin": 977,
       "margin_pct": 18.0558,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -2557,7 +2557,7 @@
       "margin": 3220,
       "margin_pct": 30.908,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2571,7 +2571,7 @@
       "margin": 2270,
       "margin_pct": 47.43,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2585,7 +2585,7 @@
       "margin": 1215,
       "margin_pct": 32.1174,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2613,7 +2613,7 @@
       "margin": 383,
       "margin_pct": 19.2366,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -2627,7 +2627,7 @@
       "margin": 2380,
       "margin_pct": 36.4472,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2641,7 +2641,7 @@
       "margin": 1475,
       "margin_pct": 47.7192,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2655,7 +2655,7 @@
       "margin": 3268,
       "margin_pct": 72.9139,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2683,7 +2683,7 @@
       "margin": 247,
       "margin_pct": 7.76,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#f7634b"
     },
     {
       "year": 2002,
@@ -2697,7 +2697,7 @@
       "margin": 1627,
       "margin_pct": 16.2197,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -2725,7 +2725,7 @@
       "margin": 272,
       "margin_pct": 17.6394,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -2739,7 +2739,7 @@
       "margin": 2646,
       "margin_pct": 37.8649,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2753,7 +2753,7 @@
       "margin": 8468,
       "margin_pct": 52.0979,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2767,7 +2767,7 @@
       "margin": 1058,
       "margin_pct": 32.6342,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2781,7 +2781,7 @@
       "margin": 1034,
       "margin_pct": 50.7859,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2795,7 +2795,7 @@
       "margin": 1543,
       "margin_pct": 43.6739,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2809,7 +2809,7 @@
       "margin": 594,
       "margin_pct": 6.158,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#f7634b"
     },
     {
       "year": 2002,
@@ -2823,7 +2823,7 @@
       "margin": -792,
       "margin_pct": -4.4246,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#9ecae1"
     },
     {
       "year": 2002,
@@ -2837,7 +2837,7 @@
       "margin": -89,
       "margin_pct": -2.4484,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#9ecae1"
     },
     {
       "year": 2002,
@@ -2851,7 +2851,7 @@
       "margin": 7131,
       "margin_pct": 57.4108,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2879,7 +2879,7 @@
       "margin": 2368,
       "margin_pct": 63.3494,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2893,7 +2893,7 @@
       "margin": 266,
       "margin_pct": 4.8101,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#fcae91"
     },
     {
       "year": 2002,
@@ -2907,7 +2907,7 @@
       "margin": 3309,
       "margin_pct": 59.0787,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2935,7 +2935,7 @@
       "margin": 4424,
       "margin_pct": 41.2918,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2949,7 +2949,7 @@
       "margin": 1623,
       "margin_pct": 38.4871,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -2963,7 +2963,7 @@
       "margin": 1782,
       "margin_pct": 40.9844,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2977,7 +2977,7 @@
       "margin": 3840,
       "margin_pct": 51.7241,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -2991,7 +2991,7 @@
       "margin": 1215,
       "margin_pct": 41.1446,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -3005,7 +3005,7 @@
       "margin": 1376,
       "margin_pct": 34.8884,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#a50f15"
     },
     {
       "year": 2002,
@@ -3047,7 +3047,7 @@
       "margin": 11006,
       "margin_pct": 44.9445,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -3061,7 +3061,7 @@
       "margin": 1277,
       "margin_pct": 40.2458,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -3075,7 +3075,7 @@
       "margin": 2103,
       "margin_pct": 42.4763,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -3089,7 +3089,7 @@
       "margin": 325,
       "margin_pct": 10.0588,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "year": 2002,
@@ -3103,7 +3103,7 @@
       "margin": 3860,
       "margin_pct": 47.7959,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#67000d"
     },
     {
       "year": 2002,
@@ -3117,7 +3117,7 @@
       "margin": -258,
       "margin_pct": -11.0445,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "year": 2002,

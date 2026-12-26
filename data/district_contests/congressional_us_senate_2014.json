@@ -50,7 +50,7 @@
         "margin_pct": -17.0895,
         "winner": "DEM",
         "competitiveness": {
-          "color": "#6baed6"
+          "color": "#3f8fc9"
         }
       },
       "4": {
@@ -78,7 +78,7 @@
         "margin_pct": 30.4283,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#a50f15"
         }
       },
       "6": {
@@ -92,7 +92,7 @@
         "margin_pct": 7.1434,
         "winner": "REP",
         "competitiveness": {
-          "color": "#cb181d"
+          "color": "#f7634b"
         }
       }
     }
