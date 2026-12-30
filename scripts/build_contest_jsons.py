@@ -213,7 +213,7 @@ def main():
         for feature in read(ATLAS / "vtds.geojson")["features"]
     }
     elections = [
-        (2020, "president", "president_2020.json", {"DEM": "Joe Biden", "REP": "Donald Trump"}),
+        (2020, "president", "president_2020.json", {"DEM": "Joseph R. Biden", "REP": "Donald J. Trump"}),
         (2020, "us_senate", "senate_2020.json", {"DEM": "Amy McGrath", "REP": "Mitch McConnell"}),
         (2023, "governor", "governor_2023.json", {"DEM": "Andy Beshear", "REP": "Daniel Cameron"}),
         (2026, "us_senate", "senate_2026_unofficial.json", {"DEM": "Charles Booker", "REP": "Andy Barr"}),
@@ -349,6 +349,8 @@ def main():
     build_2022_senate()
     from normalize_ticket_labels import main as normalize_ticket_labels
     normalize_ticket_labels()
+    from reconcile_2020_legislative_overlays import main as reconcile_2020_legislative_overlays
+    reconcile_2020_legislative_overlays()
     contest_count = len(read(contest_dir / "manifest.json")["files"])
     district_count = len(read(district_dir / "manifest.json")["files"])
     print(f"Published {contest_count} contests and {district_count} district slices")

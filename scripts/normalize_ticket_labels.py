@@ -8,13 +8,13 @@ NAMES = {
  ('president',2008):('Barack Obama','John McCain'),
  ('president',2012):('Barack Obama','Mitt Romney'),
  ('president',2016):('Hillary Clinton','Donald Trump'),
- ('president',2020):('Joe Biden','Donald Trump'),
+ ('president',2020):('Joseph R. Biden','Donald J. Trump'),
  ('president',2024):('Kamala D. Harris','Donald J. Trump'),
  ('governor',2003):('Ben Chandler','Ernie Fletcher'),
  ('governor',2007):('Steve Beshear','Ernie Fletcher'),
  ('governor',2011):('Steve Beshear','David Williams'),
  ('governor',2015):('Jack Conway','Matt Bevin'),
- ('governor',2019):('Andy Beshear','Matt Bevin'),
+ ('governor',2019):('Andy Beshear','Matthew G. Bevin'),
  ('governor',2023):('Andy Beshear','Daniel Cameron'),
 }
 

@@ -132,7 +132,7 @@ def main(years=(2011, 2015, 2019, 2023)):
                 }
                 names = {party: candidate_votes[contest][party].most_common(1)[0][0] for party in ("DEM", "REP")}
             if year == 2019 and contest == "governor":
-                names = {"DEM": "Andy Beshear", "REP": "Matt Bevin"}
+                names = {"DEM": "Andy Beshear", "REP": "Matthew G. Bevin"}
             if year == 2019 and set(county_totals_raw) != counties:
                 raise ValueError(f"Incomplete 2019 {contest}: {sorted(counties - set(county_totals_raw))}")
             county_totals = {county: decorate(votes, names) for county, votes in sorted(county_totals_raw.items())}

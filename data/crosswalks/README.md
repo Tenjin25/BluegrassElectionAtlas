@@ -29,8 +29,12 @@ the current build has zero. The 11,151 combined rows cover 3,693 VTDs and
   1,233,315. VEST estimates vote totals for all 3,693 2020 VTDs because most
   counties reported 2020 votes by county or vote center rather than precinct.
   The 2022-line district allocations are estimates based on those VTD values
-  and the block-population crosswalk. VEST's included third-party candidates
-  appear as `other_votes`; write-ins and other omitted candidates are absent.
+  and the block-population crosswalk. For the state House and Senate overlays,
+  `reconcile_2020_legislative_overlays.py` adds votes missing from VEST using
+  the [certified county totals](https://elect.ky.gov/results/2020-2029/Documents/2020%20General%20Election%20Results.pdf).
+  It assigns the difference where the county falls wholly within one district.
+  The remaining split-county votes are recorded in each overlay's reconciliation
+  metadata. The precinct estimates still use VEST's published candidate totals.
 - `python scripts/build_2023_governor.py` reads the OpenElections 2023 general
   precinct files, selected official county recaps, and the statewide
   certification. It writes `data/atlas/governor_2023.json` plus unmatched keys.

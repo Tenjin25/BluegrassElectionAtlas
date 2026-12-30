@@ -15,8 +15,49 @@
     "vtd_estimates_source": "data/2020-general/ky_2020_vtd_estimates.zip",
     "source_documentation": "https://election.lab.ufl.edu/data-downloads/resultsdata/2020/precinct/documentation.txt",
     "official_totals_source": "https://elect.ky.gov/results/2020-2029/Documents/2020%20General%20Election%20Results.pdf",
-    "note": "County major-party totals match certified results. VTD and 2022-line district votes are VEST estimates because most 2020 returns were not reported by precinct. Other votes omit write-ins and minor candidates absent from VEST.",
-    "district_lines_label": "2022 lines"
+    "note": "District totals use VEST precinct estimates on the 2022 lines. Certified county returns add 11 minor-candidate and write-in votes where a county lies wholly inside one district. 88 such votes in split counties remain unassigned.",
+    "district_lines_label": "2022 lines",
+    "district_two_party_coverage_pct": 100.0,
+    "county_totals_source": "data/2020-general/2020_general_certification.pdf",
+    "county_reconciliation": {
+      "method": "certified county residual assigned only to counties wholly inside one 2022 district",
+      "added_votes": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 11
+      },
+      "counties_with_exact_additions": [
+        "BRECKINRIDGE",
+        "CLARK",
+        "GARRARD",
+        "GRANT",
+        "GRAYSON",
+        "GREENUP",
+        "HART",
+        "ROWAN"
+      ],
+      "unresolved_votes": {
+        "DEM": 0,
+        "REP": 0,
+        "OTHER": 88
+      },
+      "unresolved_counties": [
+        "CAMPBELL",
+        "CHRISTIAN",
+        "FAYETTE",
+        "FRANKLIN",
+        "HARDIN",
+        "JEFFERSON",
+        "JESSAMINE",
+        "KENTON",
+        "MADISON",
+        "MCCRACKEN",
+        "PULASKI",
+        "SCOTT",
+        "WARREN"
+      ],
+      "source_overages": {}
+    }
   },
   "general": {
     "results": {
@@ -149,12 +190,12 @@
       "10": {
         "dem_votes": 7487,
         "rep_votes": 14569,
-        "other_votes": 1070,
-        "total_votes": 23126,
+        "other_votes": 1071,
+        "total_votes": 23127,
         "dem_candidate": "Amy McGrath",
         "rep_candidate": "Mitch McConnell",
         "margin": 7082,
-        "margin_pct": 30.6235,
+        "margin_pct": 30.6222,
         "winner": "REP",
         "competitiveness": {
           "color": "#a50f15"
@@ -261,12 +302,12 @@
       "18": {
         "dem_votes": 5360,
         "rep_votes": 14179,
-        "other_votes": 1128,
-        "total_votes": 20667,
+        "other_votes": 1129,
+        "total_votes": 20668,
         "dem_candidate": "Amy McGrath",
         "rep_candidate": "Mitch McConnell",
         "margin": 8819,
-        "margin_pct": 42.6719,
+        "margin_pct": 42.6698,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -345,12 +386,12 @@
       "24": {
         "dem_votes": 4944,
         "rep_votes": 15414,
-        "other_votes": 1079,
-        "total_votes": 21437,
+        "other_votes": 1081,
+        "total_votes": 21439,
         "dem_candidate": "Amy McGrath",
         "rep_candidate": "Mitch McConnell",
         "margin": 10470,
-        "margin_pct": 48.8408,
+        "margin_pct": 48.8362,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -863,12 +904,12 @@
       "61": {
         "dem_votes": 5317,
         "rep_votes": 14728,
-        "other_votes": 1025,
-        "total_votes": 21070,
+        "other_votes": 1027,
+        "total_votes": 21072,
         "dem_candidate": "Amy McGrath",
         "rep_candidate": "Mitch McConnell",
         "margin": 9411,
-        "margin_pct": 44.6654,
+        "margin_pct": 44.6612,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -1031,12 +1072,12 @@
       "73": {
         "dem_votes": 8102,
         "rep_votes": 12976,
-        "other_votes": 786,
-        "total_votes": 21864,
+        "other_votes": 787,
+        "total_votes": 21865,
         "dem_candidate": "Amy McGrath",
         "rep_candidate": "Mitch McConnell",
         "margin": 4874,
-        "margin_pct": 22.2924,
+        "margin_pct": 22.2913,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1129,12 +1170,12 @@
       "80": {
         "dem_votes": 4633,
         "rep_votes": 14851,
-        "other_votes": 946,
-        "total_votes": 20430,
+        "other_votes": 947,
+        "total_votes": 20431,
         "dem_candidate": "Amy McGrath",
         "rep_candidate": "Mitch McConnell",
         "margin": 10218,
-        "margin_pct": 50.0147,
+        "margin_pct": 50.0122,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -1381,12 +1422,12 @@
       "98": {
         "dem_votes": 7554,
         "rep_votes": 14381,
-        "other_votes": 1022,
-        "total_votes": 22957,
+        "other_votes": 1024,
+        "total_votes": 22959,
         "dem_candidate": "Amy McGrath",
         "rep_candidate": "Mitch McConnell",
         "margin": 6827,
-        "margin_pct": 29.7382,
+        "margin_pct": 29.7356,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -1395,12 +1436,12 @@
       "99": {
         "dem_votes": 6421,
         "rep_votes": 11279,
-        "other_votes": 833,
-        "total_votes": 18533,
+        "other_votes": 834,
+        "total_votes": 18534,
         "dem_candidate": "Amy McGrath",
         "rep_candidate": "Mitch McConnell",
         "margin": 4858,
-        "margin_pct": 26.2127,
+        "margin_pct": 26.2113,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"

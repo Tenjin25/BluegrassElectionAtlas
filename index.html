@@ -1900,8 +1900,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-12-28-ky-president-final-counties';
-    const APP_BUILD_ID = '2026-12-28-ky-president-final-counties';
+    const DATA_CACHE_BUSTER = '2026-12-28-ky-2020-overlays-2019-labels';
+    const APP_BUILD_ID = '2026-12-28-ky-2020-overlays-2019-labels';
 
     function withCacheBuster(path) {
       return window.AtlasData.withCacheBuster(path, DATA_CACHE_BUSTER);
@@ -13277,7 +13277,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (isPresident) {
           const map = {
             2024: { dem: 'Kamala Harris', rep: 'Donald Trump' },
-            2020: { dem: 'Joe Biden', rep: 'Donald Trump' },
+            2020: { dem: 'Joseph R. Biden', rep: 'Donald J. Trump' },
             2016: { dem: 'Hillary Clinton', rep: 'Donald Trump' },
             2012: { dem: 'Barack Obama', rep: 'Mitt Romney' },
             2008: { dem: 'Barack Obama', rep: 'John McCain' },
@@ -13292,6 +13292,7 @@ document.addEventListener('DOMContentLoaded', function() {
           const map = {
             2024: { dem: 'Josh Stein', rep: 'Mark Robinson' },
             2020: { dem: 'Roy Cooper', rep: 'Dan Forest' },
+            2019: { dem: 'Andy Beshear', rep: 'Matthew G. Bevin' },
             2016: { dem: 'Roy Cooper', rep: 'Pat McCrory' },
             2012: { dem: 'Walter Dalton', rep: 'Pat McCrory' },
             2008: { dem: 'Bev Perdue', rep: 'Pat McCrory' },
