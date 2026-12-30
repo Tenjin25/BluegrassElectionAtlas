@@ -5,91 +5,274 @@
   "meta": {
     "source": "data/atlas/mapped_results.json",
     "office": "President",
-    "match_coverage_pct": 83.92,
+    "match_coverage_pct": 100.0,
     "district_lines_year": 2022,
-    "district_lines_label": "2022 lines"
+    "district_lines_label": "2022 lines",
+    "additional_county_recoveries": {
+      "ANDERSON": {
+        "precincts_by_district": {
+          "1": 2,
+          "6": 6
+        },
+        "district_assignments_url": "https://elect.ky.gov/Resources/Documents/voterstatsprecinct-November%20General%202024.pdf#page=3"
+      },
+      "BATH": {
+        "precincts_by_district": {
+          "5": 8,
+          "6": 6
+        },
+        "district_assignments_url": "https://elect.ky.gov/Resources/Documents/voterstatsprecinct-November%20General%202024.pdf#page=6"
+      },
+      "CARTER": {
+        "precincts_by_district": {
+          "4": 4,
+          "5": 23
+        },
+        "district_assignments_url": "https://elect.ky.gov/Resources/Documents/voterstatsprecinct-November%20General%202024.pdf#page=26"
+      },
+      "LOGAN": {
+        "precincts_by_district": {
+          "1": 6,
+          "2": 1
+        },
+        "district_assignments_url": "https://elect.ky.gov/Resources/Documents/voterstatsprecinct-November%20General%202024.pdf#page=103"
+      },
+      "NELSON": {
+        "precincts_by_district": {
+          "2": 11,
+          "4": 13
+        },
+        "district_assignments_url": "https://elect.ky.gov/Resources/Documents/voterstatsprecinct-November%20General%202024.pdf#page=124"
+      }
+    },
+    "recovered_districts": {
+      "2": {
+        "county": "JEFFERSON",
+        "precincts": 24,
+        "source": "data/openelections-data-ky/2024/20241105__ky__general__precinct.csv",
+        "district_assignments": "U.S. House"
+      },
+      "3": {
+        "county": "JEFFERSON",
+        "precincts": 603,
+        "source": "data/openelections-data-ky/2024/20241105__ky__general__precinct.csv",
+        "district_assignments": "U.S. House"
+      }
+    },
+    "district_two_party_coverage_pct": 100.0,
+    "matched_two_party_votes": 2041537,
+    "source_two_party_votes": 2041537,
+    "county_totals_source": "data/2024-general/2024_general_certification.pdf",
+    "county_reconciliation": {
+      "method": "certified county residual assigned only to counties wholly inside one 2022 district",
+      "added_votes": {
+        "DEM": 68877,
+        "REP": 146919,
+        "OTHER": 25655
+      },
+      "counties_with_exact_additions": [
+        "ADAIR",
+        "ALLEN",
+        "BALLARD",
+        "BARREN",
+        "BELL",
+        "BOONE",
+        "BOURBON",
+        "BOYD",
+        "BOYLE",
+        "BRACKEN",
+        "BREATHITT",
+        "BRECKINRIDGE",
+        "BULLITT",
+        "BUTLER",
+        "CALDWELL",
+        "CALLOWAY",
+        "CAMPBELL",
+        "CARLISLE",
+        "CARROLL",
+        "CASEY",
+        "CHRISTIAN",
+        "CLARK",
+        "CLAY",
+        "CLINTON",
+        "CRITTENDEN",
+        "CUMBERLAND",
+        "DAVIESS",
+        "EDMONSON",
+        "ELLIOTT",
+        "ESTILL",
+        "FAYETTE",
+        "FLEMING",
+        "FLOYD",
+        "FRANKLIN",
+        "FULTON",
+        "GALLATIN",
+        "GARRARD",
+        "GRANT",
+        "GRAVES",
+        "GRAYSON",
+        "GREEN",
+        "GREENUP",
+        "HANCOCK",
+        "HARDIN",
+        "HARLAN",
+        "HARRISON",
+        "HART",
+        "HENDERSON",
+        "HENRY",
+        "HICKMAN",
+        "HOPKINS",
+        "JACKSON",
+        "JESSAMINE",
+        "JOHNSON",
+        "KENTON",
+        "KNOTT",
+        "KNOX",
+        "LARUE",
+        "LAUREL",
+        "LAWRENCE",
+        "LEE",
+        "LESLIE",
+        "LETCHER",
+        "LEWIS",
+        "LINCOLN",
+        "LIVINGSTON",
+        "LYON",
+        "MADISON",
+        "MAGOFFIN",
+        "MARION",
+        "MARSHALL",
+        "MARTIN",
+        "MASON",
+        "MCCRACKEN",
+        "MCCREARY",
+        "MCLEAN",
+        "MEADE",
+        "MENIFEE",
+        "MERCER",
+        "METCALFE",
+        "MONROE",
+        "MONTGOMERY",
+        "MORGAN",
+        "MUHLENBERG",
+        "NICHOLAS",
+        "OHIO",
+        "OLDHAM",
+        "OWEN",
+        "OWSLEY",
+        "PENDLETON",
+        "PERRY",
+        "PIKE",
+        "POWELL",
+        "PULASKI",
+        "ROBERTSON",
+        "ROCKCASTLE",
+        "ROWAN",
+        "RUSSELL",
+        "SCOTT",
+        "SHELBY",
+        "SIMPSON",
+        "SPENCER",
+        "TAYLOR",
+        "TODD",
+        "TRIGG",
+        "TRIMBLE",
+        "UNION",
+        "WARREN",
+        "WASHINGTON",
+        "WAYNE",
+        "WEBSTER",
+        "WHITLEY",
+        "WOLFE",
+        "WOODFORD"
+      ],
+      "unresolved_votes": {},
+      "unresolved_counties": [],
+      "source_overages": {}
+    },
+    "note": "Certified county residuals are assigned where the whole county lies in one 2022 district. Split-county residuals remain unassigned unless precinct returns identify their districts. Additional county returns use precinct assignments from the state's 2024 registration report. Jefferson County uses same-election district assignments; certified Jefferson write-ins are allocated proportionally."
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 70133,
-        "rep_votes": 209136,
-        "other_votes": 0,
-        "total_votes": 279269,
+        "dem_votes": 88125,
+        "rep_votes": 250232,
+        "other_votes": 4464,
+        "total_votes": 342821,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
-        "margin": 139003,
-        "margin_pct": 49.7739,
+        "margin": 162107,
+        "margin_pct": 47.2862,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
         }
       },
       "2": {
-        "dem_votes": 87882,
-        "rep_votes": 221143,
-        "other_votes": 0,
-        "total_votes": 309025,
+        "dem_votes": 100536,
+        "rep_votes": 245734,
+        "other_votes": 5172,
+        "total_votes": 351442,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
-        "margin": 133261,
-        "margin_pct": 43.123,
+        "margin": 145198,
+        "margin_pct": 41.3149,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
         }
       },
       "3": {
-        "dem_votes": 90039,
-        "rep_votes": 68600,
-        "other_votes": 0,
-        "total_votes": 158639,
+        "dem_votes": 194712,
+        "rep_votes": 131797,
+        "other_votes": 6139,
+        "total_votes": 332648,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
-        "margin": -21439,
-        "margin_pct": -13.5143,
+        "margin": -62915,
+        "margin_pct": -18.9134,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
         }
       },
       "4": {
-        "dem_votes": 92600,
-        "rep_votes": 197968,
-        "other_votes": 0,
-        "total_votes": 290568,
+        "dem_votes": 117644,
+        "rep_votes": 250916,
+        "other_votes": 6452,
+        "total_votes": 375012,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
-        "margin": 105368,
-        "margin_pct": 36.2628,
+        "margin": 133272,
+        "margin_pct": 35.5381,
         "winner": "REP",
         "competitiveness": {
           "color": "#a50f15"
         }
       },
       "5": {
-        "dem_votes": 52451,
-        "rep_votes": 247769,
-        "other_votes": 0,
-        "total_votes": 300220,
+        "dem_votes": 55275,
+        "rep_votes": 257630,
+        "other_votes": 3886,
+        "total_votes": 316791,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
-        "margin": 195318,
-        "margin_pct": 65.0583,
+        "margin": 202355,
+        "margin_pct": 63.8765,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
         }
       },
       "6": {
-        "dem_votes": 136353,
-        "rep_votes": 180749,
-        "other_votes": 0,
-        "total_votes": 317102,
+        "dem_votes": 147751,
+        "rep_votes": 201185,
+        "other_votes": 6880,
+        "total_votes": 355816,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
-        "margin": 44396,
-        "margin_pct": 14.0005,
+        "margin": 53434,
+        "margin_pct": 15.0173,
         "winner": "REP",
         "competitiveness": {
           "color": "#e93a2d"

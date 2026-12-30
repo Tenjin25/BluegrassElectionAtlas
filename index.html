@@ -1862,7 +1862,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <script src="./js/atlas-legend.js?v=2026-11-26-senate-cd-reconcile-v1"></script>
     <script src="./js/atlas-manifest.js?v=2026-11-26-senate-cd-reconcile-v1"></script>
     <script src="./js/atlas-modeling.js?v=2026-11-26-senate-cd-reconcile-v1"></script>
-    <script src="./js/atlas-provenance.js?v=2026-11-26-senate-cd-reconcile-v1"></script>
+    <script src="./js/atlas-provenance.js?v=2026-12-28-ky-president-final-counties"></script>
     <script src="./js/atlas-regions.js?v=2026-11-26-senate-cd-reconcile-v1"></script>
     <script src="./js/atlas-trends.js?v=2026-11-26-senate-cd-reconcile-v1"></script>
     <script src="./js/atlas-turnout.js?v=2026-11-26-senate-cd-reconcile-v1"></script>
@@ -1900,8 +1900,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-12-05-ky-house-district-recovery-v1-json-palette-v1-json-palette-v1';
-    const APP_BUILD_ID = '2026-12-05-ky-house-district-recovery-v1';
+    const DATA_CACHE_BUSTER = '2026-12-28-ky-president-final-counties';
+    const APP_BUILD_ID = '2026-12-28-ky-president-final-counties';
 
     function withCacheBuster(path) {
       return window.AtlasData.withCacheBuster(path, DATA_CACHE_BUSTER);
@@ -28187,7 +28187,8 @@ document.addEventListener('DOMContentLoaded', function() {
           : (currentView === 'state_house' ? 'state_house' : 'state_senate');
         const districtNode = await loadDistrictSlice(districtScope, contestType, year);
         const districtResults = districtNode?.general?.results || null;
-        const coveragePct = districtNode?.meta?.match_coverage_pct;
+        const districtVoteCoverage = districtNode?.meta?.district_two_party_coverage_pct;
+        const coveragePct = districtVoteCoverage ?? districtNode?.meta?.match_coverage_pct;
 
         if (districtResults && Object.keys(districtResults).length > 0) {
           let mode = (currentVizMode || 'margins');
@@ -28339,7 +28340,7 @@ document.addEventListener('DOMContentLoaded', function() {
           const totalOther = Math.max(0, totalVotes - totalDem - totalRep);
           const otherPct = totalVotes ? ((totalVotes - totalDem - totalRep) / totalVotes) * 100 : 0;
           const coverageText = (coveragePct !== undefined && coveragePct !== null)
-            ? ` | match coverage ${Number(coveragePct).toFixed(2)}%`
+            ? ` | ${districtVoteCoverage == null ? 'match coverage' : 'certified two-party votes represented'} ${window.AtlasProvenance.formatCoverage(Number(coveragePct))}`
             : '';
           const linesLabel = getDistrictLinesLabel();
           const preserveDistrictViewSummary = isLegislativeContest;

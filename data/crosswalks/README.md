@@ -90,8 +90,24 @@ the incomplete OpenElections-derived county sums with all 120 county totals
 from Kentucky's amended official certification. Scott and Hancock have no
 precinct rows in the source compilation; McCracken and Magoffin have sharply
 incomplete precinct rows. Fayette and Whitley have small precinct/certification
-differences. The county map uses certified totals, while precinct and district
-views still reflect incomplete source coverage.
+differences. The county map uses certified totals. The district builder
+assigns certified vote residuals where a county lies wholly in one 2022
+district. All 627 Jefferson precincts use 2024 district assignments from
+their congressional and state House ballots and the Kentucky State
+Board of Elections' September 2024 registration report. The report
+supplies state Senate assignments for all precincts and agrees with all
+387 precincts that reported a state Senate race. These returns replace
+the earlier VTD estimates. Jefferson's certified write-ins are allocated
+proportionally to the pooled precinct write-in counts. The House overlay
+also includes Scott precinct returns for HD-62 and the Scott portion of HD-88.
+The 2024 registration report also places returns for the remaining five split
+congressional counties and for Boone, Fayette, Kenton, and Warren in the
+Senate overlay. In Kenton, A124 has zero presidential votes and uses its
+Senate ballot assignment of district 23, which agrees with the 2022
+crosswalk. Fayette's precinct compilation is three Republican votes and six
+write-ins short of certification. Those votes remain unassigned. District
+coverage is the share of certified statewide two-party votes represented
+on each overlay.
 
 For actual seat races, `build_contest_jsons.py` also runs
 `scripts/build_recent_district_contests.py`. The latter publishes the three

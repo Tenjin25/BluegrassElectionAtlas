@@ -23,8 +23,14 @@
   }
 
   function coverageValue(meta) {
-    const value = Number(meta?.match_coverage_pct);
+    const raw = meta?.district_two_party_coverage_pct ?? meta?.match_coverage_pct;
+    if (raw == null) return null;
+    const value = Number(raw);
     return Number.isFinite(value) ? Math.max(0, Math.min(100, value)) : null;
+  }
+
+  function formatCoverage(value) {
+    return value >= 99.995 && value < 100 ? '>99.99%' : `${value.toFixed(2)}%`;
   }
 
   function describeProvenance(meta = {}, context = {}) {
@@ -32,6 +38,7 @@
     const modeled = !!context.modeled || /model/i.test(cleanToken(meta.source));
     const fallbackScope = cleanToken(context.fallbackScope || context.rowMeta?.__fallback_scope).toLowerCase();
     const coverage = coverageValue(meta);
+    const districtVoteCoverage = meta.district_two_party_coverage_pct != null;
     const calibrated = !!meta.ncga_statpack_calibrated || !!meta.margin_calibrated_to;
     const exactCounty = kind === 'county' && !!context.hasOfficialCountyTotal && fallbackScope !== 'county';
     const exactRegion = kind === 'region' && !!context.hasOfficialCountyTotal;
@@ -70,6 +77,10 @@
       level = 'high';
       label = 'Calibrated estimate';
       summary = 'The geographic allocation is reconciled to a trusted district benchmark.';
+    } else if (districtVoteCoverage && coverage !== null) {
+      level = coverage >= 97 ? 'medium-high' : coverage < 90 ? 'low' : 'medium';
+      label = 'District estimate';
+      summary = cleanToken(meta.note) || 'Coverage measures the share of certified two-party votes represented across the district overlay.';
     } else if (coverage !== null && coverage >= 97) {
       level = 'medium-high';
       label = 'High-coverage estimate';
@@ -84,7 +95,10 @@
     }
 
     const details = [];
-    if (coverage !== null) details.push({ label: 'Matched precinct keys', value: `${coverage.toFixed(2)}%` });
+    if (coverage !== null) details.push({
+      label: districtVoteCoverage ? 'Certified two-party votes represented' : 'Matched precinct keys',
+      value: formatCoverage(coverage)
+    });
     if (nongeoMode) {
       details.push({
         label: 'Allocation method',
@@ -107,7 +121,7 @@
       return 'This comparison includes a modeled scenario. The change is illustrative, not an observed election shift.';
     }
     if (descriptions.some(item => item?.level === 'low')) {
-      return 'At least one result relies on fallback allocation. Small differences may reflect source coverage.';
+      return 'At least one result has limited coverage or uses fallback allocation. Small differences may reflect source coverage.';
     }
     if (descriptions.some(item => !item || !['Official benchmark', 'Certified total'].includes(item.label))) {
       return 'At least one result uses geographic allocation. Small differences may reflect boundary matching.';
@@ -115,5 +129,5 @@
     return '';
   }
 
-  return { readableSource, describeProvenance, comparisonCaution };
+  return { readableSource, describeProvenance, comparisonCaution, formatCoverage };
 }));
